@@ -1,0 +1,204 @@
+{
+  "query": "有一首歌我忘了，英文歌，调是那种一开始是一段静止，然后是一段平调然后是二声上扬调，是啥歌，挺经典的，最近在抖音上也经常能听收到，一开始无声，然后平调，然后上扬调然后四声调\n好像是karry marry的歌",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "MarryYou",
+      "also_called": [
+        "Bruno Mars - Marry You"
+      ],
+      "family": "流行",
+      "confidence": 0.4112,
+      "model_confidence": 0.3,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 19,
+      "top_url": "https://zhuanlan.zhihu.com/p/426454647?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "一些非常适合在婚礼上播放的英文歌，无论你是即将结婚，亦或是正在甜甜蜜蜜恋爱，还是单身待解救，都是必须收藏的哦！\n《Sugar》 Maroon 5\n这首歌大家应该都有听过吧，节奏欢快跳脱，旋律动感，很容易中毒，刚出那会儿不知道马老五靠这首歌虏获了多少少女的芳心。另外听这首歌一定要去看MV，答应我。\n《My Love》 Westlife  \n很经典的一首歌，有种复古的感觉，旋律也很好，很深情。\n《I’m Yours》 Jason Mars \n这首歌光看题目，妥妥地就是最佳表白语录啊，其他还需要解释更多吗？\n《Marry",
+      "author": "书径海",
+      "reason": "用户说'karry marry'，与歌名marry高度契合；副歌'Yeah yeah yeah'由平转上扬，抖音婚礼场景常见。"
+    },
+    {
+      "name": "Can'tHelpFallinginLove",
+      "also_called": [
+        "Elvis Presley - Can't Help Falling in Love"
+      ],
+      "family": "老式抒情",
+      "confidence": 0.4,
+      "model_confidence": 0.2,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 21,
+      "top_url": "https://www.zhihu.com/question/287491434/answer/463790948?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "泻药，推荐我认为符合题主要求的歌\n① Better Man - Robbie Williams - 单曲 - 网易云音乐\n这首歌在我听过的英文歌中排深情的第一位\n② Can't Help Falling in Love - Elvis Presley - 单曲 - 网易云音乐\n猫王的这首歌很老了，歌词很值得品味，像雪莱的诗\nWise men say\n自诩聪明的人总说\nOnly fools rush in\n只有傻瓜才会为爱所困\nBut I can't help falling in love with you\n而我明",
+      "author": "泛圈少女",
+      "reason": "经典老歌，开头缓起、旋律层层上行，抖音复古怀旧视频常用。"
+    },
+    {
+      "name": "AThousandYears",
+      "also_called": [
+        "Christina Perri - A Thousand Years"
+      ],
+      "family": "影视流行",
+      "confidence": 0.365,
+      "model_confidence": 0.1,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 21,
+      "top_url": "https://www.zhihu.com/question/416225733/answer/1442287774?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "3.《Wedding March ～结婚行进曲》\n ——Q;indivi\n4.《you are beautiful》\n ——Q;indivi&keri&James blunt\n5.《over the rainbow》\n ——the innocence mission\n6.《hush》——lasse lindh\n7. 《run to you》——lasse lindh\n8.《Paprika》——foorin team E\n8.《beautiful in white》——westlife\n（婚礼必备曲，推荐听多年前的d",
+      "author": "拉美子拉",
+      "reason": "前奏安静、人声平缓进入后逐步上扬，婚礼与抖音怀旧剪辑高频出现。"
+    },
+    {
+      "name": "Perfect",
+      "also_called": [
+        "Ed Sheeran - Perfect"
+      ],
+      "family": "流行抒情",
+      "confidence": 0.2501,
+      "model_confidence": 0.35,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 4,
+      "top_url": "https://www.zhihu.com/question/56833090/answer/177480639?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "Perfect- Ed Sheeran 最喜欢的情歌没有之一。\nEd Sheeran是一个很高产并且有质量的创作型歌手，一把小马丁吉他，简单而清新。Thinking out loud， Photograph等情歌都很有名，但他所有歌里面最触动我的就是这首Perfect。我一听到这个旋律和歌词，就有一种恋爱的感觉，真诚，干净。\n贴一下歌词。\nI found a love for me\nDarling just dive right in\nAnd follow my lead\nWell I found a girl b",
+      "author": "水巷",
+      "reason": "抖音婚礼/求婚类视频高频英文背景曲，主歌近乎平缓吟唱后副歌明显上扬，常被形容为安静开头再拔高。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "MarryYou",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [
+      {
+        "title": "呕心沥血整理的婚礼当天播放歌单! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/33535325?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 85,
+        "author": ""
+      },
+      {
+        "title": "这份最全婚礼歌单,你一定用得上!婚礼歌曲大全! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/50900006?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 72,
+        "author": ""
+      },
+      {
+        "title": "有哪些歌力顶一点的 vup 值得推荐? - 知乎",
+        "url": "https://www.zhihu.com/question/496092641/answer/2204440445?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 29,
+        "author": "SkyBigBlack"
+      },
+      {
+        "title": "IU的惊艳时刻 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/30026369?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 20,
+        "author": "分享世界"
+      },
+      {
+        "title": "10首合适在婚礼播的英文歌曲(收藏起来!) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/426454647?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 19,
+        "author": "书径海"
+      },
+      {
+        "title": "从开场到晚宴,这份婚礼歌单堪称史上最全! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/39407425?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 9,
+        "author": ""
+      },
+      {
+        "title": "不同风格婚礼现场音乐推荐 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/41812065?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 7,
+        "author": "婚礼猫"
+      },
+      {
+        "title": "有没有适合婚礼的英文歌曲? - 知乎",
+        "url": "https://www.zhihu.com/question/31829797/answer/205071773?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "闲敲棋子"
+      },
+      {
+        "title": "三首适合婚礼上用的好听英文歌曲推荐 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/43513119?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5,
+        "author": "教堂婚礼策划粒粒"
+      },
+      {
+        "title": "适合结婚时候播放的外国音乐有哪些。欢快节奏感强些的,求推荐? - 知乎",
+        "url": "https://www.zhihu.com/question/32046667/answer/54392161?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "凤凰"
+      },
+      {
+        "title": "【七夕】世界最强蓝牙耳机听 Bruno Mars - Marry You 【无损音乐Hi-Res】 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2061265796001687014?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "嗨 视听"
+      },
+      {
+        "title": "有哪些好听的电子婚礼邀请函的音乐? - 知乎",
+        "url": "https://www.zhihu.com/question/57044002/answer/2378009775?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "一路生花"
+      },
+      {
+        "title": "英文婚礼歌曲_英文的婚礼歌曲。歌词有is beautiful man。 oh _生活经验_宁夏龙网",
+        "url": "http://www.ningxialong.com/c/11141Q4V02023.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "好唱的英文歌 - 英语听力 - 英语词",
+        "url": "https://www.yingyuci.com/yyxxyy/yingyutingli/ye9j6y.html",
+        "vote": 0,
+        "author": "英语词 人气:W"
+      },
+      {
+        "title": "MarryYou-快懂百科",
+        "url": "https://www.baike.com/wikiid/2488745582054887078",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "music",
+    "block_labels": {
+      "regions": {
+        "label": "在哪些场合被唱起",
+        "icon": "🎪"
+      },
+      "varieties": {
+        "label": "不同版本与翻唱",
+        "icon": "🎚️"
+      },
+      "insider": {
+        "label": "关于这首歌的门道",
+        "icon": "🎧"
+      },
+      "debates": {
+        "label": "听众在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "外语版与译名",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 17,
+    "cached": false,
+    "warnings": [
+      "卡片归纳 失败：https://developer.zhihu.com/v1/chat/completions HTTP 429: {\"error\":{\"message\":\"rate limit exceeded\",\"type\":\"rate_limit_error\",\"param\":null,\"code\":\"rate_limit_exceeded\"}}"
+    ],
+    "elapsed_sec": 33.83,
+    "generated_at": "2026-11-15T04:50:53+00:00"
+  }
+}
