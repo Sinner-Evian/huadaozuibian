@@ -1,0 +1,252 @@
+{
+  "query": "奶奶辈用的，夹头发的，金属的，黑色的",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "铁丝发卡",
+      "also_called": [],
+      "family": "发饰工具",
+      "confidence": 0.425,
+      "model_confidence": 0.5,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 6,
+      "top_url": "https://zhuanlan.zhihu.com/p/159058336?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "外婆的头发总是有点乱，风一吹就像梅超风。\n我说，用发卡夹一下啊，我给你买？\n她摇头像拨浪鼓：不要不要。\n那用皮筋绑一下？\n散着好看。她瞪我一眼，像个小姑娘。\n有一天，和外婆去买菜。\n菜市场里，有一间小小的杂货铺，有最普通的那种钢丝发卡。\n我开始掏钱：买一板，才一块钱，很大一板，丢了也不心疼。\n她看了看 ，说：不，不是这种。\n不是这种？发卡不都是这样的吗？莫非你要带花的？我逗她。\n外婆摇头。\n这个，有没有银色的？\n银色的？没有。\n店员摇头。\n我却突然明白了。\n黑色的发卡，是为黑头发设计的，隐在发间，保持整洁。\n但夹在",
+      "author": "主持人褚笑",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    },
+    {
+      "name": "弹簧鸭嘴夹",
+      "also_called": [
+        "鸭嘴夹",
+        "弹簧发夹",
+        "横夹"
+      ],
+      "family": "发饰",
+      "confidence": 0.372,
+      "model_confidence": 0.12,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 150,
+      "top_url": "https://zhuanlan.zhihu.com/p/66429671?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "侧分的卷发，配上几根彩色一字夹，交错组合，瞬间让小仙女的气质更加甜美讨喜。▼\n两支水滴型彩色发夹，搭配彩色皮筋扎起的多节小辫，也是可爱的不要不要的。▼\n白色一字夹配上图案造型，也是非常清新又高雅，非常配合搭配小礼服，公主范十足。▼\n发夹可以单侧，也可以双侧，双侧点缀也是一样美美哒。▼\n不同款式的一字夹，可以自由组合，因为一字夹面积小，款式简洁，即使是彩虹色，也并没有显得杂乱，反而让少女气息扑面而来。▼\n小仙女们有没有被这些发夹的造型吸引呢？\n不仅是关晓彤，不少女明星的头发上都可以看到发夹的身影。\n我们先来看看发夹的",
+      "author": "丫七",
+      "reason": "老式一字弹簧金属夹常被老年人用于后脑勺盘发，多为黑色，属奶奶辈常用款。"
+    },
+    {
+      "name": "钢丝发卡",
+      "also_called": [
+        "老式钢丝发夹",
+        "铁丝发卡",
+        "波浪一字夹"
+      ],
+      "family": "发饰",
+      "confidence": 0.352,
+      "model_confidence": 0.52,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 6,
+      "top_url": "https://zhuanlan.zhihu.com/p/159058336?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "外婆的头发总是有点乱，风一吹就像梅超风。\n我说，用发卡夹一下啊，我给你买？\n她摇头像拨浪鼓：不要不要。\n那用皮筋绑一下？\n散着好看。她瞪我一眼，像个小姑娘。\n有一天，和外婆去买菜。\n菜市场里，有一间小小的杂货铺，有最普通的那种钢丝发卡。\n我开始掏钱：买一板，才一块钱，很大一板，丢了也不心疼。\n她看了看 ，说：不，不是这种。\n不是这种？发卡不都是这样的吗？莫非你要带花的？我逗她。\n外婆摇头。\n这个，有没有银色的？\n银色的？没有。\n店员摇头。\n我却突然明白了。\n黑色的发卡，是为黑头发设计的，隐在发间，保持整洁。\n但夹在",
+      "author": "主持人褚笑",
+      "reason": "奶奶辈最常用的黑色金属细钢丝夹，用于夹碎发、盘发，搜索结果中老款铁丝发卡被明确描述为老人常用。"
+    },
+    {
+      "name": "带齿发箍",
+      "also_called": [
+        "老人发箍",
+        "带齿防滑发卡"
+      ],
+      "family": "发饰",
+      "confidence": 0.3063,
+      "model_confidence": 0.28,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 29,
+      "top_url": "https://www.zhihu.com/question/27747002/answer/1893031954?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "二、丸子头抓夹\n丸子头想要扎得完美，真不是一件容易的事情，反正我自己就是这样，每次扎出的效果都一样，光秃秃地一颗放在头顶，不是太小，就是太散。也在网上找过很多特别漂亮蓬松的丸子头教程，至今还没学会到底怎么扎，很无奈......\n前段时间无意发现了这个小玩意儿，跟丸子头简直就是绝搭！\n扎完丸子之后，就把它夹在丸子底部就好，正好把小小的三颗爱心珍珠都透出来，一秒就把丸子头给显得精致了许多，随意的同时又有了一点点小心机在里边，绝绝子。\n并且它的本身又不大，不管你搭配什么样的衣服都不突兀，超级看好！这类丸子头抓夹还有很多特",
+      "author": "",
+      "reason": "黑色金属带齿发箍是奶奶辈洗脸、收碎发的常见老款发饰，与'夹头发、金属、黑色'吻合。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "铁丝发卡",
+    "aliases": [
+      "钢丝发卡",
+      "黑色发卡",
+      "小黑夹",
+      "毛夹",
+      "浏海夹",
+      "边夹",
+      "老人带勾发卡",
+      "老太太铁丝发卡"
+    ],
+    "regions": [
+      {
+        "region": "未指明",
+        "word": "钢丝发卡",
+        "url": "https://zhuanlan.zhihu.com/p/159058336?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "未指明",
+        "word": "老人带勾发卡",
+        "url": "https://www.zhihu.com/question/518914283/answer/2367574807?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "未指明",
+        "word": "老太太铁丝发卡",
+        "url": "https://www.zhihu.com/question/518914283/answer/2367574807?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "一字夹",
+        "trait": "又叫小黑夹、毛夹、浏海夹、边夹，也有波浪跟U形状",
+        "best_for": "编发发型的隐藏辅助工具、浏海过渡期、简单排列当装饰",
+        "url": "https://www.zhihu.com/question/599651673/answer/3018265956?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "选发卡分实用（固定头发、好用耐用）和不那么实用（好看、搭配发型）两类来考虑",
+        "author": "久违i",
+        "url": "https://www.zhihu.com/question/646207178/answer/3412611333?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0
+      }
+    ],
+    "debates": [
+      {
+        "title": "外婆是否该用发卡",
+        "stance_a": "外孙女建议用发卡或皮筋把头发夹/绑一下",
+        "stance_b": "外婆觉得散着好看，摇头拒绝",
+        "url": "https://zhuanlan.zhihu.com/p/159058336?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "hairpin",
+        "note": "细的U形金属别针",
+        "url": "https://dictionary.cambridge.org/es/diccionario/chino-simplificado-ingles/%E5%8F%91%E5%8D%A1"
+      },
+      {
+        "lang": "en",
+        "term": "bobby pin",
+        "note": "",
+        "url": "http://law.sczil.com/a300068"
+      }
+    ],
+    "sources": [
+      {
+        "title": "一枚银发卡 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/159058336?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "主持人褚笑"
+      },
+      {
+        "title": "穿长裤骑山地车的时候露在外面的链条经常容易挂到裤脚,把裤子弄脏,大家有什么好招吗? - 知乎",
+        "url": "https://www.zhihu.com/question/625902329/answer/3251941870?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5,
+        "author": ""
+      },
+      {
+        "title": "理发 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/72925288?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": ""
+      },
+      {
+        "title": "有什么好看的发饰? - 知乎",
+        "url": "https://www.zhihu.com/question/27747002/answer/2047459214075892660?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "云云儿"
+      },
+      {
+        "title": "才知道,黑色发卡还隐藏4个作用,知道的人不多,回家快找出来 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/208292575?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "生活坊"
+      },
+      {
+        "title": "有没有人知道类似于这种带勾的老人家用的发夹在哪里可以买到?要银白色金属带勾的那种? - 知乎",
+        "url": "https://www.zhihu.com/question/518914283/answer/2367574807?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "有哪些好看又平价的发夹推荐? - 知乎",
+        "url": "https://www.zhihu.com/question/599651673/answer/3018265956?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "深秋的黎明"
+      },
+      {
+        "title": "那个和发带很像的,但是没有松紧带,而是用软铁丝一样的材质,外面有一层布裹着,有谁知道这个东西叫啥吗? - 知乎",
+        "url": "https://www.zhihu.com/question/411859859/answer/1387782988?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "qwertyuiop"
+      },
+      {
+        "title": "怎么挑选适合自己的发夹? - 知乎",
+        "url": "https://www.zhihu.com/question/638601182/answer/3360116468?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "北村萝莉欺我"
+      },
+      {
+        "title": "年轻女孩该怎么选择发卡? - 知乎",
+        "url": "https://www.zhihu.com/question/646207178/answer/3412611333?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "久违i"
+      },
+      {
+        "title": "发卡英语怎么写-\n法律百科-找法网",
+        "url": "http://law.sczil.com/a300068",
+        "vote": 0,
+        "author": "找法网"
+      },
+      {
+        "title": "发卡 in English - Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/es/diccionario/chino-simplificado-ingles/%E5%8F%91%E5%8D%A1",
+        "vote": 0,
+        "author": "Cambridge Dictionary"
+      },
+      {
+        "title": "发卡的英文翻译",
+        "url": "https://m.shuashuati.com/vw/12129538.html",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "object",
+    "block_labels": {
+      "regions": {
+        "label": "各地怎么叫",
+        "icon": "🗺️"
+      },
+      "varieties": {
+        "label": "有哪些种类",
+        "icon": "🔧"
+      },
+      "insider": {
+        "label": "用起来的门道",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 18.78,
+    "generated_at": "2026-11-14T09:47:03+00:00"
+  }
+}
