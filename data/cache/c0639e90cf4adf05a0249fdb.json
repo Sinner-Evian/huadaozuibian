@@ -1,0 +1,123 @@
+{
+  "query": "关于黑客松的一些评价包括性质是如何的",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "编程竞赛",
+      "also_called": [
+        "算法赛",
+        "代码比赛"
+      ],
+      "family": "竞赛",
+      "confidence": 0.285,
+      "model_confidence": 0.1,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 144,
+      "top_url": "https://zhuanlan.zhihu.com/p/152198566?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "可惜，这些都是不好的比赛习惯——甚至很多细节有许多同学并不会注意到，例如模板/标程直接拷贝粘贴也是坏习惯之一。在各类比赛上，独立完成（个人或组队时）成为强制要求之后，没了你觉得并不重要、你自己也能想出来的「题意」、「思路」和「提示」，你完成题目时真的还有这么顺利吗？没有了群友提供的数据和对拍程序，你真的还能保持这么高的通过率吗？更不用提不少同学也会找找「代打」……\n记住这个公式：\n真正的 Rating = 你的 Rating - 不好的比赛习惯给你带来的 Rating\n这个问题更多地是个观念问题。我接触到的很多选手",
+      "author": "Dai@NeverLand",
+      "reason": "同为技术类限时活动，但侧重排名而非产品原型。"
+    },
+    {
+      "name": "黑客松",
+      "also_called": [
+        "黑客马拉松",
+        "Hackathon"
+      ],
+      "family": "编程活动",
+      "confidence": 0.2222,
+      "model_confidence": 0.62,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 3,
+      "top_url": "https://zhuanlan.zhihu.com/p/2054167642165057497?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "具身智能学习资料汇总： github.com/Xbotics-Embo...\n 具身智能求职/实习信息汇总： github.com/Xbotics-Embo...\n你想要的这里都有~~\n最近发现一个很有意思的变化：具身智能比赛，突然爆发了。\n尤其赶上暑假，各类机器人挑战赛、黑客松、训练营、企业开放平台赛，一股脑全冒了出来。朋友圈里每天都有新的报名链接，微信群也在转：“这个比赛靠谱吗？”“只有几天时间，能做出东西吗？”“我是新手，去了会不会被虐？”\n聊了一圈下来，我最大的感受是：很多同学参加比赛，其实是带着焦虑和模糊",
+      "author": "Xbotics 社区",
+      "reason": "描述直接指向黑客松，用户询问的是它的性质与外界评价。"
+    },
+    {
+      "name": "创业孵化营",
+      "also_called": [
+        "创业训练营",
+        "孵化计划"
+      ],
+      "family": "创业活动",
+      "confidence": 0.0682,
+      "model_confidence": 0.18,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 3,
+      "top_url": "https://zhuanlan.zhihu.com/p/2060315576011055769?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "导语\n新手村次元是由东莞新手村次元文化科技有限责任公司运营的全国首创游戏式运营创业孵化平台，2025年于东莞松山湖高新技术产业开发区正式成立。\n平台以游戏化机制为底层设计语言，将青年就业创业的全流程重构为一条可拆解、可参与、可验证的渐进式成长路径。区别于传统孵化器以成熟项目为服务对象的模式，新手村次元将孵化起点前置至青年成长的初始阶段——从一场活动、一次任务、一个项目入手，逐步构建能力、积累经验、连接资源，最终走向就业实践与创业孵化。\n本文从定位定义、设计理念、平台架构、核心价值及行业比较五个维度，对新手村次元进行",
+      "author": "新手村次元",
+      "reason": "同为限时组队产出项目的活动形态，常与黑客松被混谈。"
+    },
+    {
+      "name": "创客嘉年华",
+      "also_called": [
+        "创客马拉松",
+        "Maker Faire"
+      ],
+      "family": "创客活动",
+      "confidence": 0.0227,
+      "model_confidence": 0.06,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 1,
+      "top_url": "https://www.zhihu.com/question/325537387/answer/692711216?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "创客嘉年华是一场面向社会大众的科技狂欢节，是宣传创客文化的盛会，由在创客行业内具有一定知名度的蘑菇云创客空间来举办。在创客嘉年华上创客们可以亲自动手来制作和体验科技带来的变化和源动力。\n创客嘉年华来自民间，在草根中发酵而生，逐渐成长壮大，如今已在北京、上海、深圳等多地成功举办过多场创客嘉年华，并以开源联合的互联网方式，在全国二线城市陆续展开。\n截至2018年，累计吸引了超过十万人次参与过创客嘉年华，影响力覆盖几百万人次。\n上面是2018年上海创客嘉年华的部分照片\n更多照片可以查看下面的链接\n live.photop",
+      "author": "",
+      "reason": "同属动手造物、现场展示的活动类型，容易被笼统称为黑客松。"
+    }
+  ],
+  "clarify": {
+    "question": "你印象里的场景更接近哪一种：一屋子人连续几十小时写代码做出可演示的小作品，还是围绕商业计划做培训和对接资源？",
+    "options": [
+      "连续通宵写代码、最后上台演示原型",
+      "听课程、改商业计划、对接投资和资源"
+    ],
+    "source": "model"
+  },
+  "card": {
+    "name": "",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [],
+    "category": "general",
+    "block_labels": {
+      "regions": {
+        "label": "不同说法与称呼",
+        "icon": "🏷️"
+      },
+      "varieties": {
+        "label": "相近或易混的事物",
+        "icon": "🔀"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 7,
+    "cached": false,
+    "warnings": [],
+    "need_clarify": true,
+    "elapsed_sec": 10.3,
+    "generated_at": "2026-11-15T04:53:56+00:00"
+  }
+}
