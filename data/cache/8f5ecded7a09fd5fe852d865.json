@@ -1,0 +1,119 @@
+{
+  "query": "有一首歌我忘了，英文歌，调是那种一开始是一段静止，然后是一段平调然后是二声上扬调，是啥歌，挺经典的",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "YesterdayOnceMore",
+      "also_called": [
+        "昨日重现"
+      ],
+      "family": "抒情流行",
+      "confidence": 0.435,
+      "model_confidence": 0.3,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 79,
+      "top_url": "https://www.zhihu.com/question/607268309/answer/3143828168?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "《yesterday once more》\n《Yesterday Once More》（昨日重现），是卡朋特乐队1973年专辑《Now & Then》的主打歌，词曲作者为理查德·卡朋特和约翰·贝蒂斯。\n这首单曲在告示牌百强单曲榜最高排名达第二位，仅次于吉姆·克罗切的《Bad, Bad Leroy Brown》。这也是卡朋特乐队的主打歌第五次排名第二，次数之多仅次于麦当娜。在当代成人单曲榜最高排名则为第一，是两人歌曲四年内第八次登上榜首。《昨日重现》是卡朋特乐队全球最畅销唱片、全英最畅销单曲，曾登上排行榜第二位。\n1",
+      "author": "",
+      "reason": "经典英文老歌，前奏后进入平稳叙述性主歌，副歌有明显上扬，符合“静止—平调—上扬”的旋律轮廓。"
+    },
+    {
+      "name": "RightHereWaiting",
+      "also_called": [
+        "此情可待"
+      ],
+      "family": "抒情摇滚",
+      "confidence": 0.272,
+      "model_confidence": 0.13,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 21,
+      "top_url": "https://www.zhihu.com/question/25920552/answer/230386633?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "Right here waiting - Richard Marx\n小时候欧美经典金曲榜中Top10常驻的一首曲子。我爹会唱，我娘很爱听。家里常常单曲循环，调子歌词我都烂熟于心。\n长大一点学了钢琴，它又正巧属于我能弹的难度范畴，自然而然地成了她的常点曲目。我虽没有遗传到我爹的好嗓子，哼哼还是在调的。\n我爹常出差，每次一弹琴，我娘就会说：“弹Right here waiting.” \n于是我弹琴、唱歌，她坐在扶手椅上静静地听。一曲终了，她说这首歌歌词很美，夕照下脸上的表情多么柔和。我知道她肯定是想我爹了。\nOcean",
+      "author": "明石中宫",
+      "reason": "钢琴安静开场，主歌平铺，副歌上扬，属于大众记忆度高但歌名易忘的经典英文歌。"
+    },
+    {
+      "name": "TheSoundofSilence",
+      "also_called": [
+        "寂静之声"
+      ],
+      "family": "民谣摇滚",
+      "confidence": 0.2055,
+      "model_confidence": 0.25,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 12,
+      "top_url": "https://zhuanlan.zhihu.com/p/554128225?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "好久没有翻译英文歌词了，突然又反复地听到了这首，尝试自己翻译一下。\nThe sound of silence\n沉默的喧嚣\nSimon & Garfunkel\nHello darkness my old friend.\n你好 老友 幽冥君\nI’ve come to talk with U again.\n我又来找你谈谈心\nBecause a vision softly creeping.\n只缘一个愿景悄悄爬过\nLeft its seeds while I was sleeping.\n趁我熟睡种下梦\nAnd the vi",
+      "author": "生非异",
+      "reason": "开头近乎静止的低吟，主歌平缓推进，副歌段落音高上扬，是常被记住旋律却记不起名字的经典。"
+    },
+    {
+      "name": "MyHeartWillGoOn",
+      "also_called": [
+        "我心永恒"
+      ],
+      "family": "电影原声流行",
+      "confidence": 0.1855,
+      "model_confidence": 0.22,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 9,
+      "top_url": "https://zhuanlan.zhihu.com/p/138572315?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "And my heart will go on and on \n我心将与你相偎依 \nLove can touch us one time \n我们被爱触动 \nAnd last for a lifetime \n直到生命的最终 \nAnd never let go till we've gone \n都不会与我们离弃 \nLove was when I loved you \n爱是当我爱你 \nOne true time I hold to \n真正的拥有你 \nIn my life we'll always go on \n我们就会永",
+      "author": "极速钢琴教材",
+      "reason": "前奏安静，主歌平缓，副歌大幅上扬，经典度极高，符合模糊哼唱时最难定位的旋律结构。"
+    }
+  ],
+  "clarify": {
+    "question": "你印象中那段“上扬”是出现在歌曲一开始的哼唱段落，还是要等唱了几句歌词之后才明显出现？",
+    "options": [
+      "一开口没多久就出现上扬旋律",
+      "先听一段较长平稳叙述，后面才明显上扬"
+    ],
+    "source": "model"
+  },
+  "card": {
+    "name": "",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [],
+    "category": "music",
+    "block_labels": {
+      "regions": {
+        "label": "在哪些场合被唱起",
+        "icon": "🎪"
+      },
+      "varieties": {
+        "label": "不同版本与翻唱",
+        "icon": "🎚️"
+      },
+      "insider": {
+        "label": "关于这首歌的门道",
+        "icon": "🎧"
+      },
+      "debates": {
+        "label": "听众在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "外语版与译名",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 7,
+    "cached": false,
+    "warnings": [],
+    "need_clarify": true,
+    "elapsed_sec": 13.27,
+    "generated_at": "2026-11-15T04:47:43+00:00"
+  }
+}
