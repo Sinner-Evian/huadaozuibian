@@ -1,0 +1,294 @@
+{
+  "query": "小时候经常玩那个陀螺就是呃一个塑料的一个条然后插进那个一个一个玩具里吧然后之后把陀螺按上去之后使劲拽那个塑料条陀螺就会在地上快速的旋转然后当时我忘了当时整个陀螺是橘色的然后当时我爱看动画片儿来着然后就是那个橘色的那个陀螺儿我忘了叫啥名儿了",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "战斗陀螺",
+      "also_called": [
+        "陀螺战士",
+        "爆旋陀螺",
+        "Beyblade"
+      ],
+      "family": "齿条发射式竞技陀螺",
+      "confidence": 0.547,
+      "model_confidence": 0.62,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 54,
+      "top_url": "https://www.zhihu.com/question/511112649/answer/2321528127?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "要将车子的状态调整至最高境界，几乎与实际的车子一样深奥，能创造出用于激烈竞赛的车子，这已经远远超越了兴趣爱好的领域！而是一个美妙的世界！\n我的天啊！！童年的我被这段话深深地震撼到了！这简直就是所有当时喜欢玩四驱车的孩子的心声，我当时心里还在暗骂，你们这群愚蠢的大人怎么就不懂呢！甚至还想让我们严厉的班主任也看看这一集。\n然而，当我逐渐长大，也明白了四驱车不可能像动画中表现地那样，我一喊“旋风冲锋龙卷风”\n四驱车就会自己化身龙卷风越过赛道超越对手\n也知晓了我的“三角箭”并不会“走墙壁”\n唯一可能做到的貌似只有“急速蝮蛇",
+      "author": "彬帝",
+      "reason": "塑料条（齿条）插入发射器一拉即转，且有动画片对应，橘色可能指陀螺本体或包装配色，是这类玩法中最知名的动画联动产品。"
+    },
+    {
+      "name": "魔幻陀螺",
+      "also_called": [
+        "魔幻陀螺玩具"
+      ],
+      "family": "齿条发射式竞技陀螺",
+      "confidence": 0.1811,
+      "model_confidence": 0.2,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 24,
+      "top_url": "https://www.zhihu.com/question/599247335/answer/3511390989?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "眼看着六一儿童节就要到了，家里的小朋已经开始畅想着节日礼物了。\n因为每年儿童节我们都会给孩子准备礼物，儿童节已经是除了生日以外他最开心的日子了，\n不过作为家长，选择礼物肯定是既要让孩子喜欢，又要能寓教于乐最好了。\n这就比较考验家长的耐性了。\n之前我也写过一些给孩子礼物的推荐，大家有兴趣可以看看。\n刚好今年618已经开始了，各个平台都在做促销活动，就把最近入手的一些可以做礼物的好物也整理一下，大家有需要也可参考看看，趁优惠赶快入手一波。\n一、计客军棋\n之前给孩子也买过计客的华容道，孩子也很是喜欢。\n今年看到计客的军棋",
+      "author": "奶爸陪成长",
+      "reason": "同样用发射绳/齿条拉拽发射，国内有动画与玩具联动，颜色款式多，部分型号为橙色调。"
+    },
+    {
+      "name": "劲爆战士",
+      "also_called": [
+        "劲爆陀螺"
+      ],
+      "family": "国产动画联动陀螺",
+      "confidence": 0.1752,
+      "model_confidence": 0.1,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 13,
+      "top_url": "https://www.zhihu.com/question/617969009/answer/3173435375?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "劲爆战士的陀螺\n神兵小将的夜光武器\n巴啦啦小魔仙的能量棒\n雷速登闪电冲线的遥控车\n四驱兄弟的四驱车\n果宝特攻的机甲\n火力少年王的悠悠球\n铠甲勇士的武器，变身手环和变身腰带\n爆丸战士的爆丸\n洛洛历险记和超兽武装的模型玩具\n宝可梦的公仔\n游戏王的卡牌\n赛尔号，奥拉星，洛克王国，造梦西游的账号",
+      "author": "",
+      "reason": "国产陀螺题材动画的周边玩具，玩法同样为齿条发射，童年记忆易与同类动画混淆。"
+    },
+    {
+      "name": "飓风战魂",
+      "also_called": [
+        "战斗王飓风战魂"
+      ],
+      "family": "国产动画联动陀螺",
+      "confidence": 0.1484,
+      "model_confidence": 0.05,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 11,
+      "top_url": "https://zhuanlan.zhihu.com/p/697415664?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "儿童玩具主要可分为形象玩具、拼合和装配玩具、建筑和结构玩具、体育活动玩具、音乐发声玩具、技术玩具等多个品类，是为儿童身心发展提供物质条件的产品，什么儿童玩具的品牌较好呢，本文就为大家盘点并简单介绍十大儿童玩具品牌，一起了解下吧。\n儿童玩具十大品牌排行榜，\n1.LEGO乐高\n 最近乐高推出的泰坦尼克号玩具相信大家都有刷到过，而这个成立于1932年丹麦的玩具制造商，旗下积木产品的形状多达1300中，是由迷你人性、各种不同零件、塑料积木和齿轮共同组件拼接而成的积木玩具而享誉业界的全球大型玩具企业。\n2.MATTEL美泰玩",
+      "author": "人间过客",
+      "reason": "国产陀螺动画衍生玩具，发射方式与描述吻合，但整体配色偏金属与蓝红，橘色不是主要印象。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "战斗陀螺",
+    "aliases": [
+      "BEYBLADE",
+      "Beyblade",
+      "爆旋陀螺",
+      "陀螺"
+    ],
+    "regions": [
+      {
+        "region": "台湾",
+        "word": "战斗陀螺",
+        "url": "https://baike.sogou.com/v174519502.htm"
+      },
+      {
+        "region": "香港",
+        "word": "爆旋陀螺",
+        "url": "https://baike.sogou.com/v174519502.htm"
+      },
+      {
+        "region": "日本",
+        "word": "ベイブレード",
+        "url": "https://baike.sogou.com/v174519502.htm"
+      },
+      {
+        "region": "中国大陆",
+        "word": "战斗陀螺：特指《战斗王EX》之后大家玩的那种陀螺",
+        "url": "https://www.zhihu.com/question/511112649/answer/2322357151?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "初代爆旋陀螺",
+        "trait": "1999年7月开始由TAKARA发售，2001年、2002年在日本全国小学生之间引发热潮",
+        "best_for": "",
+        "url": "https://zhuanlan.zhihu.com/p/20688718?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "Metal Fight（钢铁战魂）",
+        "trait": "2008年开始展开的第2世代",
+        "best_for": "",
+        "url": "https://zhuanlan.zhihu.com/p/20688718?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "飓风战魂",
+        "trait": "大陀螺，配齿条发射器",
+        "best_for": "",
+        "url": "https://www.zhihu.com/question/511112649/answer/2326059516?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "小陀螺",
+        "trait": "最初的小型陀螺，有一个小的可以按的发射器",
+        "best_for": "",
+        "url": "https://www.zhihu.com/question/511112649/answer/2326059516?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "防守持久型容易获胜：质量重不易被弹出去，俯视形状越圆、圆面积越大越不易倒地，横向呈扁平状。",
+        "author": "电线杆唱唱",
+        "url": "https://www.zhihu.com/question/21482346/answer/678390528?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 13
+      },
+      {
+        "text": "攻击选择六边形暴击的攻击环，防御看准圆重防一体；常规对战建议圆重防的防御形，对方质量很轻的持久形时可用六边形暴击的攻击形一击必杀。",
+        "author": "bound",
+        "url": "https://www.zhihu.com/question/63849548/answer/823457921?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      }
+    ],
+    "debates": [
+      {
+        "title": "陀螺原本是否为“战斗”玩具",
+        "stance_a": "陀螺原本不是哪个动画发明的，也不涉及“战斗”或“PVP”内容，就是传统玩具，后来因动画、真人剧才作为“战斗玩具”重新焕发生机",
+        "stance_b": "",
+        "url": "https://www.zhihu.com/question/511112649/answer/2322357151?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "哪部动画带火了陀螺玩具",
+        "stance_a": "《战斗陀螺》动画改变了小孩子心目中的陀螺形象，第一次让陀螺脱离鞭子抽打、能够自由旋转",
+        "stance_b": "童年因动画风靡的玩具中流行过战斗陀螺，后来有了飓风战魂那种大陀螺和齿条发射器",
+        "url": "https://zhuanlan.zhihu.com/p/72411363?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "beyblade",
+        "note": "最初指1999年7月开始由TAKARA发售的现代版贝独乐玩具，即俗称的“战斗陀螺”",
+        "url": "https://baike.sogou.com/v174519502.htm"
+      },
+      {
+        "lang": "en",
+        "term": "Beyblade: Metal Fusion",
+        "note": "即《战斗陀螺：钢铁奇兵》，英文版动画名称",
+        "url": "https://www.bukids.com/41507.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "游戏王卡片考据巡礼第八弹——【疾行机人】 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/22315933?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 68,
+        "author": ""
+      },
+      {
+        "title": "童年记忆中有哪些因为动画而风靡一时的玩具? - 知乎",
+        "url": "https://www.zhihu.com/question/511112649/answer/2321528127?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 54,
+        "author": "彬帝"
+      },
+      {
+        "title": "发射!爆旋!对战!——BEYBLADE(战斗陀螺)的历史回顾 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/20688718?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 34,
+        "author": ""
+      },
+      {
+        "title": "怎样设计战斗陀螺才能在陀螺大战中获胜? - 知乎",
+        "url": "https://www.zhihu.com/question/21482346/answer/678390528?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 13,
+        "author": "电线杆唱唱"
+      },
+      {
+        "title": "童年记忆中有哪些因为动画而风靡一时的玩具? - 知乎",
+        "url": "https://www.zhihu.com/question/511112649/answer/2322357151?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 7,
+        "author": ""
+      },
+      {
+        "title": "谁还记得这部动画?曾经风靡点播台,90后一定都买过它的玩具 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/72411363?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "知乎用户wFuxQ0"
+      },
+      {
+        "title": "日常通勤解压好物,FEGVE费戈胖三叶、玄月指尖陀螺赏玩 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2036189050244166174?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "李白有话说"
+      },
+      {
+        "title": "激情对战,欧贝思玩具的花样战斗陀螺 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/150312704?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "知舟天猫入驻"
+      },
+      {
+        "title": "什么形状的陀螺战斗力最强? - 知乎",
+        "url": "https://www.zhihu.com/question/63849548/answer/823457921?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "bound"
+      },
+      {
+        "title": "童年记忆中有哪些因为动画而风靡一时的玩具? - 知乎",
+        "url": "https://www.zhihu.com/question/511112649/answer/2326059516?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "sdejsjgdnstrsssse"
+      },
+      {
+        "title": "陀螺品牌有哪些,推荐5个中高端的名牌陀螺 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/689388464?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "推荐排行榜"
+      },
+      {
+        "title": "童年怀旧抽打陀螺藏着不少门道 从选材到发力你未必全清楚 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2101276633072145743?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "淘淘收平台"
+      },
+      {
+        "title": "beyblade - 搜狗百科",
+        "url": "https://baike.sogou.com/v174519502.htm",
+        "vote": 0,
+        "author": "鸽子"
+      },
+      {
+        "title": "《战斗陀螺:钢铁奇兵》Beyblade: Metal Fusion英文版 第一季 [全13集] - Bukids陪伴计划",
+        "url": "https://www.bukids.com/41507.html",
+        "vote": 0,
+        "author": "Bukids"
+      },
+      {
+        "title": "外国陀螺叫什么名字 - 专题 - 问知网",
+        "url": "http://ask.sczil.com/tag_waiguotuoluojiaoshenmemingzi",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "object",
+    "block_labels": {
+      "regions": {
+        "label": "各地怎么叫",
+        "icon": "🗺️"
+      },
+      "varieties": {
+        "label": "有哪些种类",
+        "icon": "🔧"
+      },
+      "insider": {
+        "label": "用起来的门道",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 20.75,
+    "generated_at": "2026-11-15T06:24:07+00:00"
+  }
+}
