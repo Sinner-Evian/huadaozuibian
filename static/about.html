@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于「话到嘴边」· 作品说明</title>
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 32 32&quot;&gt;&lt;text y=&quot;26&quot; font-size=&quot;26&quot;&gt;💭&lt;/text&gt;&lt;/svg&gt;">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/about.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <div class="brand">
+      <span class="brand-mark">话到嘴边</span>
+      <span class="brand-sub">Tip of the Tongue</span>
+    </div>
+    <a class="btn-ghost" href="/">← 回到应用</a>
+  </div>
+</header>
+
+<main class="wrap about">
+
+  <!-- ① 一句话定位 -->
+  <section class="hero-block">
+    <div class="eyebrow"><span class="eb-num">01</span>作品说明 · 一句话定位</div>
+    <h1 class="about-h1">说不清名字，也该得到一个像样的答案。</h1>
+    <p class="about-lead">
+      用一句大白话描述你想不起名字的东西——食物、歌、文件、记忆、物件——
+      系统给出一张结构化知识卡，卡上每一条结论都挂着知乎原文链接。
+    </p>
+  </section>
+
+  <!-- ② 赛道 -->
+  <section class="sec">
+    <h2 class="sec-h2"><span class="num">02</span>参赛赛道</h2>
+    <div class="track-card">
+      <div class="track-name">AI × 知识与探索</div>
+      <div class="track-desc">
+        多语言环境的知识检索、跨语言信息理解与对比
+      </div>
+      <p class="track-note">
+        知识卡的第五个区块固定是「跨语言」：中文社区里沉淀的经验，
+        用英文说出来是什么、哪些概念在外语里根本没有对应词。
+        中文互联网的经验资产，第一次能被非中文使用者够到。
+      </p>
+    </div>
+  </section>
+
+  <!-- ③ 为什么只有知乎能做 -->
+  <section class="sec">
+    <h2 class="sec-h2"><span class="num">03</span>为什么只有知乎能做</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-k">01</div>
+        <h3>赞同数驱动的候选排序</h3>
+        <p>
+          候选排名不靠模型自信，而靠「这个说法在社区里被多少人赞同过」。
+          赞同数是一个<b>公开、可核验、由真人投出来</b>的信号。
+        </p>
+      </div>
+      <div class="why-card">
+        <div class="why-k">02</div>
+        <h3>观点对照单独成块</h3>
+        <p>
+          知识卡里「大家在争什么」是独立区块，并排列出正反两方。
+          知乎的一问多答结构天然保留分歧，而不是压成一个标准答案。
+        </p>
+      </div>
+      <div class="why-card">
+        <div class="why-k">03</div>
+        <h3>每条结论可点回原文</h3>
+        <p>
+          卡上每一行右侧都有「来源 ↗」。结论不是 AI 说的，
+          是某位答主在某个问题下写的，点进去能看到完整上下文和评论区。
+        </p>
+      </div>
+    </div>
+    <div class="callout">
+      <b>换成通用大模型或百科，这三点都不成立。</b>
+      通用大模型给的是一个自信的句子，你无法验证它从哪来、有多少人认同、
+      有没有人反对；百科给的是一个没有分歧的词条，天然抹掉了观点对照。
+      而「东北冬天街边那个橘色坑洼的东西」这类描述，答案恰恰藏在
+      真人的回忆和争论里，不在任何结构化数据库中。
+    </div>
+  </section>
+
+  <!-- ④ 六步编排 -->
+  <section class="sec">
+    <h2 class="sec-h2"><span class="num">04</span>六步编排架构<span class="h2-note">S1→S2b→S2→S3→S4→S5→S6</span></h2>
+    <div class="flow">
+      <div class="step">
+        <div class="step-id">S1</div>
+        <div class="step-body">
+          <h4>候选生成</h4>
+          <p>把大白话拆成特征词，给出 3–5 个跨品类候选</p>
+          <code>直答 /v1/chat/completions</code>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-id">S2b</div>
+        <div class="step-body">
+          <h4>社区直检</h4>
+          <p>拿用户原话直接搜知乎，从真实讨论里反向抽实体名</p>
+          <code>知乎搜索 + 直答</code>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-id">S2</div>
+        <div class="step-body">
+          <h4>证据检索</h4>
+          <p>每个候选并发搜一次，取命中数、最高赞、特征命中</p>
+          <code>知乎搜索 /content/zhihu_search</code>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-id">S3</div>
+        <div class="step-body">
+          <h4>三因子重排</h4>
+          <p>模型判断 × 社区热度 × 特征吻合，合并同义候选</p>
+          <code>本地计算，不调接口</code>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-id">S4</div>
+        <div class="step-body">
+          <h4>追问判定</h4>
+          <p>分不开就跨族反问，选项只用感官描述、不含答案词</p>
+          <code>直答（仅在需要重生成时）</code>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-id">S5</div>
+        <div class="step-body">
+          <h4>深度取证</h4>
+          <p>按品类并发 3 路知乎 + 1 路全网；争议复用 S2 结果</p>
+          <code>知乎搜索 ×3 + 全网搜索 ×1</code>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-id">S6</div>
+        <div class="step-body">
+          <h4>成卡归纳</h4>
+          <p>只归纳片段内事实，找不到依据就留空，绝不编造</p>
+          <code>直答 /v1/chat/completions</code>
+        </div>
+      </div>
+    </div>
+    <p class="flow-note">
+      S2b 是挂在 S1 之后的<b>旁路</b>，不算独立一步：它和 S1 一起产出候选，
+      让「模型猜的」和「社区说的」进同一个候选池，再由 S3 用同一套证据标准裁决——
+      这是全流程里最关键的设计。
+    </p>
+  </section>
+
+  <!-- ⑤ 品类自适应骨架 -->
+  <section class="sec">
+    <h2 class="sec-h2"><span class="num">05</span>品类自适应骨架</h2>
+    <p class="sec-lead">
+      同一套证据结构，七套预设骨架 + 一套兜底。六个区块的 key 永远不变，
+      变的是每个 key 在不同品类下的语义、标签和检索词。
+      对一首歌问「有哪些品种」没有意义，它该问的是「翻唱与原唱」；
+      对身体不适问「各地怎么叫」更荒谬，它该问的是「别人怎么描述这种感觉」。
+      没预设过的领域自动落到 <code>general</code>，用中立措辞兜住。
+    </p>
+    <div class="tbl-wrap">
+      <table class="schema-tbl">
+        <thead>
+          <tr>
+            <th>品类</th><th>regions</th><th>varieties</th>
+            <th>insider</th><th>debates</th><th>crosslang</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cat"><code>food</code><span>食物</span></td>
+            <td>各地怎么叫</td><td>有哪些品种</td><td>内行才知道的事</td>
+            <td>大家在争什么</td><td>换种语言怎么说</td>
+          </tr>
+          <tr>
+            <td class="cat"><code>music</code><span>音乐</span></td>
+            <td>在哪些场合被唱起</td><td>不同版本与翻唱</td><td>关于这首歌的门道</td>
+            <td>听众在争什么</td><td>外语版与译名</td>
+          </tr>
+          <tr>
+            <td class="cat"><code>doc</code><span>文件</span></td>
+            <td>不同场景下的版本</td><td>常见模板与格式</td><td>签之前要注意什么</td>
+            <td>容易起纠纷的条款</td><td>外文版与术语</td>
+          </tr>
+          <tr>
+            <td class="cat"><code>media</code><span>影视与记忆</span></td>
+            <td>在哪播过、哪代人看过</td><td>系列作品与版本</td><td>考据与冷知识</td>
+            <td>观众在争什么</td><td>原名与各地译名</td>
+          </tr>
+          <tr>
+            <td class="cat"><code>object</code><span>物品</span></td>
+            <td>各地怎么叫</td><td>有哪些种类</td><td>用起来的门道</td>
+            <td>大家在争什么</td><td>换种语言怎么说</td>
+          </tr>
+          <tr>
+            <td class="cat"><code>person</code><span>人物</span></td>
+            <td>不同圈层怎么称呼</td><td>容易混淆的相似者</td><td>关于 TA 的冷知识</td>
+            <td>口碑与争议</td><td>外文名与海外认知</td>
+          </tr>
+          <tr>
+            <td class="cat"><code>symptom</code><span>身体状况</span></td>
+            <td>别人怎么描述这种感觉</td><td>可能相关的几种情况</td><td>医生和有经验的人怎么说</td>
+            <td>说法分歧与要不要就医</td><td>英文怎么描述</td>
+          </tr>
+          <tr>
+            <td class="cat"><code>general</code><span>兜底</span></td>
+            <td>不同说法与称呼</td><td>相近或易混的事物</td><td>内行才知道的事</td>
+            <td>大家在争什么</td><td>换种语言怎么说</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="flow-note">
+      S5 的检索词同样按品类取：food 问「品种 区别」，
+      music 问「翻唱 原唱 版本 现场版」，doc 问「模板 格式 必备条款」。
+      配置集中在 <code>core/schemas.py</code>，是唯一事实源。
+    </p>
+  </section>
+
+  <!-- ⑥ 三因子重排 -->
+  <section class="sec">
+    <h2 class="sec-h2"><span class="num">06</span>三因子重排，与一个真实教训</h2>
+    <div class="formula">
+      final = 0.35 × 模型置信度 ＋ 0.25 × 归一化最高赞 ＋ <b>0.40 × 特征吻合度</b>
+    </div>
+    <div class="case">
+      <div class="case-tag">真实案例</div>
+      <p>
+        初版公式是「模型 0.6 + 热度 0.4」，没有特征吻合这一项。
+        结果用户输入「冬天东北街头，橘色，皮坑坑洼洼，烤着吃，有的干有的稀」时，
+        <b>「烤椪柑」靠一篇 233 赞的高票回答排到了第一</b>——
+        可那篇回答通篇没提「有的干有的稀」。
+      </p>
+      <p>
+        高赞只说明<b>这个话题热</b>，不说明<b>它就是用户要找的那个东西</b>。
+        于是加入第三项：用户描述里的特征词，在该候选的知乎讨论正文和评论里
+        实际出现了多少比例，并给到最高权重 0.40。
+        改完之后，带「干瓤/稀瓤」特征的「地瓜」稳定胜出。
+      </p>
+      <p class="case-concl">
+        这就是为什么不给点赞数更高权重：
+        <b>热度是相关性的弱信号，特征命中才是强信号。</b>
+      </p>
+    </div>
+  </section>
+
+  <!-- ⑦ 实测数据 -->
+  <section class="sec">
+    <h2 class="sec-h2"><span class="num">07</span>实测数据</h2>
+    <div class="metrics">
+      <div class="metric"><div class="m-num">18<span>s</span></div><div class="m-k">冷启动</div></div>
+      <div class="metric"><div class="m-num">&lt;50<span>ms</span></div><div class="m-k">缓存命中</div></div>
+      <div class="metric"><div class="m-num">10–12<span>次</span></div><div class="m-k">单次接口调用</div></div>
+      <div class="metric"><div class="m-num">7<span>s</span></div><div class="m-k">候选首次可见</div></div>
+    </div>
+    <div class="tbl-wrap">
+      <table class="schema-tbl compact">
+        <thead><tr><th>品类</th><th>实测答案</th><th>出处条数</th><th>跨语言条数</th><th>耗时</th></tr></thead>
+        <tbody>
+          <tr><td>食物</td><td>地瓜</td><td>20</td><td>4</td><td>18.2s</td></tr>
+          <tr><td>物体</td><td>铁丝发卡</td><td>13</td><td>2</td><td>18.8s</td></tr>
+          <tr><td>文件</td><td>租赁合同</td><td>15</td><td>1</td><td>17.4s</td></tr>
+          <tr><td>记忆</td><td>《戴帽子的猫》动画剧集</td><td>13</td><td>3</td><td>19.3s</td></tr>
+          <tr><td>歌</td><td>《青春大概》</td><td>11</td><td>0</td><td>19.6s</td></tr>
+          <tr><td>人物</td><td>邬思道</td><td>14</td><td>1</td><td>21.6s</td></tr>
+          <tr><td>身体</td><td>急性阑尾炎</td><td>15</td><td>2</td><td>19.3s</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="flow-note">
+      所有出处链接均来自接口返回的 <code>Url</code> 字段，无一条由程序拼接。
+      渐进渲染让候选在 7 秒左右就能看到，不必干等整卡。
+    </p>
+  </section>
+
+  <!-- ⑧ 已知边界 -->
+  <section class="sec">
+    <h2 class="sec-h2"><span class="num">08</span>三个交互设计</h2>
+    <p class="sec-lead">
+      这三处都不是装饰，是为了让「说不清」这件事有出口。
+    </p>
+    <div class="tbl-wrap">
+      <table class="schema-tbl">
+        <thead>
+          <tr><th style="width:18%">设计</th><th style="width:26%">解决什么</th><th>怎么做的</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="cat"><code>换一换</code></td>
+            <td>候选里没有想要的，用户就卡死了</td>
+            <td>候选列表底部常驻。点击时把这一批实体名全部排除，重新检索并逼模型给真正不同的可能，换完仍是候选列表，不强迫用户先点一个。</td>
+          </tr>
+          <tr>
+            <td class="cat"><code>跨族追问</code></td>
+            <td>模型单轮判断容易自信答错</td>
+            <td>置信度不够时反问一次，选项只允许感官/场景描述（禁止出现候选名），且两个选项必须来自不同「族」，另给「都不是，我自己挑」的出口。</td>
+          </tr>
+          <tr>
+            <td class="cat"><code>会话记忆</code></td>
+            <td>「刚才那家」「上一个」接不上</td>
+            <td>前端保留最近三轮「原话 → 确认实体」，随请求上传。关系型追问（多远、哪个近）不套卡片，直接给结合上文的回答；信息不足时明确说不知道，不编。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sec-lead">
+      卡片最底部的「接下来可以做什么」只做一件事：把用户送回知乎。
+      身体不适给「该挂什么科 / 病友推荐的医院」，食物给「去哪吃」，
+      物件按名称判断（汽车问 4S 店、家电问渠道、药品问副作用），
+      一律是知乎搜索的深链，不把用户导去任何第三方平台。
+    </p>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h2"><span class="num">09</span>已知边界</h2>
+    <div class="limits">
+      <div class="limit">
+        <h4>依赖社区语料密度</h4>
+        <p>
+          答案必须真实存在于知乎讨论里。足够冷门的实体可能候选不足，
+          或检索回来的证据撑不起六个区块——此时宁可区块留空，也不编造。
+        </p>
+      </div>
+      <div class="limit">
+        <h4>极端歧义仍需用户二选一</h4>
+        <p>
+          当多个候选的证据强度接近（例如「橘色、烤着吃」同时指向烤橘子和烤地瓜），
+          系统会承认不确定，用一个感官维度的问题反问。
+          这是设计选择：宁可多问一句，也不给一个自信的错答案。
+        </p>
+      </div>
+      <div class="limit">
+        <h4>不做拍照识别</h4>
+        <p>
+          本作品刻意不接入图像识别。拍照的前提是东西就在眼前，
+          而「想不起名字」的时刻，它往往只在记忆里。
+          这正是我们要补的那个场景。
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    知乎黑客松 S3 · 湾区共创季 ｜ 赛道一 AI × 知识与探索 ·
+    事实均来自知乎开放平台检索结果，AI 只做归纳与排序
+  </div>
+</footer>
+
+</body>
+</html>
