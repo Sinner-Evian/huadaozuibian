@@ -1,0 +1,306 @@
+{
+  "query": "大傻子18岁了，心脏有时候向被雷击给击到了似的就突然那一下这是咋回事，",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "早搏",
+      "also_called": [
+        "心脏早搏",
+        "过早搏动",
+        "房性/室性早搏"
+      ],
+      "family": "心律失常",
+      "confidence": 0.4239,
+      "model_confidence": 0.62,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 24,
+      "top_url": "https://www.zhihu.com/question/2020107521302427563/answer/2020460906006458881?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "异常信号起源于心房，称为“房性早搏”（房早）。\n如果起源于心室，称为“室性早搏”（室早）。\n位于交界处，就是“房室交界性早搏”。\n经常早搏的人都知道哈：\n心跳间歇，人会感觉到心慌，或心脏突然“咯噔”沉了一下。\n严重时，还会伴随胸闷、甚至气喘。\n那“咯噔”后，为什么会有一个让人心慌的停顿？\n因为心脏很聪明，它有自己的“不应期”。\n提前跳完之后，它需要一段较长的休息时间来恢复能量，这就会让你感觉到一次明显的“漏跳”。\n所以那个“咯噔一下”加上“停了一拍”的感觉。\n大概率，就是心脏在抗议你熬夜了。\n怎么分辨这是虚惊一场，",
+      "author": "注册营养师刘又姣",
+      "reason": "突发一下'心被雷击/漏跳'的短暂心搏感，是早搏最典型的自觉症状，健康青年也常见，常与熬夜、咖啡因、紧张有关。"
+    },
+    {
+      "name": "肋间神经放电",
+      "also_called": [
+        "肋间神经痛",
+        "胸壁神经刺激"
+      ],
+      "family": "胸壁神经",
+      "confidence": 0.2675,
+      "model_confidence": 0.05,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 29,
+      "top_url": "https://zhuanlan.zhihu.com/p/387487596?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "偏头痛\n颈源性头痛\n肌紧张性头痛\n外伤后头痛\n各种不明原因的头痛\n症状\n头、额、眼眶、脸、牙齿、腭、舌、咽、耳等一个或几个部无原因的阵发性闪电痛、烧灼痛、针刺痛，或持续性隐痛、酸胀痛基础上阵发加重，可伴流泪、流涕。\n2.软组织疼痛\n急慢性腰扭伤\n腰肌劳损\n棘上棘间韧带炎\n腰背肌筋膜炎\n腱鞘炎\n肩周炎\n网球肘\n软组织损伤等\n症状\n身体等不明原因痛，以牵扯痛、放射痛、烧灼痛、针刺痛、持续痛或夜间痛为主，可伴有皮肤麻木或肌肉无力，曾经有碰撞、外伤或手术史。\n3.骨关节痛\n腰腿痛\n颈椎病\n颈、腰椎椎间盘突出症\n膝骨关节炎\n",
+      "author": "除痛专家",
+      "reason": "短暂、类似电击的胸前一过性刺痛也可来自胸壁神经，容易被误认为心脏问题，是需鉴别的非心脏原因。"
+    },
+    {
+      "name": "阵发性心动过速",
+      "also_called": [
+        "阵发性室上性心动过速",
+        "突发心悸"
+      ],
+      "family": "心律失常",
+      "confidence": 0.2629,
+      "model_confidence": 0.22,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 3,
+      "top_url": "https://www.zhihu.com/question/634761193/answer/2013602664852780696?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "这类人群除了心率快之外，还可能出现心烦、失眠、盗汗、口干舌燥等症状。\n心跳快\n简单来说就是心阳过足，心阳亢奋。\n心中的阳气过足，就是心中的阳气多了，才会出现这个情况。\n胸中或者心脏那里有没有发热的感觉？ 热气多了，一般就可能会有这个感觉。\n有没有口干和便秘？\n有没有睡眠不佳和做梦？\n有没有舌尖红？\n心跳快，一般来说是心阴虚，同时有心阳亢。心阴虚本身就会导致心阳亢。\n心阴虚，就是心中的血少了。\n但是心中的热气还是那么多，所以有一个阴阳不平衡，也就是说这个热气相对于血来说有多的。\n这个情况就是阳比阴多，就是心阳亢奋，就",
+      "author": "读伤寒",
+      "reason": "若那一下之后心跳持续很快一阵再突然停下，更符合阵发性心动过速，而不仅是单次'一击'。"
+    },
+    {
+      "name": "心脏神经官能症",
+      "also_called": [
+        "心脏植物神经功能紊乱",
+        "焦虑相关心悸"
+      ],
+      "family": "功能性/神经性心悸",
+      "confidence": 0.2408,
+      "model_confidence": 0.09,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 15,
+      "top_url": "https://www.zhihu.com/question/470168358/answer/1979800799?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "心脏问题当然是心内科，神经系统内疾病也可以看神经内科，不过我觉着这两个科你不一定能确诊，你要清楚什么是心脏神经官能症\n心脏神经官能症是一种以心脏不适为唯一躯体表现的非器质性疾病，在西医学上要确诊心脏神经官能症须排除器质性病因，那就意味着所有的心脏常规检查你都得做，原因是没有适合检查心脏神经这一块儿的仪器，按中医辩证，它属于“胸胁”“心悸”等范畴，相对应直接调理就行，但是西医学上针对心脏神经官能症只有治标的办法，也就是心跳快了就吃降心率的药，血压高了就吃降血压的药，得一直吃着，或者吃点什么镇静安定类的让你神经冷静下来",
+      "author": "知乎用户",
+      "reason": "18岁青壮年、检查常无器质性异常，情绪或压力诱发的突发心悸属于这一类，但通常症状更弥散而非单纯一'击'。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "早搏",
+    "aliases": [
+      "期前收缩",
+      "期外收缩",
+      "过早搏动",
+      "心脏早搏",
+      "房性早搏",
+      "房早",
+      "室性早搏",
+      "室早"
+    ],
+    "regions": [
+      {
+        "region": "通俗感受",
+        "word": "心脏突然“咯噔”沉了一下，随后有心慌的停顿感",
+        "url": "https://www.zhihu.com/question/2020107521302427563/answer/2020460906006458881?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "通俗感受",
+        "word": "心脏有突然被拎一下的感觉",
+        "url": "https://zhuanlan.zhihu.com/p/242067822?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "通俗感受",
+        "word": "心脏“偷停”，感觉明显的心律不齐",
+        "url": "https://www.zhihu.com/question/60149846/answer/2894656773?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "通俗感受",
+        "word": "挤公交时突然心疼一小下；冬季户外跑步突然喘不上气、心口疼",
+        "url": "https://www.zhihu.com/question/60149846/answer/2894656773?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "通俗感受",
+        "word": "心悸、莫名心慌，心脏跳跳几下不跳",
+        "url": "https://zhuanlan.zhihu.com/p/699067346?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "房性早搏（房早）",
+        "trait": "异常信号起源于心房",
+        "best_for": "",
+        "url": "https://www.zhihu.com/question/2020107521302427563/answer/2020460906006458881?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "室性早搏（室早）",
+        "trait": "异常信号起源于心室，是最常见的一种心律失常",
+        "best_for": "",
+        "url": "https://www.zhihu.com/question/2020107521302427563/answer/2020460906006458881?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "房室交界性早搏",
+        "trait": "异常信号位于交界处",
+        "best_for": "",
+        "url": "https://www.zhihu.com/question/2020107521302427563/answer/2020460906006458881?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "室性早搏是最常见的心律失常，心跳提前发生，像抢拍子一样",
+        "author": "",
+        "url": "https://zhuanlan.zhihu.com/p/549575045?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 79
+      },
+      {
+        "text": "室早临床症状变异很大，可从无症状、轻微心悸不适，到触发恶性室性心律失常致晕厥或黑蒙，且临床症状与预后并无平行关系",
+        "author": "",
+        "url": "https://baike.sogou.com/m/fullLemma?lid=469295",
+        "vote": 0
+      },
+      {
+        "text": "有亲身经历者体检查出早搏，表现为心脏跳跳几下不跳，经中医调理后复查",
+        "author": "",
+        "url": "https://zhuanlan.zhihu.com/p/699067346?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 41
+      },
+      {
+        "text": "有医生因心悸心慌伴室性早搏反复5年，服药效果不明显",
+        "author": "",
+        "url": "https://zhuanlan.zhihu.com/p/2070895195835589260?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 23
+      }
+    ],
+    "debates": [
+      {
+        "title": "发现心脏早搏是否需要治疗",
+        "stance_a": "发现早搏后应先评估、明确情况",
+        "stance_b": "可先试试生活调理、先不吃药",
+        "url": "https://zhuanlan.zhihu.com/p/5151415243?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "熬夜后心慌“咯噔”是虚惊还是异常信号",
+        "stance_a": "需分辨哪些是虚惊一场",
+        "stance_b": "可能是心脏早搏的表现，应引起重视",
+        "url": "https://www.zhihu.com/question/2020107521302427563/answer/2020460906006458881?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "premature ventricular contraction",
+        "note": "室性早搏的英文名称，简称室早",
+        "url": "https://baike.sogou.com/m/fullLemma?lid=469295"
+      },
+      {
+        "lang": "en",
+        "term": "premature beat",
+        "note": "过早搏动的英文参考，亦称期前收缩、期外收缩",
+        "url": "https://doc.wiki8.cn/guozaobodong_21119"
+      }
+    ],
+    "sources": [
+      {
+        "title": "什么是心脏早搏,如何预防? - 知乎",
+        "url": "https://www.zhihu.com/question/19729955/answer/19137796?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1147,
+        "author": "黄衔"
+      },
+      {
+        "title": "实例分析:心脏早搏怎么办?有什么危害? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/55055268?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 145,
+        "author": "好朋友心电图机"
+      },
+      {
+        "title": "什么是室性早搏?医生告诉你:发现室性早搏怎么办? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/549575045?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 79,
+        "author": ""
+      },
+      {
+        "title": "再见,早搏 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/699067346?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 41,
+        "author": ""
+      },
+      {
+        "title": "有的人熬夜时会感到心脏痛或者「咯噔」一下,这是怎么回事?该如何分辨哪些是虚惊一场,哪些是猝死预警信号? - 知乎",
+        "url": "https://www.zhihu.com/question/2020107521302427563/answer/2020460906006458881?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 24,
+        "author": "注册营养师刘又姣"
+      },
+      {
+        "title": "重用茯苓+枳实,治好患者反复5年的心悸、室性早搏后,我意识到:医生要是因为名利,脏了身上的白大褂,一辈子都洗不干净! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2070895195835589260?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 23,
+        "author": ""
+      },
+      {
+        "title": "堪称心脏疾病中最常见的症状,心脏提前跳动,什么是心脏早搏 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/242067822?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 14,
+        "author": "胡洋医生"
+      },
+      {
+        "title": "10个人中,1-2人有室性早搏!这些症状需警惕! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/1944758057767798208?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 8,
+        "author": "医学微视"
+      },
+      {
+        "title": "9 岁女孩熬夜突发心脏早搏!医生:心脏最怕这 5 件事,有人还在天天做 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2012801964145127687?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "腾讯医典"
+      },
+      {
+        "title": "发现心脏早搏需要治疗么? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/5151415243?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5,
+        "author": "李文涛"
+      },
+      {
+        "title": "心脏早搏人能感觉吗? - 知乎",
+        "url": "https://www.zhihu.com/question/60149846/answer/2894656773?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "武连生说脂肪瘤"
+      },
+      {
+        "title": "心脏早搏_搜狗百科",
+        "url": "https://baike.sogou.com/m/v6001725.htm",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "室性早搏_搜狗百科",
+        "url": "https://baike.sogou.com/m/fullLemma?lid=469295",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "过早搏动_过早搏动的病因病机、临床表现、症状、诊断、治疗_医学百科",
+        "url": "https://doc.wiki8.cn/guozaobodong_21119",
+        "vote": 0,
+        "author": "banlang 审核:sun"
+      }
+    ],
+    "category": "symptom",
+    "block_labels": {
+      "regions": {
+        "label": "别人怎么描述这种感觉",
+        "icon": "🗣️"
+      },
+      "varieties": {
+        "label": "可能相关的几种情况",
+        "icon": "🔍"
+      },
+      "insider": {
+        "label": "医生和有经验的人怎么说",
+        "icon": "🩺"
+      },
+      "debates": {
+        "label": "说法分歧与要不要就医",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "英文怎么描述",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 20.18,
+    "generated_at": "2026-11-15T05:37:17+00:00"
+  }
+}
