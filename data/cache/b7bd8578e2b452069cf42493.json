@@ -1,0 +1,204 @@
+{
+  "query": "w\n想起来一家上海餐厅，具体是哪记不住了，就是当时他上小学然后去那家松鼠桂鱼和酒酿汤圆都很好吃也很有名那家，想不起来了",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "成事园酒家",
+      "also_called": [
+        "上海成事园1992（虹桥店）"
+      ],
+      "family": "本帮菜馆",
+      "confidence": 0.6925,
+      "model_confidence": 0.35,
+      "feature_hit": 0.8,
+      "hits": 5,
+      "top_vote": 171,
+      "top_url": "https://www.zhihu.com/question/2010624463411093842/answer/2011019317261640634?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在上海以松鼠桂鱼为例\n小饭店基本没有低于130的\n大饭店类似老正兴，绿杨邨也就180左右\n所以基本上很难出现题主说的翻三倍的情况\n但就味道来说，差了一级\n小饭店最多给个B－，大饭店的下限是B+",
+      "author": "菠萝菠萝蜜",
+      "reason": "虹桥一带的本帮菜馆，推荐菜含松鼠桂鱼，风格家常，但未见酒酿汤圆为招牌。"
+    },
+    {
+      "name": "虹桥人家",
+      "also_called": [
+        "虹桥人家（徐汇店）",
+        "虹桥人家（西郊百联店）",
+        "虹桥人家餐厅"
+      ],
+      "family": "本帮菜馆",
+      "confidence": 0.5991,
+      "model_confidence": 0.93,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 23,
+      "top_url": "https://zhuanlan.zhihu.com/p/706179088?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "蟹粉豆腐用料还是蛮足的，肉眼可见的蟹黄蟹肉，豆腐很润滑，白口吃会有点咸，拌饭好吃\n上海熏鱼还是蛮地道的，表皮香脆，肉质细嫩，咸中带甜，吃着也不感觉油腻\n小灶红烧肉浓油赤酱，软烂入味，红烧肉绝对是上海本帮菜的灵魂，感觉去哪家吃都很好吃\n水晶虾仁晶莹剔透，入口鲜嫩爽滑有弹性，一口一个根本停不下来\n3、沪上馨和小馆\n地址：新会路410、422号\n营业时间：11:00-14:00 ; 16:30-21:00\n人气菜品：金玉满堂、响油鳝丝、葱油蛤蜊炝猪肝、招牌油爆虾、蒜枣焖河鳗\n价格：238元、138元、48元、62元、16",
+      "author": "檐下听雨",
+      "reason": "上海老字号本帮菜馆，多份资料均列有松鼠桂鱼与酒酿圆子（桂花酒酿圆子），与“松鼠桂鱼和酒酿汤圆都有名”相符。"
+    },
+    {
+      "name": "人和馆",
+      "also_called": [
+        "人和馆（肇嘉浜店）"
+      ],
+      "family": "本帮菜馆",
+      "confidence": 0.4749,
+      "model_confidence": 0.5,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 41,
+      "top_url": "https://zhuanlan.zhihu.com/p/1910285034029573280?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "最近这半年家里琐事比较多。上海旅游攻略的第四篇一直写写停停。但我关注到，很多网友目前来上海旅游最大的需求并非不知道去哪里玩。而是吃什么。因为大部分来上海玩的都不是跟团的。连语言不通的外国人大部分都自助游。2到3天的旅程。看看网上的通用攻略也够用了。那这次我来说说上海的吃。\n这里先跟大家介绍一下上海的餐饮格局吧。众所周知，上海是一个移民城市。也是一个东西方文化交融的城市。这样的城市文化自然也会影响到上海的餐饮格局。可以说，上海可以吃到全国所有的主要菜系。包括一些小地方的特色菜也能在上海分到一杯羹。国外的料理在上海也是",
+      "author": "xelloss",
+      "reason": "米其林一星本帮菜馆，招牌同时包含松鼠桂鱼与酒酿圆子，是老上海风格的人气餐厅。"
+    },
+    {
+      "name": "RIVIERA松鹤楼",
+      "also_called": [
+        "松鹤楼（外滩店）"
+      ],
+      "family": "苏帮菜馆",
+      "confidence": 0.4484,
+      "model_confidence": 0.25,
+      "feature_hit": 0.8,
+      "hits": 5,
+      "top_vote": 28,
+      "top_url": "https://www.zhihu.com/question/2095575609153958820/answer/2095845120159508074?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "这要追溯到唐朝，扬州家家户户都养鹅，还有无宴不老鹅的说法。\n到了清代，扬州地方官员用盐水鹅招待康熙和乾隆皇帝，得到他们的一致好评。这样，盐水鹅的名气一下子就传开了。\n后来听妹妹的老公（妹夫是扬州附近的人）说，扬州盐水鹅讲究用一年以上的老鹅，配料酒、八角等十几种香料，用陈年老卤慢卤。\n制作好的盐水鹅是“烂而不散，色黄油亮”。\n我觉得吃起来用八个字形容：“松嫩不腻，咸香十足”。\n二、苏州松鹤楼的松鼠桂鱼\n我第一次吃苏州松鼠桂鱼的时候是妹妹和妹夫大喜的时候，宴请娘家人吃饭时在苏州的松鹤楼。\n当时服务员上了一道鱼，说是松鼠",
+      "author": "甜姐",
+      "reason": "以松鼠桂鱼为招牌的苏帮老字号，但酒酿类甜品并非其标志性菜品。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "成事园酒家",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [
+      {
+        "title": "点都德,陶陶居,广州酒家,你们喜欢哪个呢? - 知乎",
+        "url": "https://www.zhihu.com/question/268823036/answer/502284565?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 299,
+        "author": "Soap"
+      },
+      {
+        "title": "同样一道炒菜,马路边小饭馆卖30元,大饭店卖100元,有什么区别? - 知乎",
+        "url": "https://www.zhihu.com/question/2010624463411093842/answer/2011019317261640634?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 171,
+        "author": "菠萝菠萝蜜"
+      },
+      {
+        "title": "广州有哪些特色的餐馆? - 知乎",
+        "url": "https://www.zhihu.com/question/28087848/answer/41007911?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 76,
+        "author": "老笨"
+      },
+      {
+        "title": "各地方言中有什么特色四字词? - 知乎",
+        "url": "https://www.zhihu.com/question/327620202/answer/711619711?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 16,
+        "author": "芽油"
+      },
+      {
+        "title": "如果你作为上海的美食向导,你会给来上海的朋友推荐哪些美食? - 知乎",
+        "url": "https://www.zhihu.com/question/642017649/answer/3635208372?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 15,
+        "author": "菜妈和钱爸"
+      },
+      {
+        "title": "中国各地方言的对事物不同的称呼以及区别? - 知乎",
+        "url": "https://www.zhihu.com/question/41189383/answer/90712107?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 15,
+        "author": "关彳山"
+      },
+      {
+        "title": "汉语方言的中、英、世名称(个人使用建议) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/667238894?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 10,
+        "author": "Mingeo丨E站o"
+      },
+      {
+        "title": "中国近代之川菜名菜、名点(五) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/1936881782202020814?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "梦想梦幻者"
+      },
+      {
+        "title": "上海本地酒店宴席快结束时,通常会上哪道菜? - 知乎",
+        "url": "https://www.zhihu.com/question/2097714074205398103/answer/2098400706310955357?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "菠萝菠萝蜜"
+      },
+      {
+        "title": "2026年重要饭局白酒怎么选?实测选酒不踩雷全攻略 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2095897481494245816?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "资讯壹览"
+      },
+      {
+        "title": "如何鉴别一家餐馆好不好吃? - 知乎",
+        "url": "https://www.zhihu.com/question/36382598/answer/2103902120009283565?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "张十三"
+      },
+      {
+        "title": "为什么4.8分网红餐厅更容易踩雷?大家现在都是怎么避开「高分刺客」的? - 知乎",
+        "url": "https://www.zhihu.com/question/2095302477340058129/answer/2097310709042436081?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "宁梦"
+      },
+      {
+        "title": "酒家的英语单词",
+        "url": "https://www.shuashuati.com/vw/6932111.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "酒楼的英文_酒楼用英语怎么说_酒楼翻译:Tavern; boite - 给力词典",
+        "url": "https://danci.gei6.com/cnen__idvih9rc.html",
+        "vote": 0,
+        "author": "给力词典"
+      },
+      {
+        "title": "饭店的名字有哪些英文?饭店的名字有哪些英文翻译_7f3取名网",
+        "url": "https://www.7f3.cn/gsqm/71160.html",
+        "vote": 0,
+        "author": "云云"
+      }
+    ],
+    "category": "food",
+    "block_labels": {
+      "regions": {
+        "label": "各地怎么叫",
+        "icon": "🗺️"
+      },
+      "varieties": {
+        "label": "有哪些品种",
+        "icon": "🌱"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 17.83,
+    "generated_at": "2026-11-15T05:46:05+00:00"
+  }
+}
