@@ -1,0 +1,338 @@
+{
+  "query": "小红18岁了，心脏有时候向被雷击给击到了似的就突然那一下这是咋回事，另外小明想起来一家上海餐厅，具体是哪记不住了，就是当时他上小学然后去那家松鼠桂鱼和酒酿汤圆都很好吃也很有名那家，想不起来了",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "胃食管反流",
+      "also_called": [
+        "反流性食管炎"
+      ],
+      "family": "消化道反流",
+      "confidence": 0.2675,
+      "model_confidence": 0.05,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 147,
+      "top_url": "https://zhuanlan.zhihu.com/p/102300613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "整个夏天都是烧烤小龙虾，9月31日，我便感觉吞咽的时候喉咙有些许疼痛，喝水后好转，也没引起重视，晚上还去吃了烤鱼和烤串。我们这里10月都还是烈日炎炎，国庆节假期回老家，爷爷奶奶每天杀一只土鸡土鸭，啤酒鸭老香了 。然后姑姑又让我和她去河边捡螺蛳来煮，就这样，在10月3日，喉咙又开始疼起来，还伴着咳嗽。\n从老家回来，咳嗽越来越严重，便下楼在社区医院开了些药，吃了一个礼拜还不好，这也是这么多年来咳嗽最久的一次……半个月以后，咳嗽开始好转，估计是长期吃太上火的东西，胃火大，食欲特别好，忍了半个月没吃辛辣，刚好了几天我的嘴巴",
+      "author": "小小嫣然啊",
+      "reason": "胃酸刺激食管下段可产生胸骨后针刺或烧灼感，餐后、平卧时加重，可伴反酸嗳气。"
+    },
+    {
+      "name": "肋间神经痛",
+      "also_called": [
+        "胸壁神经痛"
+      ],
+      "family": "胸壁神经痛",
+      "confidence": 0.2238,
+      "model_confidence": 0.62,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 4,
+      "top_url": "https://zhuanlan.zhihu.com/p/321641241?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "专家简介：卢振和，主任医师、硕士生导师，广医三院疼痛科主任，广州市荔湾中心医院疼痛科主任，广医二院疼痛科主任医师，北京韩济生疼痛研究院红外热像培训中心执行主任，获评全国德技双馨“人民好医师”称号。擅长慢性疼痛对因诊疗，主攻微创治疗神经痛。包括：头痛、带状疱疹神经痛、颈或腰椎间盘出症、神经卡压痛、三叉神经痛、糖尿病神经痛、癌痛、下肢溃疡，以及颈肩腰腿痛、肌筋膜痛、关节痛等。\n痛不要忍呵，疼痛会引发全身应激反应，血管收缩，影响精神、睡眠、血压血糖及人体抵抗力的。超过1个月的痛称为慢性痛，还有不知道原因的疼痛，其他科室未",
+      "author": "卢医生治疼痛",
+      "reason": "18岁青壮年、单次数秒的针刺/电击样胸痛，深呼吸或转身时加重，是最常见的良性原因，与描述高度吻合。"
+    },
+    {
+      "name": "心脏神经症",
+      "also_called": [
+        "心血管神经症",
+        "植物神经功能紊乱"
+      ],
+      "family": "功能性心脏不适",
+      "confidence": 0.0955,
+      "model_confidence": 0.2,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 15,
+      "top_url": "https://www.zhihu.com/question/470168358/answer/1979800799?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "心脏问题当然是心内科，神经系统内疾病也可以看神经内科，不过我觉着这两个科你不一定能确诊，你要清楚什么是心脏神经官能症\n心脏神经官能症是一种以心脏不适为唯一躯体表现的非器质性疾病，在西医学上要确诊心脏神经官能症须排除器质性病因，那就意味着所有的心脏常规检查你都得做，原因是没有适合检查心脏神经这一块儿的仪器，按中医辩证，它属于“胸胁”“心悸”等范畴，相对应直接调理就行，但是西医学上针对心脏神经官能症只有治标的办法，也就是心跳快了就吃降心率的药，血压高了就吃降血压的药，得一直吃着，或者吃点什么镇静安定类的让你神经冷静下来",
+      "author": "知乎用户",
+      "reason": "中青年、情绪紧张或睡眠不足时出现短暂游走性刺痛，伴心悸，心脏检查无器质异常，符合“突然一下”的特点。"
+    },
+    {
+      "name": "早搏",
+      "also_called": [
+        "房性早搏",
+        "室性早搏"
+      ],
+      "family": "心律失常",
+      "confidence": 0.0367,
+      "model_confidence": 0.1,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 1,
+      "top_url": "https://zhuanlan.zhihu.com/p/18350975660?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "前两天发文之后有朋友问我，怎么查自己有没有心梗或血管狭窄的问题？作为10年冠心病的亲历者， 大大小小的医院去过很多，有很多经验和心得的！ 看网上有的科普不实用，今天分享一下我的经验， 希望大家少走弯路，少花冤枉钱，蕞重要的是能对自己的病情快速且准确的做出判断。 \n心脏不舒服，应该挂哪个科？ \n心内科:主要处理心血管疾病，包括但不限于冠心病、心绞痛、高血压、心肌病、心律失常、心力衰竭等，内科都是保守处理，能不动先不动。 当然心内也有微创介入手术，比如心脏支架、房颤射频消融手术等。如果只是刚开始心脏有点不适， 优先挂心",
+      "author": "转角遇见",
+      "reason": "早搏后常有不足1秒的胸部不适或“被电一下”的感觉，需动态心电图才能确认，与“一下就过去”吻合。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "胃食管反流",
+    "aliases": [
+      "胃食管反流病",
+      "GERD",
+      "胃酸倒流",
+      "反流性食管炎",
+      "RE",
+      "反流性食道炎"
+    ],
+    "regions": [
+      {
+        "region": "泛称",
+        "word": "胃泛酸、反酸",
+        "url": "https://zhuanlan.zhihu.com/p/65311612?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "泛称",
+        "word": "胸口有烧灼感、烧心（胸骨后烧灼感）",
+        "url": "https://zhuanlan.zhihu.com/p/65311612?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "患者口语",
+        "word": "一躺下就反酸、烧心，还恶心想吐",
+        "url": "https://zhuanlan.zhihu.com/p/677865437?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "患者口语",
+        "word": "吃完饭后口中泛酸水，躺下后食物向上涌，胸口到喉咙有灼热感，经常打嗝偶尔想吐、咳嗽",
+        "url": "https://zhuanlan.zhihu.com/p/522658053?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "患者口语",
+        "word": "嘴巴舌头麻了没有味觉，兜兜转转才知道是食道反流",
+        "url": "https://zhuanlan.zhihu.com/p/102300613?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "患者口语",
+        "word": "吃完饭趴着睡起来后觉得胸口有口气憋着",
+        "url": "https://zhuanlan.zhihu.com/p/65311612?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "反流性食管炎",
+        "trait": "胃食管反流病的一种类型，胃、十二指肠内容物反流至食管，酸（碱）物质导致食管黏膜破损，内镜下可见食管糜烂和（或）溃疡",
+        "best_for": "有食管黏膜破损证据的情况",
+        "url": "https://zhuanlan.zhihu.com/p/677865437?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "非糜烂性反流病",
+        "trait": "胃食管反流病中未导致食管黏膜糜烂、溃疡的一类",
+        "best_for": "有反流症状但内镜未见黏膜糜烂溃疡的情况",
+        "url": "https://zhuanlan.zhihu.com/p/366839167?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "食管下括约肌松弛/压力下降所致反流",
+        "trait": "食管下端和胃之间的阀门（食管下括约肌）无法完全关闭，在错误时间松弛或开得太久；高脂饮食、肥胖致胃内压力长期增大等可致其松弛",
+        "best_for": "区分以括约肌功能障碍为主要成因的情况",
+        "url": "https://zhuanlan.zhihu.com/p/2004828944885622271?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "胃食管反流病主要症状为烧心和反流，烧心指胸骨后烧灼感，反流指胃内容物向咽部或口腔方向流动的感受，会影响生活和工作质量。",
+        "author": "都是胃你好",
+        "url": "https://zhuanlan.zhihu.com/p/73856149?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      },
+      {
+        "text": "该病以往多见于中老年人。",
+        "author": "都是胃你好",
+        "url": "https://zhuanlan.zhihu.com/p/73856149?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      },
+      {
+        "text": "胃食管反流病是指胃、十二指肠内容物反流至食管内而引起的食管粘膜消化性炎症，主要因食道—胃接连区高压带抗反流功能失调或局部机械性抗反流机制障碍，胃酸、胃蛋白酶、胆盐和胰酶等损伤食道粘膜，引起炎症、糜烂、溃疡。",
+        "author": "都是胃你好",
+        "url": "https://zhuanlan.zhihu.com/p/75403759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 272
+      },
+      {
+        "text": "胃食管反流病是胃十二指肠内容物反流入食道引起的不适症状和并发症，有时俗称胃酸倒流。",
+        "author": "维他",
+        "url": "https://zhuanlan.zhihu.com/p/366839167?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 524
+      },
+      {
+        "text": "吸烟饮酒等生活方式以及妊娠可增加胃食管反流病症状风险；食管下括约肌压力下降是最常见病因。",
+        "author": "腾讯医典",
+        "url": "https://zhuanlan.zhihu.com/p/2014249737327486624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "有患者因情绪激动出现胸骨下隐痛并拖延未治，后胸骨下疼痛加重、吃饭咽下困难、胃脘部胀闷、恶心呕吐、口苦口臭、便秘。",
+        "author": "杏林仁者",
+        "url": "https://zhuanlan.zhihu.com/p/144754263?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      }
+    ],
+    "debates": [
+      {
+        "title": "烧心反酸是否当普通胃病自行吃药",
+        "stance_a": "多数人将其当成普通胃病处理，自行吃点胃药就行",
+        "stance_b": "问题并非这么简单，胃食管反流病主要症状为烧心和反流，会影响生活和工作质量",
+        "url": "https://zhuanlan.zhihu.com/p/73856149?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "哪些情况建议及时就医",
+        "stance_a": "出现胸骨后不适或灼痛、胃内容物向咽部或口腔流动感、胸部沉闷沉重、上腹痛、上腹烧灼感、嗳气、声音嘶哑、吞咽困难、感觉有东西卡住喉中、咳嗽、唾液过多、恶心等情况建议及时就医",
+        "stance_b": "就诊前可睡觉时垫高枕头、避免枕头过低；有做法可能影响疾病，不能这样做",
+        "url": "https://zhuanlan.zhihu.com/p/2027661981314819475?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "喉咙疼咳嗽等表现是否与反流有关",
+        "stance_a": "患者先按喉咙疼、咳嗽处理未重视，后咳嗽越来越严重",
+        "stance_b": "评论者称症状相同，兜兜转转才知道是食道反流",
+        "url": "https://zhuanlan.zhihu.com/p/102300613?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "胃食管反流病是否易被误诊",
+        "stance_a": "很多人认为只是胃偶尔不舒服，并不在意",
+        "stance_b": "这很可能是胃食管反流病发出的信号，该病极易被误诊，很多疾病都与之有关",
+        "url": "https://zhuanlan.zhihu.com/p/65311612?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "gastroesophageal reflux disease (GERD)",
+        "note": "片段中作为胃食管反流病的英文全称及缩写出现",
+        "url": "https://zhuanlan.zhihu.com/p/366839167?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "lang": "en",
+        "term": "reflux esophagitis (RE)",
+        "note": "片段中作为反流性食管炎的英文名及缩写出现",
+        "url": "https://zhuanlan.zhihu.com/p/366839167?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "sources": [
+      {
+        "title": "胃食管反流:低碳高纤饮食,增强消化力加速胃部排空 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/366839167?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 524,
+        "author": "维他"
+      },
+      {
+        "title": "有一种病极易被误诊,它叫胃食管反流病 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/65311612?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 315,
+        "author": "都是胃你好"
+      },
+      {
+        "title": "关于胃食管反流病,几乎所有的问题都在这了 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/75403759?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 272,
+        "author": "都是胃你好"
+      },
+      {
+        "title": "胃食管反流(个人经历) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/102300613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 147,
+        "author": "小小嫣然啊"
+      },
+      {
+        "title": "“反流性食管炎”——难言的“酸楚” - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/677865437?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 17,
+        "author": "瑞思泰克"
+      },
+      {
+        "title": "得了胃食管反流病去医院就医要注意什么? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2027661981314819475?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "腾讯医典"
+      },
+      {
+        "title": "反酸、烧心到底该挂什么号? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/73856149?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "都是胃你好"
+      },
+      {
+        "title": "胃食管反流病的病因有哪些? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2004828944885622271?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "腾讯医典"
+      },
+      {
+        "title": "胃食管反流病的病因有哪些? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2014249737327486624?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "腾讯医典"
+      },
+      {
+        "title": "反流性食管炎治愈工作经验分享 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/144754263?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "杏林仁者"
+      },
+      {
+        "title": "胃食管反流调养在汉阳,怎么判断医生经验是否丰富? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2098584469540188369?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "窜稀了吧"
+      },
+      {
+        "title": "总是反酸、烧心?小心得了胃食管反流病,医生教你怎么办 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/522658053?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "知乎用户h8km8L"
+      },
+      {
+        "title": "胃食管反流_搜狗百科",
+        "url": "https://baike.sogou.com/m/fullLemma?lid=2738116",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "反流性食道炎_搜狗百科",
+        "url": "https://baike.sogou.com/m/fullLemma?lid=221497",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "肠胃疾病常见的英文表达以及实际应用.docx - 金锄头文库",
+        "url": "https://www.jinchutou.com/shtml/fe8d523a2f21ae6b3249893255064c2a.html",
+        "vote": 0,
+        "author": "sug****41"
+      }
+    ],
+    "category": "symptom",
+    "block_labels": {
+      "regions": {
+        "label": "别人怎么描述这种感觉",
+        "icon": "🗣️"
+      },
+      "varieties": {
+        "label": "可能相关的几种情况",
+        "icon": "🔍"
+      },
+      "insider": {
+        "label": "医生和有经验的人怎么说",
+        "icon": "🩺"
+      },
+      "debates": {
+        "label": "说法分歧与要不要就医",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "英文怎么描述",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 14,
+    "cached": false,
+    "warnings": [
+      "社区直检抽取 失败：https://developer.zhihu.com/v1/chat/completions HTTP 429: {\"error\":{\"message\":\"rate limit exceeded\",\"type\":\"rate_limit_error\",\"param\":null,\"code\":\"rate_limit_exceeded\"}}"
+    ],
+    "elapsed_sec": 30.7,
+    "generated_at": "2026-11-15T05:09:07+00:00"
+  }
+}
