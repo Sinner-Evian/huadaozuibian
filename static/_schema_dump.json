@@ -1,0 +1,87 @@
+[
+  {
+    "key": "food",
+    "display": "食物",
+    "labels": {
+      "regions": "各地怎么叫",
+      "varieties": "有哪些品种",
+      "insider": "内行才知道的事",
+      "debates": "大家在争什么",
+      "crosslang": "换种语言怎么说"
+    },
+    "probes": {
+      "regions": "{e} 各地叫法 方言",
+      "varieties": "{e} 品种 区别",
+      "insider": "{e} 怎么挑 怎么选 内行",
+      "crosslang": "{e} 英文 怎么说"
+    }
+  },
+  {
+    "key": "music",
+    "display": "音乐",
+    "labels": {
+      "regions": "在哪些场合被唱起",
+      "varieties": "不同版本与翻唱",
+      "insider": "关于这首歌的门道",
+      "debates": "听众在争什么",
+      "crosslang": "外语版与译名"
+    },
+    "probes": {
+      "regions": "{e} 毕业 婚礼 场合 什么时候听",
+      "varieties": "{e} 翻唱 原唱 版本 现场版",
+      "insider": "{e} 创作背景 歌词 含义",
+      "crosslang": "{e} 英文版 英文名 翻唱"
+    }
+  },
+  {
+    "key": "doc",
+    "display": "文件",
+    "labels": {
+      "regions": "不同场景下的版本",
+      "varieties": "常见模板与格式",
+      "insider": "签之前要注意什么",
+      "debates": "容易起纠纷的条款",
+      "crosslang": "外文版与术语"
+    },
+    "probes": {
+      "regions": "{e} 哪里下载 版本 范本",
+      "varieties": "{e} 模板 格式 必备条款",
+      "insider": "{e} 注意事项 坑 怎么签",
+      "crosslang": "{e} 英文 中英文对照"
+    }
+  },
+  {
+    "key": "media",
+    "display": "影视与记忆",
+    "labels": {
+      "regions": "在哪播过、哪代人看过",
+      "varieties": "系列作品与版本",
+      "insider": "考据与冷知识",
+      "debates": "观众在争什么",
+      "crosslang": "原名与各地译名"
+    },
+    "probes": {
+      "regions": "{e} 哪一年 哪个台 童年 回忆",
+      "varieties": "{e} 系列 第几部 版本 配音",
+      "insider": "{e} 原著 制作 冷知识 考据",
+      "crosslang": "{e} 英文名 原名 译名"
+    }
+  },
+  {
+    "key": "object",
+    "display": "物品",
+    "labels": {
+      "regions": "各地怎么叫",
+      "varieties": "有哪些种类",
+      "insider": "用起来的门道",
+      "debates": "大家在争什么",
+      "crosslang": "换种语言怎么说"
+    },
+    "probes": {
+      "regions": "{e} 叫什么 方言 老家",
+      "varieties": "{e} 种类 材质 款式 区别",
+      "insider": "{e} 怎么用 技巧 挑选",
+      "crosslang": "{e} 英文 怎么说"
+    }
+  }
+]
