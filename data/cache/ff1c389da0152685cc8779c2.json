@@ -1,0 +1,256 @@
+{
+  "query": "有一首歌我忘了，中文歌，经常出现在毕业季，然后我一听就想哭，就是什么什么人生总有岔路口那个音乐",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "毕业季",
+      "also_called": [
+        "贺敬轩《毕业季》"
+      ],
+      "family": "民谣",
+      "confidence": 0.5111,
+      "model_confidence": 0.42,
+      "feature_hit": 0.8,
+      "hits": 5,
+      "top_vote": 3,
+      "top_url": "https://www.zhihu.com/question/351835099/answer/2002695224099636394?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "”时光的河入海流\n终于我们分头走\n没有哪个港口\n是永远的停留“\n——《凤凰花开的路口》\n那一年，我们刚毕业，走进了陌生的环境。\n想其过往的经历，就要离别，瞬间，一股伤感涌上心间。\n这首歌的旋律、歌词，瞬间拉到过去的岁月，可惜一去不复返。",
+      "author": "季清",
+      "reason": "歌名即毕业季高频场景，歌词含'各奔东西'的离别叙事，易引发哭泣，发行时间较早、传唱面广。"
+    },
+    {
+      "name": "毕业季路口",
+      "also_called": [
+        "伊然《毕业季路口》"
+      ],
+      "family": "流行",
+      "confidence": 0.445,
+      "model_confidence": 0.1,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 17,
+      "top_url": "https://www.zhihu.com/question/23062736/answer/23519118?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "高中毕业，语文老师说，最后一次的歌曲由我来唱吧（那时候语文老师每次上课都会让上次指定的一位同学献歌一曲）。\n于是，老师笑着说，昨晚练了一晚，还有点小紧张，唱的时候，大家都不自觉的跟着拍子拿起笔挥动起来，三年的时光在眼前不停地翻页。\n这首歌是《凤凰花开的路口》\n又到凤凰花朵开放的时候\n想起某个好久不见老朋友\n记忆跟着感觉慢慢变鲜活\n染红的山坡道别的路口\n青春带走了什么留下了什么\n剩一片感动在心窝\n时光的河入海流\n终于我们分头走\n没有哪个港口\n是永远的停留\n脑海之中有一个凤凰花开的路口\n有我最珍惜的朋友\n也许值得纪念的",
+      "author": "",
+      "reason": "歌名含'路口'意象，与'人生岔路口'的说法有字面接近，但传唱度较低。"
+    },
+    {
+      "name": "毕业歌",
+      "also_called": [
+        "夏婉安《毕业歌》"
+      ],
+      "family": "流行",
+      "confidence": 0.3974,
+      "model_confidence": 0.3,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 9,
+      "top_url": "https://www.zhihu.com/question/562561560/answer/2732234476?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "《凤凰花开的路口》是由陈熙作曲，楼南蔚作词，林志炫演唱的一首歌曲，收录在林志炫2005年4月28日发行的专辑《熟情歌》中 ，这首歌曲被誉为二十一世纪新千年毕业歌中的代表。\n从百度百科里面可以清楚的知道，这个是专门为大学生毕业的离别而作的歌曲。而凤凰花原产马达加斯加，世界热带地区常栽种。在中国云南、广西、广东、福建、台湾等省都有栽培。凤凰木在中国福建闽南一带其生育期：2月初冬芽萌发抽梢，4-7月为生长高峰期；花期较长，5月始花，6-7月盛花期；花期随纬度的增加而推迟并缩短。\n6~7月份是花开的最盛的时候，而刚好，6~",
+      "author": "Spring",
+      "reason": "毕业典礼常被选用、歌词反复唱到'泪流了'，与'一听就想哭'的情感体验吻合。"
+    },
+    {
+      "name": "毕业",
+      "also_called": [
+        "齐一《毕业》"
+      ],
+      "family": "民谣",
+      "confidence": 0.3112,
+      "model_confidence": 0.18,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 6,
+      "top_url": "https://zhuanlan.zhihu.com/p/364088578?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "《凤凰花开的路口》这首歌是专门写给大学离别学子的，歌手林志炫主动把自己的故事讲给词曲创作人听，从而诞生了这首毕业歌。\n歌词描述了人生不同阶段与不同的人并肩共度青春时光后在分别时的不舍和留恋，多年的好友之间有如家人般温暖而彼此了解，但无论什么样的感情都要懂得珍惜，也该坦然的释怀，重要的是曾经留在心中的感动及美好的记忆。\n我也是今天朋友推荐的，建议我听一下。说这之前一个朋友点了这首歌送给自己，说自己要离开自己熟悉的工作圈子、熟悉的朋友，去另外地方生活。\n然后配上这个音乐，自己竟然真的听出了感觉。\n你是否为了什么决定换一",
+      "author": "晨起看世界",
+      "reason": "毕业主题民谣，歌词写各奔东西与泪水，情绪浓，但名字更笼统、记忆点弱。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "毕业季",
+    "aliases": [],
+    "regions": [
+      {
+        "region": "毕业离别场景",
+        "word": "《凤凰花开的路口》在毕业、临行前朋友告别时被唱起",
+        "url": "https://www.zhihu.com/question/472367924/answer/2007150012?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "毕业赠歌场景",
+        "word": "高三毕业生把《凤凰花开的路口》用作毕业视频BGM或送给同学、心中的ta",
+        "url": "https://www.zhihu.com/question/475258907/answer/2028829121?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "毕业季回忆场景",
+        "word": "毕业后走进陌生环境、回想过往离别时，这首歌令人瞬间伤感",
+        "url": "https://www.zhihu.com/question/351835099/answer/2002695224099636394?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "毕业季歌单场景",
+        "word": "毕业季相关文章中引用《凤凰花开的路口》歌词表达说不出口的话",
+        "url": "https://zhuanlan.zhihu.com/p/27311792?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "《凤凰花开的路口》林志炫版",
+        "trait": "林志炫演唱",
+        "best_for": "毕业赠歌、毕业视频BGM",
+        "url": "https://www.zhihu.com/question/475258907/answer/2028829121?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "《凤凰花开的路口》歌词“时光的河入海流，终于我们分头走，没有哪个港口，是永远的停留”，被用来表达毕业季说不出口的话",
+        "author": "腾讯视频音乐鲜场",
+        "url": "https://zhuanlan.zhihu.com/p/27311792?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 8
+      },
+      {
+        "text": "《凤凰花开的路口》歌词“时光的河入海流，终于我们分头走”被听众视为瞬间引发悲伤的歌词",
+        "author": "季清",
+        "url": "https://www.zhihu.com/question/351835099/answer/2002695224099636394?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3
+      }
+    ],
+    "debates": [
+      {
+        "title": "哪句歌词让人瞬间陷入悲伤",
+        "stance_a": "《凤凰花开的路口》中“时光的河入海流，终于我们分头走”让毕业生瞬间伤感",
+        "stance_b": "片段未提供对立观点",
+        "url": "https://www.zhihu.com/question/351835099/answer/2002695224099636394?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "毕业送朋友什么歌",
+        "stance_a": "推荐林志炫《凤凰花开的路口》，可送给分岔路上的同学或心中的ta",
+        "stance_b": "片段未提供对立观点",
+        "url": "https://www.zhihu.com/question/475258907/answer/2028829121?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [],
+    "sources": [
+      {
+        "title": "如何评价周深在2022哔哩哔哩夏日毕业歌会演唱的《光亮》和《如愿》? - 知乎",
+        "url": "https://www.zhihu.com/question/538118551/answer/2533915052?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 80,
+        "author": ""
+      },
+      {
+        "title": "你有一份婚礼必备歌单 请注意查收 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/43132719?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 9,
+        "author": "杭州锐摄影工作室"
+      },
+      {
+        "title": "毕业季:说不出口的话都唱给你听 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/27311792?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 8,
+        "author": "腾讯视频音乐鲜场"
+      },
+      {
+        "title": "为什么初音未来这么火呢? - 知乎",
+        "url": "https://www.zhihu.com/question/663039996/answer/3590952750?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": ""
+      },
+      {
+        "title": "有没有一句歌词,让你瞬间陷入悲伤? - 知乎",
+        "url": "https://www.zhihu.com/question/351835099/answer/2002695224099636394?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "季清"
+      },
+      {
+        "title": "盘点全球播放量最高的5首中文歌曲,《那些年》《小幸运》上榜! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2056020625123173127?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "音乐独角SHOW"
+      },
+      {
+        "title": "人教版简谱小学音乐六年级下册第六单元毕业歌公开课优质课课件教案视频 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/157435335?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "知乎用户1B0DTL"
+      },
+      {
+        "title": "快要毕业了,我想送给一个朋友一首歌,有什么推荐的吗? - 知乎",
+        "url": "https://www.zhihu.com/question/475258907/answer/2028829121?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "胡言乱语"
+      },
+      {
+        "title": "备婚干货|从场地到歌单,一场婚礼的细节都在这里了 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2024857769103173564?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "苏七七"
+      },
+      {
+        "title": "你偶然间听到特别好听的歌曲有哪些? - 知乎",
+        "url": "https://www.zhihu.com/question/20586817/answer/27254699?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": ""
+      },
+      {
+        "title": "毕业季最好的歌词丨《一个夏日的早晨》 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2030944269507224621?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "谷仓君"
+      },
+      {
+        "title": "哪首歌让你一听就回想起过去的某个场景? - 知乎",
+        "url": "https://www.zhihu.com/question/472367924/answer/2007150012?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "据为己有"
+      },
+      {
+        "title": "三國語言翻唱《Graduation》 演繹夢隊版From Home!劃夢國... - 哔哩哔哩",
+        "url": "https://www.bilibili.com/opus/749919427722477585",
+        "vote": 0,
+        "author": "澈澈澈吗"
+      },
+      {
+        "title": "SISU┆【毕业季】写给上外的双语情歌",
+        "url": "http://mt.sohu.com/learning/d20170424/136054213_407297.shtml",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "毕业季的原唱(毕业季演唱),毕业,原唱,季演唱,演唱",
+        "url": "http://m.9yyc.com/article/dxrhlq1708963281.html",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "music",
+    "block_labels": {
+      "regions": {
+        "label": "在哪些场合被唱起",
+        "icon": "🎪"
+      },
+      "varieties": {
+        "label": "不同版本与翻唱",
+        "icon": "🎚️"
+      },
+      "insider": {
+        "label": "关于这首歌的门道",
+        "icon": "🎧"
+      },
+      "debates": {
+        "label": "听众在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "外语版与译名",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 21.8,
+    "generated_at": "2026-11-15T04:52:53+00:00"
+  }
+}
