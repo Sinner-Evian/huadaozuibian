@@ -1,0 +1,205 @@
+{
+  "query": "小明想起来一家上海餐厅，具体是哪记不住了，就是当时他上小学然后去那家松鼠桂鱼和酒酿汤圆都很好吃也很有名那家，想不起来了",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "虹桥人家",
+      "also_called": [
+        "虹桥人家"
+      ],
+      "family": "本帮菜馆",
+      "confidence": 0.64,
+      "model_confidence": 0.2,
+      "feature_hit": 0.8,
+      "hits": 5,
+      "top_vote": 23,
+      "top_url": "https://zhuanlan.zhihu.com/p/706179088?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "蟹粉豆腐用料还是蛮足的，肉眼可见的蟹黄蟹肉，豆腐很润滑，白口吃会有点咸，拌饭好吃\n上海熏鱼还是蛮地道的，表皮香脆，肉质细嫩，咸中带甜，吃着也不感觉油腻\n小灶红烧肉浓油赤酱，软烂入味，红烧肉绝对是上海本帮菜的灵魂，感觉去哪家吃都很好吃\n水晶虾仁晶莹剔透，入口鲜嫩爽滑有弹性，一口一个根本停不下来\n3、沪上馨和小馆\n地址：新会路410、422号\n营业时间：11:00-14:00 ; 16:30-21:00\n人气菜品：金玉满堂、响油鳝丝、葱油蛤蜊炝猪肝、招牌油爆虾、蒜枣焖河鳗\n价格：238元、138元、48元、62元、16",
+      "author": "檐下听雨",
+      "reason": "推荐菜含松鼠桂鱼与桂花酒酿圆子，适合家庭聚会的老字号沪菜馆"
+    },
+    {
+      "name": "老上海餐厅南京路店",
+      "also_called": [
+        "七重天老上海餐厅"
+      ],
+      "family": "本帮菜馆",
+      "confidence": 0.588,
+      "model_confidence": 0.28,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 23,
+      "top_url": "https://zhuanlan.zhihu.com/p/706179088?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "1、玫瑰厅上海菜\n地址：兴国路372弄1号101\n营业时间：11:00-14:00 ; 17:00-21:00\n人气菜品：话梅排骨、南瓜酒酿小圆子、黑椒牛肉粒、樱桃鹅肝、老上海腌笃鲜\n价格：128元、58元、158元、138元、128元\n评价：话梅排骨酸酸甜甜的还不错，话梅汁的味道进入了排骨中，不过排骨有点柴，吃多了会有点腻\n南瓜酒酿圆子是南瓜作为容器盛着酒酿圆子，还是蛮有创意的，味道就中规中矩，喜欢酒酿的可以尝一下\n黑椒牛肉粒的肉质还是不错的，外焦里嫩，黑椒味浓郁带着些许甜味，比话梅排骨要好吃\n樱桃鹅肝口感丝滑，",
+      "author": "檐下听雨",
+      "reason": "推荐菜含松鼠桂鱼和酒酿汤圆、酒酿圆子，老字号本帮餐厅，适合家庭聚餐"
+    },
+    {
+      "name": "圆苑酒家",
+      "also_called": [
+        "圆苑"
+      ],
+      "family": "本帮菜馆",
+      "confidence": 0.4739,
+      "model_confidence": 0.4,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 16,
+      "top_url": "https://www.zhihu.com/question/643098614/answer/3514002100?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "上海本帮菜的甜是出了名的。至于为什么上海菜偏甜，据说是由上海的地域和历史遗留属性所造成的。\n来上海旅游的人，大概都领略过菜品中的甜味。\n其中甜度最高的，当然是各种糕点了，比如奶油小方，口感细腻绵滑，奶香十足，却甜而不腻；再比如桂花糕、茯苓糕、八宝糕、米糕、甜饭团、八宝饭、甜酒圆子等，松软甜香，吃上一口，真的有点甜到嗲；再比如红烧肉、糖醋小排、松鼠黄鱼等荤菜中，放入白糖和冰糖来提鲜，甜而不腻，回味绵长……\n总之，上海本帮菜的甜，从中式糕点到西式糕点，从本帮菜到特色菜，无一没有不偏甜的，感觉喜欢吃辣的人对这种甜度高的菜",
+      "author": "紅塵深處有初心",
+      "reason": "推荐菜含松鼠桂鱼，红烧类招牌店，主打家庭与商务聚餐，品牌知名度较高"
+    },
+    {
+      "name": "梅园村酒家",
+      "also_called": [
+        "梅园村"
+      ],
+      "family": "本帮菜馆",
+      "confidence": 0.4459,
+      "model_confidence": 0.32,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 16,
+      "top_url": "https://www.zhihu.com/question/643098614/answer/3514002100?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "上海本帮菜的甜是出了名的。至于为什么上海菜偏甜，据说是由上海的地域和历史遗留属性所造成的。\n来上海旅游的人，大概都领略过菜品中的甜味。\n其中甜度最高的，当然是各种糕点了，比如奶油小方，口感细腻绵滑，奶香十足，却甜而不腻；再比如桂花糕、茯苓糕、八宝糕、米糕、甜饭团、八宝饭、甜酒圆子等，松软甜香，吃上一口，真的有点甜到嗲；再比如红烧肉、糖醋小排、松鼠黄鱼等荤菜中，放入白糖和冰糖来提鲜，甜而不腻，回味绵长……\n总之，上海本帮菜的甜，从中式糕点到西式糕点，从本帮菜到特色菜，无一没有不偏甜的，感觉喜欢吃辣的人对这种甜度高的菜",
+      "author": "紅塵深處有初心",
+      "reason": "推荐菜同时有松鼠桂鱼与酒酿圆子，位于上海，适合家庭聚餐"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "虹桥人家",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [
+      {
+        "title": "别嘲笑“虹桥一姐”,人家比你努力,挣得也比你多 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/24227326?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 50,
+        "author": "李东"
+      },
+      {
+        "title": "上海最受欢迎的5家本帮菜馆推荐! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/706179088?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 23,
+        "author": "檐下听雨"
+      },
+      {
+        "title": "植物美图笔记~ 水仙和洋水仙 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/25255326?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 17,
+        "author": "玛格丽特-颜"
+      },
+      {
+        "title": "如果你作为上海的美食向导,你会给来上海的朋友推荐哪些美食? - 知乎",
+        "url": "https://www.zhihu.com/question/642017649/answer/3635208372?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 15,
+        "author": "菜妈和钱爸"
+      },
+      {
+        "title": "中央罕见强调,这个行业被“卡脖子”,比芯片还可怕 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/342275724?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 14,
+        "author": "大喇叭伊瑞"
+      },
+      {
+        "title": "汉语方言的中、英、世名称(个人使用建议) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/667238894?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 10,
+        "author": ""
+      },
+      {
+        "title": "我的虹桥、江桥、诸翟方言调查日志(真如吳語) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/346705335?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 8,
+        "author": ""
+      },
+      {
+        "title": "上海本地酒店宴席快结束时,通常会上哪道菜? - 知乎",
+        "url": "https://www.zhihu.com/question/2097714074205398103/answer/2098069545940525597?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 7,
+        "author": "爱学习的小牛"
+      },
+      {
+        "title": "上海大虹桥最全别墅分析,纯干货!产品篇(7)产品总览 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/229032981?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "四脚淘房"
+      },
+      {
+        "title": "说一说你心中有意思的上海话吧? - 知乎",
+        "url": "https://www.zhihu.com/question/22855819/answer/1995088450496505722?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": ""
+      },
+      {
+        "title": "只是一些好吃的 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/44434167?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "宇文梦"
+      },
+      {
+        "title": "上海买房?虹桥怎么选?积分50多一点? - 知乎",
+        "url": "https://www.zhihu.com/question/567638318/answer/2777375232?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "不倒翁上海"
+      },
+      {
+        "title": "上海虹桥的英文怎么发音",
+        "url": "https://www.shuashuati.com/vw/17705620.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "上海虹桥英文发音",
+        "url": "https://m.shuashuati.com/vw/19149305.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "人家的英文_人家用英语怎么说_人家翻译:household; man´s world; other; other peo... - 给力词典",
+        "url": "https://danci.gei6.com/cnen__aqoao1mf.html",
+        "vote": 0,
+        "author": "给力词典"
+      }
+    ],
+    "category": "food",
+    "block_labels": {
+      "regions": {
+        "label": "各地怎么叫",
+        "icon": "🗺️"
+      },
+      "varieties": {
+        "label": "有哪些品种",
+        "icon": "🌱"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 19,
+    "cached": false,
+    "warnings": [
+      "社区直检抽取 失败：https://developer.zhihu.com/v1/chat/completions HTTP 429: {\"error\":{\"message\":\"rate limit exceeded\",\"type\":\"rate_limit_error\",\"param\":null,\"code\":\"rate_limit_exceeded\"}}",
+      "卡片归纳 失败：https://developer.zhihu.com/v1/chat/completions HTTP 429: {\"error\":{\"message\":\"rate limit exceeded\",\"type\":\"rate_limit_error\",\"param\":null,\"code\":\"rate_limit_exceeded\"}}"
+    ],
+    "elapsed_sec": 41.85,
+    "generated_at": "2026-11-15T05:38:03+00:00"
+  }
+}
