@@ -1,0 +1,119 @@
+{
+  "query": "有一首歌我忘了，英文歌，调是那种一开始是一段静止，然后是一段平调然后是二声上扬调，是啥歌，挺经典的，最近在抖音上也经常能听收到，一开始无声，然后平调，然后上扬调然后四声调\n好像是karry marry的歌",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "MarryYou",
+      "also_called": [
+        "Bruno Mars《Marry You》"
+      ],
+      "family": "流行英文歌曲",
+      "confidence": 0.4335,
+      "model_confidence": 0.42,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 19,
+      "top_url": "https://zhuanlan.zhihu.com/p/426454647?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "一些非常适合在婚礼上播放的英文歌，无论你是即将结婚，亦或是正在甜甜蜜蜜恋爱，还是单身待解救，都是必须收藏的哦！\n《Sugar》 Maroon 5\n这首歌大家应该都有听过吧，节奏欢快跳脱，旋律动感，很容易中毒，刚出那会儿不知道马老五靠这首歌虏获了多少少女的芳心。另外听这首歌一定要去看MV，答应我。\n《My Love》 Westlife  \n很经典的一首歌，有种复古的感觉，旋律也很好，很深情。\n《I’m Yours》 Jason Mars \n这首歌光看题目，妥妥地就是最佳表白语录啊，其他还需要解释更多吗？\n《Marry",
+      "author": "书径海",
+      "reason": "用户记忆的“karry marry”最接近英文歌名中带marry的经典流行曲，且该曲在抖音婚礼类场景长期高频出现"
+    },
+    {
+      "name": "Can'tHelpFallinginLove",
+      "also_called": [
+        "猫王《Can't Help Falling in Love》"
+      ],
+      "family": "英文经典老歌",
+      "confidence": 0.414,
+      "model_confidence": 0.24,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 23,
+      "top_url": "https://zhuanlan.zhihu.com/p/466576683?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "6.通天的关系。\n通天，可以解释极高。那就是极高的关系，也就是全世界最高的跳楼机可以免费坐。\nshowta哥代表的就是一种黑色幽默。他好像真的没说什么假话，只是因为说的人和听的人视角不同，所以有了不一样的理解。\n接下来就是关键了。阿耀：“你看那塔长得真有意思啊！”欢颂：“这个塔......就好像......好像个塔”。\n广州塔和showta哥的象征是一体的。这两者象征的是我们想象中美好、崇高的东西。阿耀以为只要找到showta哥就能解决一切问题。另一方面，他也没有选择，60万的债务加上被警察追捕，还要考虑欢颂的安全",
+      "author": "晓风残月",
+      "reason": "开头安静、旋律平缓后逐句上扬，是常被形容为“先无声后平调再上扬”的经典英文慢歌"
+    },
+    {
+      "name": "AThousandYears",
+      "also_called": [
+        "Christina Perri《A Thousand Years》"
+      ],
+      "family": "英文影视歌曲",
+      "confidence": 0.3713,
+      "model_confidence": 0.18,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 21,
+      "top_url": "https://www.zhihu.com/question/416225733/answer/1442287774?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "3.《Wedding March ～结婚行进曲》\n ——Q;indivi\n4.《you are beautiful》\n ——Q;indivi&keri&James blunt\n5.《over the rainbow》\n ——the innocence mission\n6.《hush》——lasse lindh\n7. 《run to you》——lasse lindh\n8.《Paprika》——foorin team E\n8.《beautiful in white》——westlife\n（婚礼必备曲，推荐听多年前的d",
+      "author": "拉美子拉",
+      "reason": "前奏近乎无声后进入平稳旋律再层层上扬，抖音婚礼与情感类视频常用，易被记成与marry相关"
+    },
+    {
+      "name": "Perfect",
+      "also_called": [
+        "Ed Sheeran《Perfect》"
+      ],
+      "family": "英文流行抒情歌曲",
+      "confidence": 0.2082,
+      "model_confidence": 0.16,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 14,
+      "top_url": "https://www.zhihu.com/question/21738042/answer/577420208?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在人生的不同阶段，值得单曲循环的歌有很多，失恋的时候，在网吧里单曲循环了小刚的《我的心太乱》，随着人生和阅历的增长，现在我比较喜欢艾德.希尔的《Perfect》。\nPromise（承诺）\nEarnest（诚挚）\nRespect（尊重）\nForgiveness（宽容）\nEnjoy（享受）\nCherish（珍惜）\nTrust（信任）\n这七个单词很好地诠释了幸福的密码，而这七个单词的首字母合起来就是——Perfect.\n歌词如下：\nI found a love for me \nDarling just dive righ",
+      "author": "",
+      "reason": "开头安静、平缓推进后副歌上扬，是抖音婚礼场景最高频的英文经典之一"
+    }
+  ],
+  "clarify": {
+    "question": "你印象里这首歌是男声独唱，还是男女对唱或合唱？",
+    "options": [
+      "一个人从头唱到尾",
+      "两个人交替或一起唱"
+    ],
+    "source": "model"
+  },
+  "card": {
+    "name": "",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [],
+    "category": "music",
+    "block_labels": {
+      "regions": {
+        "label": "在哪些场合被唱起",
+        "icon": "🎪"
+      },
+      "varieties": {
+        "label": "不同版本与翻唱",
+        "icon": "🎚️"
+      },
+      "insider": {
+        "label": "关于这首歌的门道",
+        "icon": "🎧"
+      },
+      "debates": {
+        "label": "听众在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "外语版与译名",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 9,
+    "cached": false,
+    "warnings": [],
+    "need_clarify": true,
+    "elapsed_sec": 19.28,
+    "generated_at": "2026-11-15T04:50:08+00:00"
+  }
+}
