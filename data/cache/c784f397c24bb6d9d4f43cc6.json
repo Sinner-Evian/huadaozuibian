@@ -1,0 +1,283 @@
+{
+  "query": "右下边的肚子一阵一阵地疼，按下去再松手会更疼，还有点想吐",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "急性阑尾炎",
+      "also_called": [
+        "阑尾炎"
+      ],
+      "family": "急腹症",
+      "confidence": 0.857,
+      "model_confidence": 0.82,
+      "feature_hit": 0.8,
+      "hits": 5,
+      "top_vote": 75,
+      "top_url": "https://zhuanlan.zhihu.com/p/163109033?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "肚子痛可以用热毛巾敷一敷，如果不能缓解，需要去医院的相应科室就诊。\n如果是右上腹疼痛，可能是胆囊炎、胆结石；\n如果是右下腹疼痛，可能是阑尾炎；\n都可以挂普外科。\n如果是中上腹疼痛，可能是胃炎或消化道问题，可以挂消化内科；\n如果是左上腹疼痛，可能是胰腺炎，可以去普外科或消化内科；\n如果是腹部的中下部疼痛，有可能有妇科炎症或者肾结石，可以去妇科或者泌尿外科；（肾结石的表现是经常在运动后出现腹部绞痛，日常出现血尿或者茶色尿；妇科疾病的表现是有经期改变或阴道出血）\n如果是整个腹腔的疼痛，可能是腹膜炎或者胃肠道疾病，可以去消",
+      "author": "高山仰止",
+      "reason": "右下腹固定压痛、抬手更痛（反跳痛）、伴恶心想吐，是转移性右下腹痛的典型表现。"
+    },
+    {
+      "name": "阑尾炎",
+      "also_called": [],
+      "family": "疾病",
+      "confidence": 0.7117,
+      "model_confidence": 0.5,
+      "feature_hit": 1.0,
+      "hits": 5,
+      "top_vote": 41,
+      "top_url": "https://www.zhihu.com/question/531642207/answer/2474921184?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "根据题主的描述，“幽门药”加重了原本的症状，而且听起来引发了新的症状，建议先挂消化内科，做CT检查，排除胃肠盆腔脏器的病变。然后更换其他的药物进行治疗。（虽然不知道幽门药具体指什么，是治疗溃疡的还是幽门梗阻之类的呢）保险起见，再拿着CT结果挂妇科，看妇科医生有无更多诊疗建议。\n谢邀。\n………………分割线 以下是原回答\n请问题主性别，年龄，近期有无不洁饮食，既往病史。\n腹部难受具体表现是什么呢？有无其他症状，比如发热、黄疸等？（题主没有提，那么估计是没有哈）\n还有就是急不急 ？（急性是指症状持续不缓解，或是阵发性难受",
+      "author": "花佑长安",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    },
+    {
+      "name": "右下腹痛",
+      "also_called": [],
+      "family": "症状",
+      "confidence": 0.6317,
+      "model_confidence": 0.5,
+      "feature_hit": 0.8,
+      "hits": 5,
+      "top_vote": 41,
+      "top_url": "https://www.zhihu.com/question/531642207/answer/2474921184?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "根据题主的描述，“幽门药”加重了原本的症状，而且听起来引发了新的症状，建议先挂消化内科，做CT检查，排除胃肠盆腔脏器的病变。然后更换其他的药物进行治疗。（虽然不知道幽门药具体指什么，是治疗溃疡的还是幽门梗阻之类的呢）保险起见，再拿着CT结果挂妇科，看妇科医生有无更多诊疗建议。\n谢邀。\n………………分割线 以下是原回答\n请问题主性别，年龄，近期有无不洁饮食，既往病史。\n腹部难受具体表现是什么呢？有无其他症状，比如发热、黄疸等？（题主没有提，那么估计是没有哈）\n还有就是急不急 ？（急性是指症状持续不缓解，或是阵发性难受",
+      "author": "花佑长安",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    },
+    {
+      "name": "输尿管结石",
+      "also_called": [
+        "泌尿系结石",
+        "右输尿管结石"
+      ],
+      "family": "结石",
+      "confidence": 0.6092,
+      "model_confidence": 0.55,
+      "feature_hit": 0.8,
+      "hits": 5,
+      "top_vote": 29,
+      "top_url": "https://zhuanlan.zhihu.com/p/662229731?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "哪些肚子痛是去消化内科？ \n对于普通人来说，腹痛的同时出现消化不良、腹胀、腹泻、恶心、呕吐、黑便等消化系统的症状，就可直接在消化内科就诊。\n \n主要的疾病分为这么几类：食管疾病、胃疾病、肠道疾病、肝、胆、胰疾病、其他如腹膜及肠系膜疾病等。 \n但有时候，有些消化系统症状不一定是由消化系统疾病引起，需要注意分辨，找对科室。 \n这些情况不在消化内科看 \n01肚子痛+尿血、恶心呕吐症状：腰腹部突发剧烈的阵痛，并沿着输尿管蔓延至同侧下腹部和腹股沟，还伴有恶心、呕吐、血尿等症状，可能与肾结石或输尿管结石有关。\n推荐科室：肾内科",
+      "author": "推己及人看保险",
+      "reason": "右侧结石可阵发性绞痛并向下腹放射、伴恶心，但疼痛多起于腰侧且与体位动作无关。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "急性阑尾炎",
+    "aliases": [
+      "阑尾炎",
+      "肠痈",
+      "acute appendicitis"
+    ],
+    "regions": [
+      {
+        "region": "普通描述",
+        "word": "剧烈腹痛，尤其是上腹转移至右下腹",
+        "url": "https://www.zhihu.com/question/22130400/answer/20390027?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "右下腹位置描述",
+        "word": "右下腹疼痛，可能是阑尾炎",
+        "url": "https://zhuanlan.zhihu.com/p/163109033?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [],
+    "insider": [
+      {
+        "text": "阑尾炎典型症状为转移性右下腹疼痛、右下腹压痛、反跳痛，伴恶心不适，重者可能全腹痛、发热。",
+        "author": "大牛哥笔记",
+        "url": "https://www.zhihu.com/question/450869190/answer/1796285074?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 14
+      },
+      {
+        "text": "怀疑阑尾炎需完善腹部超声、血常规、CT等检查。",
+        "author": "大牛哥笔记",
+        "url": "https://www.zhihu.com/question/450869190/answer/1796285074?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 14
+      },
+      {
+        "text": "急性阑尾炎症状重时需行急诊手术做阑尾切除；慢性阑尾、症状轻者可消炎止痛保守治疗。",
+        "author": "大牛哥笔记",
+        "url": "https://www.zhihu.com/question/450869190/answer/1796285074?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 14
+      },
+      {
+        "text": "急性阑尾炎发病率稳居各种急腹症首位，可发作于任何年龄段人群。",
+        "author": "坚韧不拔的思想",
+        "url": "https://www.zhihu.com/question/22130400/answer/273897410?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1189
+      },
+      {
+        "text": "剧烈腹痛尤其上腹转移至右下腹应迅速就医，避免穿孔；若无手术禁忌证推荐阑尾切除，腹腔镜手术已非常成熟。",
+        "author": "季永仁",
+        "url": "https://www.zhihu.com/question/22130400/answer/20390027?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 88
+      },
+      {
+        "text": "中医将阑尾炎诊断为肠痈，有以薏苡附子败酱散合姜附茯半汤保守治疗的案例。",
+        "author": "远古铃声",
+        "url": "https://zhuanlan.zhihu.com/p/703684254?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6
+      }
+    ],
+    "debates": [
+      {
+        "title": "肚子痛挂什么科",
+        "stance_a": "右下腹疼痛可能是阑尾炎，挂普外科",
+        "stance_b": "中上腹疼痛可能是胃炎或消化道问题，挂消化内科；中下部疼痛可能是妇科炎症或肾结石，挂妇科",
+        "url": "https://zhuanlan.zhihu.com/p/163109033?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "怀疑阑尾炎挂哪个科",
+        "stance_a": "阑尾炎一般挂普外科",
+        "stance_b": "肝胆外科也可以看",
+        "url": "https://www.zhihu.com/question/450869190/answer/1796285074?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "阑尾炎治疗方式",
+        "stance_a": "急性阑尾炎症状重时行急诊手术切除阑尾",
+        "stance_b": "慢性阑尾、症状轻的患者可消炎止痛保守治疗",
+        "url": "https://www.zhihu.com/question/450869190/answer/1796285074?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "acute appendicitis",
+        "note": "急性阑尾炎的英文说法",
+        "url": "https://www.cidianbao.com/hanying/dj26y0h.html"
+      },
+      {
+        "lang": "en",
+        "term": "appendicitis",
+        "note": "阑尾炎的英文说法，释义为阑尾的炎症性疾病，通常需要紧急手术",
+        "url": "https://www.cuteslator.com/dictionary/en/appendicitis/zh"
+      }
+    ],
+    "sources": [
+      {
+        "title": "关于阑尾炎,普通人有哪些需要知道的知识? - 知乎",
+        "url": "https://www.zhihu.com/question/22130400/answer/273897410?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1189,
+        "author": "坚韧不拔的思想"
+      },
+      {
+        "title": "【医学生期末复习资料】临床医学概论 复习提纲 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/257175129?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 178,
+        "author": "医柚课堂"
+      },
+      {
+        "title": "关于阑尾炎,普通人有哪些需要知道的知识? - 知乎",
+        "url": "https://www.zhihu.com/question/22130400/answer/20390027?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 88,
+        "author": "季永仁"
+      },
+      {
+        "title": "肚子痛怎么办,去医院挂什么科? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/163109033?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 75,
+        "author": "高山仰止"
+      },
+      {
+        "title": "看病难?腹部难受到底挂什么科? - 知乎",
+        "url": "https://www.zhihu.com/question/531642207/answer/2474921184?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 41,
+        "author": "花佑长安"
+      },
+      {
+        "title": "到小诊所看说可能是阑尾炎,到医院应该挂什么科? - 知乎",
+        "url": "https://www.zhihu.com/question/450869190/answer/1796285074?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 14,
+        "author": "大牛哥笔记"
+      },
+      {
+        "title": "作为一个手术医生有哪些有趣的经历? - 知乎",
+        "url": "https://www.zhihu.com/question/652443184/answer/3467682641?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 11,
+        "author": "涛云"
+      },
+      {
+        "title": "中医治疗阑尾炎的生动案例:张存悌老师治儿童阑尾炎案 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/703684254?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "远古铃声"
+      },
+      {
+        "title": "孩子肚子疼,不一定是肠胃炎!这些情况必须马上去医院 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/1932006376684626996?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5,
+        "author": "腾讯医典"
+      },
+      {
+        "title": "外科学 学习笔记 分章节【中】(知识点总结/重点笔记/期末重点归纳整理/题库/思维导图/名词解释/简答题/网课/怎么学/电子版pdf) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/693063918?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5,
+        "author": "医学资料在这里"
+      },
+      {
+        "title": "阑尾炎 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/1910310497011610458?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "闰土弃文从医"
+      },
+      {
+        "title": "当一个医生失去了所有现代器具只保留基础工具还能做什么? - 知乎",
+        "url": "https://www.zhihu.com/question/1944536277002228845/answer/1945194295347873701?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "taoge"
+      },
+      {
+        "title": "急性阑尾炎的英文 急性阑尾炎用英语怎么说-汉英词典-词典宝网",
+        "url": "https://www.cidianbao.com/hanying/dj26y0h.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "acute appendicitis什么意思? acute appendicitis翻译(中文英文):急性阑尾炎… 《抓鸟》英语词典",
+        "url": "https://dict.zhuaniao.com/en/acute+appendicitis",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "appendicitis什么意思?英语/中文翻译?-萌翻英/中词典",
+        "url": "https://www.cuteslator.com/dictionary/en/appendicitis/zh",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "symptom",
+    "block_labels": {
+      "regions": {
+        "label": "别人怎么描述这种感觉",
+        "icon": "🗣️"
+      },
+      "varieties": {
+        "label": "可能相关的几种情况",
+        "icon": "🔍"
+      },
+      "insider": {
+        "label": "医生和有经验的人怎么说",
+        "icon": "🩺"
+      },
+      "debates": {
+        "label": "说法分歧与要不要就医",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "英文怎么描述",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 19.31,
+    "generated_at": "2026-11-15T04:28:46+00:00"
+  }
+}
