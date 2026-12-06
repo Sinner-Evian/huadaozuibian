@@ -1,0 +1,57 @@
+{
+  "song": {
+    "ok": false,
+    "stage": "无缓存文件"
+  },
+  "file": {
+    "ok": true,
+    "stage": "OK",
+    "name": "租赁合同",
+    "sources": 15,
+    "crosslang": 1,
+    "blocks": {
+      "regions": 0,
+      "varieties": 2,
+      "insider": 6,
+      "debates": 0,
+      "crosslang": 1
+    },
+    "elapsed": 17.41,
+    "api_calls": 12,
+    "warnings": []
+  },
+  "memory": {
+    "ok": true,
+    "stage": "OK",
+    "name": "万事通戴帽子的猫",
+    "sources": 12,
+    "crosslang": 3,
+    "blocks": {
+      "regions": 0,
+      "varieties": 0,
+      "insider": 0,
+      "debates": 1,
+      "crosslang": 3
+    },
+    "elapsed": 17.95,
+    "api_calls": 10,
+    "warnings": []
+  },
+  "object": {
+    "ok": true,
+    "stage": "OK",
+    "name": "铁丝发卡",
+    "sources": 13,
+    "crosslang": 2,
+    "blocks": {
+      "regions": 3,
+      "varieties": 1,
+      "insider": 1,
+      "debates": 1,
+      "crosslang": 2
+    },
+    "elapsed": 18.78,
+    "api_calls": 12,
+    "warnings": []
+  }
+}
