@@ -1,0 +1,432 @@
+{
+  "query": "冬天东北街头卖的，橘色，皮坑坑洼洼不规整，烤着吃，有的干有的稀",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "烤椪柑（丑柑）",
+      "also_called": [
+        "丑橘",
+        "丑柑",
+        "清江椪柑"
+      ],
+      "confidence": 0.48,
+      "model_confidence": 0.45,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 304,
+      "top_url": "https://zhuanlan.zhihu.com/p/685061556?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "想要从根本上解决黄龙病问题，我们就需要通过杂交选育出抗病品种。但是水果的选种不像粮食那样简单。首先，粮食是一年生植物，种下去当年可以收获，因此杂交起来很方便；而很多水果是需要多年种植才能结果的，杂交一代需要好多年。另一个更重要的原因是，杂交粮食一般只需要关注它的产量和营养即可；但水果就不一样了，还要考虑口味的因素。如果橙子吃起来没有橙子味，或者变成了橘子味或者偏柚子味，那也是不能接受的。\n过去，我国柑橘产量小、品种少。现在，“世界上每三个柑橘，就有一个是中国生产的”。这其中少不了无数科学家和育种工作者的努力。像被称",
+      "author": "中科院物理所",
+      "reason": "果皮坑洼粗糙、橘色，冬季上市，常被叫“丑柑”，烤后口感因品种而异有干有稀。"
+    },
+    {
+      "name": "烤橘子（砂糖橘/南丰蜜桔等宽皮柑橘）",
+      "also_called": [
+        "烤桔子",
+        "火烤橘子",
+        "炭火烤橘子"
+      ],
+      "confidence": 0.3628,
+      "model_confidence": 0.72,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 15,
+      "top_url": "https://www.zhihu.com/question/1982920745219806619/answer/1984372442978870202?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "但口味独特、偏好酸味的我，对于这种加热后的口感还是蛮受用的。尤其是橘子。无论是从前烤火、还是如今的围炉煮茶，都少不了它。\n偏好烤橘子（煨橘子），来自童年的味道记忆。\n我的咳嗽已经是多年的老毛病了。一到秋冬季节，总会咳个不停。不知是谁给了个偏方，说是把橘子加热了吃（最好放在炭火里煨）可以止咳。\n正好老家临海也产蜜橘。于是每年橘子成熟的时候，家里老人就会挑出最大最红的，一层松毛、一层橘子，层层叠放在粗陶瓮里。据说这样的储存方式，可以一直存在开春。\n这样的储存方式，也并非一劳永逸。还要时常把橘子拿出来，挑出腐烂的。再按这",
+      "author": "窈慕颜",
+      "reason": "东北街头冬季常见，橘皮粗糙坑洼，烤后有的品种干缩、有的汁水较多，与描述最吻合。"
+    },
+    {
+      "name": "砂糖橘",
+      "also_called": [],
+      "confidence": 0.3387,
+      "model_confidence": 0.5,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 19,
+      "top_url": "https://www.zhihu.com/question/639053157/answer/3387909480?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "那我要推荐人见人爱的「砂糖橘布丁」！\n砂糖橘，仿佛就是为过年而生，\n亲民的价格，远没其它水果刺客们高冷。\n但因为砂糖橘糖分高，囤太多不易保存，\n所以，我会把它做成新年解腻的甜品——「砂糖橘布丁」，\n这一抹橙色，吃着吃着，就过年啦～～\n新年大人小孩都爱吃的小甜品，沙糖桔布丁教程来啦！\n▶️食材：\n沙糖桔4只，牛奶500ml，炼奶15克 ，白凉粉50克，杯子1只。\n▶️制作方法：\n1）将沙糖桔剥皮，去筋络，用竹签或筷子串起来备用。\n2）将炼奶倒入牛奶中搅拌均匀。\n3）在锅中倒入白凉粉，再倒入牛奶加热，直至白凉粉全部融化",
+      "author": "知食分子",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    },
+    {
+      "name": "烤白薯（红薯）",
+      "also_called": [
+        "烤红薯",
+        "烤地瓜",
+        "地瓜"
+      ],
+      "confidence": 0.2686,
+      "model_confidence": 0.25,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 110,
+      "top_url": "https://www.zhihu.com/question/2045740112319877324/answer/2100120069539893489?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "❤要说最受欢迎，那我推荐三种受欢迎又最家常的吃法，烤红薯，芝士红薯和小米地瓜粥。\n秋冬时候，可是吃红薯的时候，红薯香甜软糯，可是好吃。烤红薯吃起来甜甜的，流油，芝士红薯吃起来香香糯糯的，小米地瓜粥喝起来舒舒服服。\n家常烤红薯\n烤红薯，秋冬大街上各种卖的。红薯最好选烟薯，烤完流油流蜜。挑大小差不多，表皮完整的红薯，清洗干净，不用削皮，把表面泥土彻底冲净。\n直接拿厨房纸擦干水分。烤箱或空气炸锅也不用提前预热，红薯放进去，大约一百八十度先烤三十分钟。时间到后翻面，继续二百度烤二十分钟。注意，个头偏大的红薯可以适当延长时间",
+      "author": "餱吃鱼",
+      "reason": "东北冬天街头烤炉常见，外皮不规整、瓤橘红色，不同品种烤后有的干面有的流稀。"
+    },
+    {
+      "name": "蜜橘",
+      "also_called": [],
+      "confidence": 0.262,
+      "model_confidence": 0.5,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 2,
+      "top_url": "https://www.zhihu.com/question/4124003127/answer/48664300758?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "我对冬天的印象就是在生着炉子的屋子里，爸爸带着一身寒气进来，手里提着一袋子冰冷酸甜、橙黄发亮的橘子。\n--图片来源于网络\n远处电视放着我喜欢的动画片，妈妈在厨房里忙活着做饭，爸爸把热水倒到盛有冰冷的凉水的盆里，收拾洗漱。\n明黄的灯光下，我在炕上解开袋子，袋子里的橘子立刻就有两个滚落到坑上。拿起一个橘子 ，能看到橘子皮有点皱皱的，捏起来能感觉到皮下面有空气，和果肉不紧贴，在光下还能看到反光，冰冰凉凉的。（形状有点像丑橘，没有那么大）\n我爸爸说这种皮肉分开的橘子才是长熟了，好吃的！不过我爸爸更喜欢酸甜的橘子，不过北方人",
+      "author": "Allen",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    },
+    {
+      "name": "烤梨",
+      "also_called": [
+        "烤梨",
+        "火烤梨"
+      ],
+      "confidence": 0.2272,
+      "model_confidence": 0.08,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 137,
+      "top_url": "https://www.zhihu.com/question/1937060549423764737/answer/2096920248486197052?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "步骤如下：\n1，准备糯米提前浸泡4小时，莲藕洗净削皮，两端尽量选小头，防止漏米\n2，莲藕约1/5处切一小头，往藕洞里面灌入糯米，可以借助筷子往里戳，以防中间是空的，“小藕帽”也塞入糯米（糯米尽量塞个七八分满，不然煮的途中容易爆开散落，别问为什么）。\n3，塞好糯米后盖上“小藕帽”牙签朝四周斜45度插入固定，可以借助刀背拍进去，留一点牙签缝\n4，接下来准备红枣，红糖，黄冰糖，碱，高压锅内放入莲藕，热水倒入刚好没过莲藕，除黄冰糖以外的所有食材放入锅中，黄冰糖加一些适量水，熬煮至焦糖色一并倒入锅中炖煮\n5，水开上汽后，中火",
+      "author": "席青墨",
+      "reason": "冬季街头热食，表皮粗糙，烤后有的干有的多汁，但颜色为黄褐而非橘色，可能性较低。"
+    },
+    {
+      "name": "烤柿子",
+      "also_called": [
+        "火烤柿子",
+        "烘柿子"
+      ],
+      "confidence": 0.1358,
+      "model_confidence": 0.15,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 16,
+      "top_url": "https://www.zhihu.com/question/48889240/answer/3434949735?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "大家好，我是知乎～虎哥爱美食。好好吃饭，开心快乐每一天。\n所有的食材，美味都出自烤和煎炸，它们的味道真让人难以拒绝。\n在烧烤过程中，食物发生的糖类热解、油脂分解、氨基酸分解等也会产生一些香气物质。\n这种香气物质持续的场景，烧烤唯有这种优势可言。\n所以，我们为了满足自己味蕾的需要，往往把许多水果和食材，也纳入烤的范围。\n烤蔬菜要说味道可口的，还是要数烤茄子为第一啦。\n【烤茄子】\n想必烤茄子，这种美食大家都吃过。\n是不是味道香到家啦？\n一刀切开，一分为二，给茄子横竖划上花刀（不要划漏茄子的表皮）。\n刷一层食用油，将蒜泥",
+      "author": "虎哥爱美食",
+      "reason": "东北冬季街头有卖，橘红色、外皮不光滑，烤后有的品种干、有的软稀。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "地瓜",
+    "aliases": [
+      "烤地瓜",
+      "烤红薯",
+      "烘山芋",
+      "烤红苕"
+    ],
+    "regions": [
+      {
+        "region": "山东潍坊",
+        "word": "地瓜",
+        "url": "https://www.zhihu.com/question/10149800045/answer/83992301212?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "上海",
+        "word": "烘山芋",
+        "url": "https://zhuanlan.zhihu.com/p/89306601?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "东北",
+        "word": "烤地瓜",
+        "url": "https://zhuanlan.zhihu.com/p/89306601?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "湖北",
+        "word": "烤红苕",
+        "url": "https://zhuanlan.zhihu.com/p/89306601?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "四川",
+        "word": "烤红苕",
+        "url": "https://zhuanlan.zhihu.com/p/89306601?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "烟薯25",
+        "trait": "山东出来的品种，果肉橙红，烤透后瓤软，能烤出蜜油，焦糖香气足；刚挖出来甜度一般，需糖化几天；水分大、不耐放、软瓤",
+        "best_for": "流蜜烤薯首选，烤箱、空气炸锅、炭火烤都适配",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104276173215814062?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "烟薯25",
+        "trait": "糖度高、流蜜流油，果肉橙红软糯，是公认的烤薯标杆",
+        "best_for": "烤地瓜首选",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104253709496619891?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "烟薯25",
+        "trait": "水分足、糖分高，烤完会流蜜，果肉软软糯糯，香甜味浓，吃着不干",
+        "best_for": "烤制",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104204701105500701?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "西瓜红",
+        "trait": "香甜细腻，汁水足",
+        "best_for": "烤制",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104253709496619891?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "玛莎莉",
+        "trait": "甜度极高、口感绵密",
+        "best_for": "烤制",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104253709496619891?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "哈密红薯",
+        "trait": "带着淡淡的奶香，风味独特；甜度高，烤出来口感绵密",
+        "best_for": "烤制",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104253709496619891?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "烤地瓜是否烤好可看三条物理标准：一捏隔着厚布能捏动，二看两头冒糖汁、皮起皱，三插竹签从顶扎到底不带硬芯；只过一条就回炉10分钟。",
+        "author": "",
+        "url": "https://www.zhihu.com/question/2098461470212281484/answer/2099173769067742897?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5
+      },
+      {
+        "text": "空气炸锅烤250g的瓜200℃ 35分钟，中途翻一次；超过300g的切开烤，切面朝上，20分钟就够。",
+        "author": "",
+        "url": "https://www.zhihu.com/question/2098461470212281484/answer/2099173769067742897?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5
+      },
+      {
+        "text": "红薯收下来直接烤淀粉还没转糖，口感发粉；买回放阴凉处72到120小时让水分走掉一截，甜度会明显上一个档次，超过168小时开始纤维化、芯发柴。",
+        "author": "",
+        "url": "https://www.zhihu.com/question/2088455516485953467/answer/2090062512351981956?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      },
+      {
+        "text": "糖化期间放阴凉通风处，别塞冰箱冷藏；室温18℃到22℃、湿度六成左右最理想，别堆太厚，三层以内。",
+        "author": "",
+        "url": "https://www.zhihu.com/question/2088455516485953467/answer/2090062512351981956?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      },
+      {
+        "text": "地瓜好不好吃第一刀切的不是做法是品种：粉质薯走蒸、泥、饼，糖心薯走烤、拔丝、焗。",
+        "author": "",
+        "url": "https://www.zhihu.com/question/14869792145/answer/2090018379537171587?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 9
+      },
+      {
+        "text": "买的时候挑个头中等的，烤熟之后掰开热气带着蜜香。",
+        "author": "陈知远",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104204701105500701?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      }
+    ],
+    "debates": [
+      {
+        "title": "成都一小店卖烤红薯售价高达60元一个",
+        "stance_a": "店主称日本品种红薯软软糯糯没有经络，出炉有面包出锅的香气和奶香味，售价60元一个",
+        "stance_b": "有食客认为口感远不如街边大妈烤的，甜度没大区别，日本烤红薯最大特点就是面，更喜欢家乡烤红薯粘蜜的口感",
+        "url": "https://www.zhihu.com/question/807980122/answer/4714569142?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "某皇烤红薯卖到36块钱一公斤，网友惊呼比肉还贵",
+        "stance_a": "高价烤红薯靠的是消费者对品种陌生、没有心理锚定价格",
+        "stance_b": "地瓜在中国人认知里便宜量大，烤地瓜与街边汽油桶烤地瓜记忆强关联，卖不上价",
+        "url": "https://www.zhihu.com/question/634291611/answer/3322336730?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "闻着香吃着却不甜的街边烤红薯是否用香精浸泡过",
+        "stance_a": "钱钟书写《围城》时卖烤红薯的还不知道有香精，香精浸泡论不成立",
+        "stance_b": "烤山薯香味比滋味好，闻着觉得非吃不可，真到嘴不过尔尔",
+        "url": "https://www.zhihu.com/question/2100400144176919959/answer/2101001195800229844?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "晚上压马路买烤地瓜是否算浪漫",
+        "stance_a": "认为买烤地瓜不是体面的事情，把低质量活动说成浪漫会被当成嘲讽",
+        "stance_b": "以Ti分析方法论看待此事，认为这与Fe无关",
+        "url": "https://www.zhihu.com/question/634617234/answer/2012506299234021882?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "baked sweet potato",
+        "note": "烤白薯；烤地瓜",
+        "url": "https://dict.youdao.com/w/baked_sweet_potato"
+      },
+      {
+        "lang": "en",
+        "term": "roasted sweet potato",
+        "note": "烤地瓜",
+        "url": "http://dict.youdao.com/w/%E7%83%A4%E5%9C%B0%E7%93%9C"
+      },
+      {
+        "lang": "en",
+        "term": "baked sweet potato",
+        "note": "烤地瓜",
+        "url": "http://dict.youdao.com/w/%E7%83%A4%E5%9C%B0%E7%93%9C"
+      },
+      {
+        "lang": "en",
+        "term": "baked sweet potato",
+        "note": "烤地瓜，营火晚会菜单中的说法",
+        "url": "https://nativecamp.net/zh-tw/blog/11767"
+      }
+    ],
+    "sources": [
+      {
+        "title": "烧烤界地位最高的素菜是什么? - 知乎",
+        "url": "https://www.zhihu.com/question/26050345/answer/1237695174?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 638,
+        "author": "心安乃近Pro"
+      },
+      {
+        "title": "如何看待成都一小店卖烤红薯,售价高达60元一个? - 知乎",
+        "url": "https://www.zhihu.com/question/807980122/answer/4714569142?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 232,
+        "author": "打开盒子吓一跳"
+      },
+      {
+        "title": "某皇烤红薯卖到 36 块钱一公斤,网友惊呼比肉还贵,高价烤红薯背后的底气是什么?你会用红薯做哪些美食? - 知乎",
+        "url": "https://www.zhihu.com/question/634291611/answer/3322336730?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 43,
+        "author": "呵呵"
+      },
+      {
+        "title": "这还是我认识的红薯吗?测评完11种红薯后,街边的烤红薯不香了!红薯哪一种更好吃?红薯推荐 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/591829299?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 42,
+        "author": "居家研究院"
+      },
+      {
+        "title": "地瓜在你们那里方言叫什么? - 知乎",
+        "url": "https://www.zhihu.com/question/10149800045/answer/83992301212?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 13,
+        "author": "阿彪"
+      },
+      {
+        "title": "地瓜可以做出哪些好吃的美食呢? - 知乎",
+        "url": "https://www.zhihu.com/question/14869792145/answer/2090018379537171587?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 9,
+        "author": ""
+      },
+      {
+        "title": "闻着香吃着却不甜的街边烤红薯,真的是用香精浸泡过的吗?这是什么原理?可以如何辨别? - 知乎",
+        "url": "https://www.zhihu.com/question/2100400144176919959/answer/2101001195800229844?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "无夜"
+      },
+      {
+        "title": "这个季节适合烤地瓜和板栗吗? - 知乎",
+        "url": "https://www.zhihu.com/question/2098461470212281484/answer/2099173769067742897?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5,
+        "author": ""
+      },
+      {
+        "title": "什么品种的地瓜最适合烤? - 知乎",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104276173215814062?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "咕噜咕噜"
+      },
+      {
+        "title": "什么品种的地瓜最适合烤? - 知乎",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104253709496619891?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "军哥嘹亮"
+      },
+      {
+        "title": "什么品种的地瓜最适合烤? - 知乎",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104276173215814062?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": ""
+      },
+      {
+        "title": "秋冬季节,有哪些超有「美拉德风」氛围感的限定美食? - 知乎",
+        "url": "https://www.zhihu.com/question/629258008/answer/3307003756?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "小话诗词"
+      },
+      {
+        "title": "怎样烤红薯才能又香又糯又甜? - 知乎",
+        "url": "https://www.zhihu.com/question/2088455516485953467/answer/2090062512351981956?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": ""
+      },
+      {
+        "title": "烤红薯味正浓,烟火气中邂逅甜言蜜语 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/89306601?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "食间说"
+      },
+      {
+        "title": "什么品种的地瓜最适合烤? - 知乎",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104204701105500701?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "陈知远"
+      },
+      {
+        "title": "本entp想了很久想不通,想问大家一个问题? - 知乎",
+        "url": "https://www.zhihu.com/question/634617234/answer/2012506299234021882?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "彦霖"
+      },
+      {
+        "title": "烤红薯(地瓜烤制而成的食品)_搜狗百科",
+        "url": "https://baike.sogou.com/m/fullLemma?lid=15078637",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "「營火」用英語怎麼說?一起聊聊如何在營火上烤棉花糖及如何生火! | NativeCamp. Blog",
+        "url": "https://nativecamp.net/zh-tw/blog/11767",
+        "vote": 0,
+        "author": "Freya"
+      },
+      {
+        "title": "【baked_sweet_potato】什么意思_英语baked_sweet_potato的翻译_音标_读音_用法_例句_在线翻译_有道词典",
+        "url": "https://dict.youdao.com/w/baked_sweet_potato",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "【烤地瓜】英语怎么说_在线翻译_有道词典",
+        "url": "http://dict.youdao.com/w/%E7%83%A4%E5%9C%B0%E7%93%9C",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "food",
+    "block_labels": {
+      "regions": {
+        "label": "各地怎么叫",
+        "icon": "🗺️"
+      },
+      "varieties": {
+        "label": "有哪些品种",
+        "icon": "🌱"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 17,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 68.45,
+    "generated_at": "2026-11-13T13:53:50+00:00"
+  }
+}
