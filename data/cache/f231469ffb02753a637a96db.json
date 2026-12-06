@@ -1,0 +1,201 @@
+{
+  "query": "小明身体现在有点不舒服，具体是哪呢，就是她总感觉心窝处恶心，然后一阵一阵的，躺下也难受，就是一直折磨他，他在学校还好好的，然后回到家就这样了，这是啥病啊，另外就是小红18岁了，心脏有时候向被雷击给击到了似的就突然那一下这是咋回事还有我问你，另外我想起来一家上海餐厅，具体是哪记不住了，就是当时上小学然后去那家松鼠桂鱼和酒酿汤圆都很好吃也很有名那家，想不起来了",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "早搏",
+      "also_called": [
+        "室性早搏",
+        "心脏漏跳感"
+      ],
+      "family": "心律失常",
+      "confidence": 0.4,
+      "model_confidence": 0.2,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 179,
+      "top_url": "https://www.zhihu.com/question/46523742/answer/2646550069?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "解释下第一步。心彩是可以检查出心脏的结构性病变的，比如左心扩大、瓣膜病等。以主动脉瓣反流为例，心脏泵血由于存在反流，输出动力将会比平时更大，患者身上就有明显的心脏博动感过强的感受，甚至有的人会在夜晚睡眠时在脖子处有血管蹦跳的感觉，这是非常典型的主动脉瓣反流的前期征兆。出现类似症状首要任务是排除心脏结构性疾病，对个人心脏保护，甚至远期生命保护有重大意义。\n心电图可探查范围太小，一般能用心电图探查出的需要干预的疾病，其实患者早就有感觉并已经前往医院治疗，还有一些疾病如 室上速，又必须是在发生的那一刻被心电图捕捉才有用，",
+      "author": "如约君",
+      "reason": "“突然像被雷击一下”的瞬间心悸是早搏最典型的描述，18岁人群也常见"
+    },
+    {
+      "name": "胃食管反流病",
+      "also_called": [
+        "胃食道反流",
+        "反流性食管炎"
+      ],
+      "family": "消化道疾病",
+      "confidence": 0.1701,
+      "model_confidence": 0.45,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 9,
+      "top_url": "https://zhuanlan.zhihu.com/p/335167631?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "消化科 \n消化科一般指消化内科，是各级医院为了诊疗消化系统疾病而设置的内科临床科室。治疗的疾病包括食管、胃、肠、肝、胆、胰以及腹膜、肠系膜、网膜等脏器的疾病。\n1、常见疾病\n胃食管反流病、食管癌、胃炎、消化性溃疡、胃癌、幽门螺旋杆菌感染、炎症性肠病、大肠癌、功能性胃肠病、慢性腹泻、肠炎、肠结核、慢肝炎、酒精性肝病、肝硬化、原发性肝癌、肝性脑病、胰腺炎、胰腺癌、消化道出血等。\n2、疾病表现\n恶心、呕吐、嗳气、反酸、呃逆、烧灼感或烧心、食欲不振、吞咽困难、腹胀、腹痛、腹部肿块、肝肿大、脾肿大、腹水、便秘、呕血、便血、黑",
+      "author": "Doctor 张I张小飞",
+      "reason": "心窝处恶心、阵发、躺下加重、回家后发作（饭后平卧场景），与反流典型表现吻合"
+    },
+    {
+      "name": "功能性消化不良",
+      "also_called": [
+        "胃肠动力紊乱"
+      ],
+      "family": "消化道疾病",
+      "confidence": 0.1252,
+      "model_confidence": 0.25,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 27,
+      "top_url": "https://zhuanlan.zhihu.com/p/31852327566?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "回答这个问题之前，我先说一些症状，大家看看一般情况下会选择挂哪个科室的号？患者平时偶尔胃痛，经常容易打嗝、恶心，自觉消化不良，胃口不佳，吃饭后容易腹胀等等。这种问题一般人都会选择挂脾胃科或者消化内科的号吧？别说一般人了，即使我是医生，我也会建议首选脾胃科或者消化内科！但是，就是有那么些情况，症状一模一样，但是脾胃科或者消化内科解决不了问题，需要看精神科，您说神奇不神奇？大家先看看一些当事者自己的评论。\n上面是一些曾经遇到过此类情况的网友的评论。我再谈谈我遇到过的类似病人。我师傅（陶双友）是广中医一附院脾胃科的教授，",
+      "author": "针灸师李君瑶",
+      "reason": "心窝部不适伴恶心、阵发，常与精神压力和进食场景相关，检查多无器质性异常"
+    },
+    {
+      "name": "焦虑相关躯体化惊恐发作",
+      "also_called": [
+        "心脏神经症"
+      ],
+      "family": "心理生理反应",
+      "confidence": 0.0797,
+      "model_confidence": 0.1,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 32,
+      "top_url": "https://www.zhihu.com/question/438197189/answer/1668067660?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "来，咱们梳理一下应对这些症状的步骤的顺序哈\n1.先去正规医院的外科，把自己的症状都告诉医生，看看外科医生都建议你看哪些科，把这些检查都做一遍，目的是，排除身体有其他的生理性疾病的可能，如果确实有疾病尽快治疗，如果没有生理疾病看下面的；\n2.去正规医院的心理科或者精神科，把自己的症状全部告诉医生并告知医生之前已经做了全面的身体检查，身体没有问题，所以来看看是否是心理疾病；\n3.如果经过心理科或精神科医生诊断，确诊了焦虑症，遵医嘱服药即可。\n至于，到底是看心理科还是精神科还是神经内科，如果是焦虑症的话其实这三个科都可以",
+      "author": "云天明同学",
+      "reason": "在校正常、回家后不适，症状随环境与情绪变化，符合压力相关躯体不适"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "早搏",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [
+      {
+        "title": "什么是心脏早搏,如何预防? - 知乎",
+        "url": "https://www.zhihu.com/question/19729955/answer/19137796?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1147,
+        "author": "黄衔"
+      },
+      {
+        "title": "躺下后心脏跳感很重,整个胸膛都有震感,坐起来又没有了,请问这是什么病? - 知乎",
+        "url": "https://www.zhihu.com/question/46523742/answer/2646550069?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 179,
+        "author": "如约君"
+      },
+      {
+        "title": "实例分析:心脏早搏怎么办?有什么危害? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/55055268?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 144,
+        "author": "好朋友心电图机"
+      },
+      {
+        "title": "什么是室性早搏?医生告诉你:发现室性早搏怎么办? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/549575045?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 79,
+        "author": "罗思文医生"
+      },
+      {
+        "title": "再见,早搏 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/699067346?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 41,
+        "author": "无事艾微微"
+      },
+      {
+        "title": "重用茯苓+枳实,治好患者反复5年的心悸、室性早搏后,我意识到:医生要是因为名利,脏了身上的白大褂,一辈子都洗不干净! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2070895195835589260?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 23,
+        "author": "岐黄精粹"
+      },
+      {
+        "title": "堪称心脏疾病中最常见的症状,心脏提前跳动,什么是心脏早搏 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/242067822?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 14,
+        "author": "胡洋医生"
+      },
+      {
+        "title": "10个人中,1-2人有室性早搏!这些症状需警惕! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/1944758057767798208?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 8,
+        "author": "医学微视"
+      },
+      {
+        "title": "什么病应该挂心血管内科?一篇文章讲清,可别挂错科室! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/541395010?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 7,
+        "author": "张辰浩医生"
+      },
+      {
+        "title": "9 岁女孩熬夜突发心脏早搏!医生:心脏最怕这 5 件事,有人还在天天做 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2012801964145127687?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "腾讯医典"
+      },
+      {
+        "title": "阜外医院预约指南:心坏了,到底该找谁? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2054896119910512206?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "吾伴陪诊"
+      },
+      {
+        "title": "心脏早搏_搜狗百科",
+        "url": "https://baike.sogou.com/m/v6001725.htm",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "室性早搏_搜狗百科",
+        "url": "https://baike.sogou.com/m/fullLemma?lid=469295",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "过早搏动_过早搏动的病因病机、临床表现、症状、诊断、治疗_医学百科",
+        "url": "https://doc.wiki8.cn/guozaobodong_21119",
+        "vote": 0,
+        "author": "banlang 审核:sun"
+      }
+    ],
+    "category": "symptom",
+    "block_labels": {
+      "regions": {
+        "label": "别人怎么描述这种感觉",
+        "icon": "🗣️"
+      },
+      "varieties": {
+        "label": "可能相关的几种情况",
+        "icon": "🔍"
+      },
+      "insider": {
+        "label": "医生和有经验的人怎么说",
+        "icon": "🩺"
+      },
+      "debates": {
+        "label": "说法分歧与要不要就医",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "英文怎么描述",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 19,
+    "cached": false,
+    "warnings": [
+      "社区直检抽取 失败：https://developer.zhihu.com/v1/chat/completions HTTP 429: {\"error\":{\"message\":\"rate limit exceeded\",\"type\":\"rate_limit_error\",\"param\":null,\"code\":\"rate_limit_exceeded\"}}",
+      "卡片归纳 失败：https://developer.zhihu.com/v1/chat/completions HTTP 429: {\"error\":{\"message\":\"rate limit exceeded\",\"type\":\"rate_limit_error\",\"param\":null,\"code\":\"rate_limit_exceeded\"}}"
+    ],
+    "elapsed_sec": 40.96,
+    "generated_at": "2026-11-15T05:00:50+00:00"
+  }
+}
