@@ -1,0 +1,291 @@
+{
+  "query": "演过一部古装剧里那个身体很弱、总在密室里出主意的谋士，说话慢条斯理的男演员",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "邬思道",
+      "also_called": [
+        "邬先生"
+      ],
+      "family": "古装权谋剧角色",
+      "confidence": 0.54,
+      "model_confidence": 0.6,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 1409,
+      "top_url": "https://www.zhihu.com/question/624249297/answer/3400294278?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "胤禛：“你不同。只是说到名分倒也没有办法。我准备先给你一个荫贡的身份，让你能够参加今年的会试。只要你考中了进士，担任什么职务也就好办了。”\n　　邬思道轻轻地摇了摇头。\n　　胤禛：“怎么？当然，这样做对你是委屈了点。但白衣入相本朝又没有先例。”\n　　邬思道：“皇上误解臣的意思了。臣根本就不是为官之人。”\n　　胤禛紧紧地盯着邬思道：“为什么呢？”\n9.门外\n 允祥一惊，慢慢站了起来。\n10.屋内\n 邬思道缓缓答道：“臣有三忌，三不可用。臣是个残疾之人。历朝历代哪儿有个瘸子居于庙堂之上的？这是一忌。国家取土授官，自有制度",
+      "author": "月影君",
+      "reason": "《雍正王朝》中的瘸腿谋士，坐轮椅、深居简出为四爷出主意，说话慢条斯理，由李定保饰演。"
+    },
+    {
+      "name": "梅长苏",
+      "also_called": [
+        "苏哲",
+        "林殊"
+      ],
+      "family": "古装权谋剧角色",
+      "confidence": 0.3331,
+      "model_confidence": 0.72,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 6,
+      "top_url": "https://www.zhihu.com/question/2051757249396208717/answer/2052455973487376295?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "这次“白玉兰”男主提名的5位演员都非常有实力，要演技有演技，要人品有人品，斩获这一届的白玉兰奖都无可厚非。\n要说这五位演员，他们之前都演过让我念念不忘的经典老剧。\n先说胡歌：\n他主演的古装权谋剧《琅琊榜》是我最喜欢的一部剧，简直是百看不腻。\n他饰演的梅长苏原是赤焰军少帅林殊，12年前，7万赤焰将士遭奸人陷害，惨死梅岭，林殊虽侥幸生还，却身中火寒奇毒，容貌尽毁。\n为了复仇，他削皮挫骨，武功尽废，改变容貌，蛰伏12年后，他化名麒麟才子“梅长苏”重返京城。\n他隐忍筹谋、背负血海深仇，扳倒谢玉、夏江，肃清朝堂奸佞；他促成梅",
+      "author": "璇玑书影评",
+      "reason": "《琅琊榜》中体弱多病、常于密室帷帐中运筹谋划的谋士，说话不急不缓，胡歌饰演，与描述各要素高度吻合。"
+    },
+    {
+      "name": "藏海",
+      "also_called": [
+        "稚奴"
+      ],
+      "family": "古装权谋剧角色",
+      "confidence": 0.1589,
+      "model_confidence": 0.45,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 8,
+      "top_url": "https://www.zhihu.com/question/1907461783733633973/answer/1907461850095917049?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "只是《藏海传》看到目前预热的信息，不论哪一面都很强。\n导演是郑晓龙，也是火了14年《甄嬛传》的导演，剧和导演还会继续火下去。\n郑晓龙执导，肖战主演的《藏海传》一开始不少人觉得，是因为肖战有流量。\n看现在的很多电影也在流量化，而前不久各部剧番位的讨论也是激烈。\n不仅让网友觉得，流量压过了有实力且手握各大奖项的实力派演员。\n这点郑晓龙采访中也有回应，首先郑导这个级别的导演，不缺剧拍，只要他想，有的是煤老板给他现搭台子。\n有足够的话语权，他可以决定剧中的选角人员，而不受其他因素的裹挟，被迫选不合适的演员。\n而郑晓龙说选肖",
+      "author": "",
+      "reason": "《藏海传》中清瘦病态的复仇谋士，多有密室戏，肖战饰演，但角色偏年轻、语速不算慢条斯理。"
+    },
+    {
+      "name": "吴仲衡",
+      "also_called": [],
+      "family": "古装权谋剧角色",
+      "confidence": 0.1094,
+      "model_confidence": 0.3,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 25,
+      "top_url": "https://zhuanlan.zhihu.com/p/1889075956582425369?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在前期采访中主创还透露，这一部32集体量的古装权谋悬疑剧，节奏紧凑，故事内容大约有近50次高能反转，差不多每一集都能有一、两个故事记忆爆点，剧情绝对能燃爆观众的情绪。\n除了最核心的故事剧情，契合的选角，也是爆款剧最大的“基石”。\n《长安二十四计》在选角方面更是下足了功夫，可以称为“戏骨天团”。\n其中流量这一块是最大的亮点，因为像这种“众生相”的古装权谋类剧集，老戏骨演技一般都有保证。\n可一般设定的年轻主角，需要年龄相当的流量来承担。\n遗憾的是这类演员通常因为年龄经验的不足，演技方面始终有一些欠缺，是很多剧集通往“爆",
+      "author": "",
+      "reason": "《长安二十四计》中被囚于密室、善于占卜谋算的神秘谋士，王劲松饰演，气质老练从容。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "邬思道",
+    "aliases": [
+      "邬斯道",
+      "邬王露",
+      "邬编剧"
+    ],
+    "regions": [
+      {
+        "region": "本名",
+        "word": "邬思道，名斯道（一作思道），字玉露（一作王露）",
+        "url": "http://m.haotiya.com/tj3212493.html"
+      },
+      {
+        "region": "外号",
+        "word": "外号叫邬编剧",
+        "url": "https://www.zhihu.com/question/1948465583709454957/answer/1952706163226415646?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "自称",
+        "word": "自号“邬思道”",
+        "url": "https://www.zhihu.com/question/624249297/answer/3391148055?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "年秋月",
+        "trait": "与邬思道有感情戏，被雍正送到邬思道身边作侍女",
+        "best_for": "区分剧中的感情线人物",
+        "url": "https://www.zhihu.com/question/629960517/answer/3534742928?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "如月",
+        "trait": "雍正送给邬思道的侍女",
+        "best_for": "区分雍正安插在邬思道身边的人",
+        "url": "https://www.zhihu.com/question/629960517/answer/3534742928?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "绍兴人，自幼好学，早年师从戴名世，康熙三十六年中举人，之后久考不中进士，以游幕为生",
+        "author": "白小痴",
+        "url": "https://www.zhihu.com/question/624249297/answer/3391148055?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      },
+      {
+        "text": "康熙四十六年被四皇子胤禛赏识，成为其府上谋士",
+        "author": "白小痴",
+        "url": "https://www.zhihu.com/question/624249297/answer/3391148055?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      },
+      {
+        "text": "历史上确有其人，是田文镜的师爷，不似电视剧中那般神机妙算",
+        "author": "影视小工兵",
+        "url": "https://www.zhihu.com/question/7848137810/answer/2041786095600489703?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "剧中设定曾遭遇科场舞弊入狱十年，出狱后又遇匪患成为瘸子，之后闭关学习",
+        "author": "影视小工兵",
+        "url": "https://www.zhihu.com/question/658349617/answer/3599925717?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "历史上为巡抚田文镜幕友（师爷），替田文镜写弹劾隆科多的奏折，著有诗集《游梁草》，公文书牍汇辑成《抚豫宣化录》",
+        "author": "脾氣不壞/lh",
+        "url": "https://baike.sogou.com/v733190.htm?ch=zhihu.search",
+        "vote": 0
+      },
+      {
+        "text": "电视剧《雍正王朝》中由演员李定保饰演",
+        "author": "脾氣不壞/lh",
+        "url": "https://baike.sogou.com/v733190.htm?ch=zhihu.search",
+        "vote": 0
+      }
+    ],
+    "debates": [
+      {
+        "title": "邬思道为何能猜中圣意",
+        "stance_a": "其身后另有高人指点",
+        "stance_b": "这种说法有些过度解读",
+        "url": "https://zhuanlan.zhihu.com/p/257272244?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "邬思道选角是否成功",
+        "stance_a": "选角太失败，形象不符原著清癯沉稳的隐世高人设定",
+        "stance_b": "剧中走全剧编剧人设，功成身退处尚能看清人物内核",
+        "url": "https://www.zhihu.com/question/378974782/answer/2075135597006565832?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "邬思道辅佐雍正后的结局",
+        "stance_a": "辅佐四爷15年，最后差点被兔死狗烹",
+        "stance_b": "最后功成身退",
+        "url": "https://www.zhihu.com/question/624249297/answer/3400294278?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "zh",
+        "term": "邬斯道",
+        "note": "又称邬斯道，为同一人物的异写",
+        "url": "https://baike.sogou.com/v733190.htm?ch=zhihu.search"
+      }
+    ],
+    "sources": [
+      {
+        "title": "《雍正王朝》里的邬思道辅佐四爷15年,最后还差点被兔死狗烹,为什么最后却什么也不图? - 知乎",
+        "url": "https://www.zhihu.com/question/624249297/answer/3400294278?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1409,
+        "author": "月影君"
+      },
+      {
+        "title": "《雍正王朝》中雍正送给邬先生侍女如月,到底有什么用意? - 知乎",
+        "url": "https://www.zhihu.com/question/629960517/answer/3534742928?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 444,
+        "author": "卿心君悦"
+      },
+      {
+        "title": "雍正王朝:邬思道为何每次都能猜中圣意?其实他身后另有高人指点 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/257272244?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 149,
+        "author": "杨角风发作"
+      },
+      {
+        "title": "大清宇宙,这下全串起来了 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/1970832042691364104?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 17,
+        "author": "娱乐硬糖"
+      },
+      {
+        "title": "《雍正王朝》中,为何感觉雍正成功夺嫡后智商直线下降,难道是离开了邬思道不行了嘛? - 知乎",
+        "url": "https://www.zhihu.com/question/1948465583709454957/answer/1952706163226415646?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 7,
+        "author": "我与赌毒不共戴天"
+      },
+      {
+        "title": "如何评价电视剧《雍正王朝》? - 知乎",
+        "url": "https://www.zhihu.com/question/31606168/answer/3365590960?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "慕归"
+      },
+      {
+        "title": "《雍正王朝》里的邬思道辅佐四爷15年,最后还差点被兔死狗烹,为什么最后却什么也不图? - 知乎",
+        "url": "https://www.zhihu.com/question/624249297/answer/3391148055?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "白小痴"
+      },
+      {
+        "title": "雍正王朝:年秋月遗言“走了”到底有何隐意? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/680021994?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "天道酬勤"
+      },
+      {
+        "title": "如何评价《雍正王朝》里的邬思道? - 知乎",
+        "url": "https://www.zhihu.com/question/378974782/answer/2075135597006565832?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "咯咯"
+      },
+      {
+        "title": "电视剧雍正王朝里面的邬思道,现实中是不是真实存在,是否像电视剧演的那样神机妙算? - 知乎",
+        "url": "https://www.zhihu.com/question/7848137810/answer/2041786095600489703?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "影视小工兵"
+      },
+      {
+        "title": "你最喜欢《雍正王朝》中的哪个角色? - 知乎",
+        "url": "https://www.zhihu.com/question/658349617/answer/3599925717?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "影视小工兵"
+      },
+      {
+        "title": "邬姓历史名人「姓苏的历史名人」 - 快播百科",
+        "url": "https://www.kuaibo88.com/a/17596364.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "雍正潜邸的奴才有哪些-好体雅体检",
+        "url": "http://m.haotiya.com/tj3212493.html",
+        "vote": 0,
+        "author": "其他"
+      },
+      {
+        "title": "邬思道 - 搜狗百科",
+        "url": "https://baike.sogou.com/v733190.htm?ch=zhihu.search",
+        "vote": 0,
+        "author": "脾氣不壞/lh"
+      }
+    ],
+    "category": "person",
+    "block_labels": {
+      "regions": {
+        "label": "不同圈层怎么称呼",
+        "icon": "🏷️"
+      },
+      "varieties": {
+        "label": "容易混淆的相似者",
+        "icon": "👥"
+      },
+      "insider": {
+        "label": "关于 TA 的冷知识",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "口碑与争议",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "外文名与海外认知",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 21.62,
+    "generated_at": "2026-11-15T04:27:36+00:00"
+  }
+}
