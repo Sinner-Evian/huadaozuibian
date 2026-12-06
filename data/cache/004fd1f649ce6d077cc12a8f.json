@@ -1,0 +1,186 @@
+{
+  "query": "小时候经常玩那个陀螺就是呃一个塑料的一个条然后插进那个一个一个玩具里吧然后之后把陀螺按上去之后使劲拽那个塑料条陀螺就会在地上快速的旋转然后当时我忘了当时整个陀螺是橘色的然后当时我爱看动画片儿来着然后就是那个橘色的那个陀螺儿我忘了叫啥名儿了",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "爆甲战陀",
+      "also_called": [
+        "战陀",
+        "爆甲陀螺"
+      ],
+      "family": "拉线竞技玩具",
+      "confidence": 0.299,
+      "model_confidence": 0.14,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 73,
+      "top_url": "https://zhuanlan.zhihu.com/p/363729855?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "那为什么75mm的APCR弹能从65mm的炮口发射呢？因为准确地说锥膛炮是发射的APCNR，复合非硬芯穿甲弹，这种炮弹设计与APCR相同，只是使用了更软的弹托。\n大家注意看游戏中坦克的炮管，是逐渐缩口的外观，在发射使用软质弹托的APCNR弹时，炮管内壁会逐渐挤压外层的软质弹托，使其产生变形后堆积在硬质钨芯的尾部，让炮弹极度贴合炮管，几乎不会损失掉火药燃气的推力，炮弹的出膛速度也更快，穿甲效果相比同口径的火炮也更好。但锥膛炮因为自己的缩口特性，无法发射除APCNR以外的任何弹种，并且炮管磨损极高，寿命与正常火炮相比短",
+      "author": "森纳映画",
+      "reason": "同样以拉条发射为核心，外形霸气配色橙红，动画同步播出，但橙款证据较弱"
+    },
+    {
+      "name": "战斗陀螺",
+      "also_called": [
+        "爆旋陀螺",
+        "陀螺战士",
+        "霸旋陀螺",
+        "Beyblade"
+      ],
+      "family": "拉线竞技玩具",
+      "confidence": 0.199,
+      "model_confidence": 0.5,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 7,
+      "top_url": "https://www.zhihu.com/question/511112649/answer/2322357151?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "“战斗陀螺”，特指《战斗王EX》之后大家玩的那种陀螺。\n原本陀螺并不是哪个动画“发明”的，也不是哪家的专利，就是一种传统玩具，更不涉及到任何“战斗”或者“PVP”的内容。但是，后来因为一些动画、真人剧的关系，陀螺开始作为“战斗玩具”而重新“焕发生机”。\n老一辈的哥哥姐姐，可能看过《爆旋陀螺》，可惜我是没有赶上的，我在小学当时看一部叫做《战斗王EX》的真人剧：\n《战斗王EX》好像是《火力少年王》（玩悠悠球）的“姊妹篇”（同一个老东家，而且两个系列甚至有同样演员演次要角色），故事主线就是异度空间和人类空间中“打反派”—",
+      "author": "灿若莲花",
+      "reason": "拉条插入后猛拽驱动、配动画、成系列多款，是最典型的拉线战斗陀螺，但用户指定的橙款具体型号未锁定"
+    },
+    {
+      "name": "三宝爆甲战陀神炎龙",
+      "also_called": [
+        "神炎龙超变版",
+        "爆甲战陀神炎龙"
+      ],
+      "family": "拉线竞技玩具",
+      "confidence": 0.165,
+      "model_confidence": 0.08,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 40,
+      "top_url": "https://zhuanlan.zhihu.com/p/368884837?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "五行铠甲的领导人，五行中属火。战斗风格为在近距离与对方进行格斗战，擅长以拳法和刀法作战，其远程进攻能力也有不俗的表现。速度和跳跃力仅次于风鹰铠甲和地虎铠甲，攻防能力和力量仅次于黑犀铠甲和雪獒铠甲，能量消耗速度慢于其他铠甲。是五行铠甲中能力最平均、战斗力进步最大、能量消耗最慢、潜力最大亦是实力最强的一副铠甲。\n必杀帖：封魔斩——烈焰刀之封魔斩帖，斩邪除怪，溶于烈焰，消于晨曦。\n风鹰铠甲——曲直屈伸巨木的力量\n五行中属木。战斗风格为速战速决型，擅长以腿法和剑法作战。跳跃力及防御力次地虎铠甲，速度强于其他铠甲。是五行铠甲",
+      "author": "一个贼",
+      "reason": "橙红色龙形陀螺，最贴近“整个陀螺是橘色”的描述，但属具体型号，可能性次之"
+    },
+    {
+      "name": "飓风战魂",
+      "also_called": [
+        "飓风战魂战斗陀螺",
+        "奥迪双钻陀螺"
+      ],
+      "family": "拉线竞技玩具",
+      "confidence": 0.1357,
+      "model_confidence": 0.28,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 11,
+      "top_url": "https://zhuanlan.zhihu.com/p/697415664?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "儿童玩具主要可分为形象玩具、拼合和装配玩具、建筑和结构玩具、体育活动玩具、音乐发声玩具、技术玩具等多个品类，是为儿童身心发展提供物质条件的产品，什么儿童玩具的品牌较好呢，本文就为大家盘点并简单介绍十大儿童玩具品牌，一起了解下吧。\n儿童玩具十大品牌排行榜，\n1.LEGO乐高\n 最近乐高推出的泰坦尼克号玩具相信大家都有刷到过，而这个成立于1932年丹麦的玩具制造商，旗下积木产品的形状多达1300中，是由迷你人性、各种不同零件、塑料积木和齿轮共同组件拼接而成的积木玩具而享誉业界的全球大型玩具企业。\n2.MATTEL美泰玩",
+      "author": "人间过客",
+      "reason": "国产爆旋系列，拉条发射、动画推广，童年记忆常见来源，橙系配色款较多"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "爆甲战陀",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [
+      {
+        "title": "【不止游戏】“高爆穿甲被帽风帽”坦克炮弹名字究竟是什么意思? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/363729855?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 73,
+        "author": "森纳映画"
+      },
+      {
+        "title": "破甲弹的口径越大,穿深越高吗?(不考虑任何实战价值)? - 知乎",
+        "url": "https://www.zhihu.com/question/1991093641628905632/answer/2007504936762623387?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 9,
+        "author": "若水"
+      },
+      {
+        "title": "高达模型爆甲什么意思? - 知乎",
+        "url": "https://www.zhihu.com/question/316413672/answer/630919424?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": "sola1212"
+      },
+      {
+        "title": "小时候玩的上面和爆丸一样,下面是陀螺一样还可以插拉条的一种球形玩具是啥? - 知乎",
+        "url": "https://www.zhihu.com/question/386714255/answer/1148048833?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": "zt蜷缩"
+      },
+      {
+        "title": "有哪些精辟的方言,普通话永远找不到合适的词? - 知乎",
+        "url": "https://www.zhihu.com/question/353339833/answer/901912503?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "薛定谔的猫粮"
+      },
+      {
+        "title": "数独 vs 爆甲战陀,如何让陪伴质量更高 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/360078115?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "成长Pi"
+      },
+      {
+        "title": "玩格斗游戏的窍门有哪些? - 知乎",
+        "url": "https://www.zhihu.com/question/22040718/answer/20109880?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "皮尔洛21"
+      },
+      {
+        "title": "记忆中动画片你还记得吗? - 知乎",
+        "url": "https://www.zhihu.com/question/573486343/answer/2864586903?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "小俞鱼丸"
+      },
+      {
+        "title": "Steam平台爆甲战陀查看、购买及更新全指南-优服网",
+        "url": "https://www.ufhui.cn/22345.html",
+        "vote": 0,
+        "author": "优服"
+      },
+      {
+        "title": "和平精英地铁逃生爆甲战陀,车轮战冠军陀螺_什么值得买",
+        "url": "https://post.smzdm.com/zz/p/amo0l33k/",
+        "vote": 0,
+        "author": "小红书"
+      },
+      {
+        "title": "和平精英地铁逃生爆甲战陀,车轮战冠军陀螺,暴打朋友罗馆长_什么值得买",
+        "url": "https://post.smzdm.com/zz/p/awml69lg/",
+        "vote": 0,
+        "author": "今日头条"
+      }
+    ],
+    "category": "object",
+    "block_labels": {
+      "regions": {
+        "label": "各地怎么叫",
+        "icon": "🗺️"
+      },
+      "varieties": {
+        "label": "有哪些种类",
+        "icon": "🔧"
+      },
+      "insider": {
+        "label": "用起来的门道",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 17,
+    "cached": false,
+    "warnings": [
+      "卡片归纳 失败：https://developer.zhihu.com/v1/chat/completions HTTP 429: {\"error\":{\"message\":\"rate limit exceeded\",\"type\":\"rate_limit_error\",\"param\":null,\"code\":\"rate_limit_exceeded\"}}"
+    ],
+    "elapsed_sec": 33.24,
+    "generated_at": "2026-11-15T06:25:45+00:00"
+  }
+}
