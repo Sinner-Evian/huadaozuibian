@@ -1,0 +1,29 @@
+{
+  "clarify_sec": 11.1,
+  "question": "掰开或咬开时，里面是一整块绵软的瓤、能看到流出的糖稀，还是一瓣一瓣的果肉、带汁水？",
+  "options": [
+    "一整块绵软瓤，可能流糖稀",
+    "一瓣一瓣果肉，带汁水"
+  ],
+  "candidates_shown": [
+    "地瓜",
+    "烤梨",
+    "橘子",
+    "柿子"
+  ],
+  "answer_word_leaked": [],
+  "pick_myself": {
+    "tested": true,
+    "clarify_hidden": true,
+    "cands_visible": true,
+    "tip_shown": true,
+    "cand_count": 4
+  },
+  "card_sec": 47.6,
+  "card_name": "地瓜",
+  "blocks": 5,
+  "rows": 23,
+  "sources": 17,
+  "meta": "实时检索 · 接口调用 20 次 · 耗时 47.23s · 2 条降级提示",
+  "console_errors": []
+}
