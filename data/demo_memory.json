@@ -1,0 +1,258 @@
+{
+  "query": "小时候看的动画片，主角是一只戴帽子的猫",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "《万事通戴帽子的猫》科普动画",
+      "also_called": [
+        "The Cat in the Hat Knows a Lot About That!"
+      ],
+      "family": "科普类学龄前动画",
+      "confidence": 0.4625,
+      "model_confidence": 0.15,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 109,
+      "top_url": "https://www.zhihu.com/question/68141806/answer/1327117753?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "怎么说呢，当年买《给宝宝的量子物理》那本书的时候，有评价说，“如果我小的时候有这种书，我也会喜欢上物理。” 物理学上的很多内容，学起来真的是比较抽象的，特别是那些你看不见的电子，原子，力等等，但是这个动画片，都能给你讲得特别生动形像。\n在最后，还会有相关的亲子游戏，会帮助孩子更深刻地记住上面学的内容。\n观看地址：B站\n bilibili.com/video/BV1p...\n2 AUM SUM 阿木的科普时间\n一个脑洞特别大的科普动画片，一集五分钟，每集一个问题。比如下面这样：\n还有很多，比如这样的问题：\n为什么企鹅",
+      "author": "陪玩妈妈贺小狗",
+      "reason": "2010年起PBS KIDS播出的动画剧集，主角是戴帽子的猫，带小孩做科学探险，常被小时候看过的人记成“戴帽子的猫”。"
+    },
+    {
+      "name": "戴帽子的猫",
+      "also_called": [
+        "The Cat in the Hat",
+        "戴帽子的猫",
+        "万事通戴帽子的猫"
+      ],
+      "family": "苏斯博士改编动画",
+      "confidence": 0.4371,
+      "model_confidence": 0.55,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 2,
+      "top_url": "https://www.zhihu.com/question/2102075750899886016/answer/2102503496704581640?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在这个冷清无比的11月，上映的新片少得可怜，也就这部《戴帽子的猫》算是11月首当其冲为数不多的新片之一了。\n关于《戴帽子的猫》这个IP在国内知名度很低，但在国外还是很有名的，原作是苏斯博士创作的儿童绘本，在美国销量逾800万册，是50多年来全美最畅销的儿童图书之一。这部儿童绘本由两百多个6岁儿童识字范围的单词，是在美非常出名的启蒙读物之一，此后还有续作《戴帽子的猫又来了》。\n原本故事为：妈妈外出后，孩子们待在家里，一只戴着高帽、打着领结的猫突然造访，带来一场室内冒险。戴帽子的猫向家中的小兄妹表演杂耍和魔术等技能，家",
+      "author": "菜鸟也能飞行嘀",
+      "reason": "主角就是一只戴红白条纹高帽、会说话的猫，源自苏斯博士1957年同名童书，有多个动画版本和2026年动画电影，最贴合描述。"
+    },
+    {
+      "name": "《戴帽子的猫》2003年真人版电影",
+      "also_called": [
+        "The Cat in the Hat (2003)"
+      ],
+      "family": "真人版儿童电影",
+      "confidence": 0.3123,
+      "model_confidence": 0.2,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 1,
+      "top_url": "https://zhuanlan.zhihu.com/p/2102501949463606710?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在这个冷清无比的11月，上映的新片少得可怜，也就这部《戴帽子的猫》算是11月首当其冲为数不多的新片之一了。\n关于《戴帽子的猫》这个IP在国内知名度很低，但在国外还是很有名的，原作是苏斯博士创作的儿童绘本，在美国销量逾800万册，是50多年来全美最畅销的儿童图书之一。这部儿童绘本由两百多个6岁儿童识字范围的单词，是在美非常出名的启蒙读物之一，此后还有续作《戴帽子的猫又来了》。\n原本故事为：妈妈外出后，孩子们待在家里，一只戴着高帽、打着领结的猫突然造访，带来一场室内冒险。戴帽子的猫向家中的小兄妹表演杂耍和魔术等技能，家",
+      "author": "菜鸟也能飞行嘀",
+      "reason": "同一IP的真人电影，主角同样是戴高帽的猫，但为真人出演、非动画，可能被误记为动画片。"
+    },
+    {
+      "name": "《戴帽子的猫》1971年动画特辑",
+      "also_called": [
+        "The Cat in the Hat (1971 TV special)"
+      ],
+      "family": "经典动画特辑",
+      "confidence": 0.2773,
+      "model_confidence": 0.1,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 1,
+      "top_url": "https://zhuanlan.zhihu.com/p/2102501949463606710?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在这个冷清无比的11月，上映的新片少得可怜，也就这部《戴帽子的猫》算是11月首当其冲为数不多的新片之一了。\n关于《戴帽子的猫》这个IP在国内知名度很低，但在国外还是很有名的，原作是苏斯博士创作的儿童绘本，在美国销量逾800万册，是50多年来全美最畅销的儿童图书之一。这部儿童绘本由两百多个6岁儿童识字范围的单词，是在美非常出名的启蒙读物之一，此后还有续作《戴帽子的猫又来了》。\n原本故事为：妈妈外出后，孩子们待在家里，一只戴着高帽、打着领结的猫突然造访，带来一场室内冒险。戴帽子的猫向家中的小兄妹表演杂耍和魔术等技能，家",
+      "author": "菜鸟也能飞行嘀",
+      "reason": "早期改编动画特辑，画面和风格较老，若记忆中的动画画质偏旧，可能是这一版。"
+    }
+  ],
+  "clarify": {
+    "question": "你记得的画面更接近哪一种？",
+    "options": [
+      "画风老旧、像几十年前的电视卡通",
+      "色彩鲜艳、像近年影院动画"
+    ],
+    "source": "model"
+  },
+  "card": {
+    "name": "《戴帽子的猫》动画剧集",
+    "aliases": [
+      "戴帽子的猫",
+      "The Cat in the Hat",
+      "万事通戴帽子的猫",
+      "The Cat in the Hat Knows a Lot About That",
+      "帽子猫"
+    ],
+    "regions": [],
+    "varieties": [],
+    "insider": [
+      {
+        "text": "动画片由Portfolio娱乐公司、Collingwood O'Hare制作公司联合苏斯博士企业、兰登书屋出版公司共同制作完成",
+        "author": "Happy Study",
+        "url": "https://zhuanlan.zhihu.com/p/621387749?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "动画借用绘本里的人物角色和部分故事，并保持Dr. Seuss绘本一贯的语言风格和幽默情趣",
+        "author": "幼崽启蒙资料库",
+        "url": "https://zhuanlan.zhihu.com/p/2038682413182756616?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0
+      },
+      {
+        "text": "原作是苏斯博士创作的儿童绘本，其成名作，并被放进苏斯商标里",
+        "author": "幼崽启蒙资料库",
+        "url": "https://zhuanlan.zhihu.com/p/2038682413182756616?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0
+      }
+    ],
+    "debates": [
+      {
+        "title": "对动画电影的整体评价",
+        "stance_a": "综合感受是马马虎虎，能看到其他动画的影子，制作方有推销海量角色IP的用意",
+        "stance_b": "故事完整性和剧情逻辑还可以，对比同年中旬上映的《玩具5》要好上些许",
+        "url": "https://www.zhihu.com/question/2102075750899886016/answer/2102840850522826531?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "对影片价值设定的解读",
+        "stance_a": "故事有欺骗人的感性设定——让人开心的代价是巨大的混乱",
+        "stance_b": "影片借乱糟糟的意外传递“生活不必……”的态度，笑点混杂荒诞与脑洞，不依靠幼稚段子",
+        "url": "https://www.zhihu.com/question/2102075750899886016/answer/2104179737409085462?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "The Cat in the Hat",
+        "note": "中文名“戴帽子的猫”，又名“The Cat in the Hat”",
+        "url": "https://www.anibk.com/bk/13081"
+      },
+      {
+        "lang": "en",
+        "term": "The Cat in the Hat",
+        "note": "中文名“戴帽子的猫”，又名“The Cat in the Hat”，改编来源为苏斯博士经典IP",
+        "url": "https://www.1905.com/mdb/film/2259356"
+      },
+      {
+        "lang": "en",
+        "term": "The Cat in the Hat Knows a Lot About That",
+        "note": "中文译名“万事通戴帽子的猫”，为苏斯博士《The Cat in the Hat》改编的动画片",
+        "url": "https://zhuanlan.zhihu.com/p/621387749?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "sources": [
+      {
+        "title": "不管几岁,童心万岁!最全的哔哩哔哩B站儿童文学、教育等相关资源整理帖 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/145041595?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 40,
+        "author": "想象力博物馆"
+      },
+      {
+        "title": "强烈推荐孩子学英语必看的经典动画片!!! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/608194698?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 12,
+        "author": "阿勉小子"
+      },
+      {
+        "title": "如何评价动画电影《戴帽子的猫》? - 知乎",
+        "url": "https://www.zhihu.com/question/2102075750899886016/answer/2104179737409085462?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 8,
+        "author": "乌合之野"
+      },
+      {
+        "title": "如何评价动画电影《戴帽子的猫》? - 知乎",
+        "url": "https://www.zhihu.com/question/2102075750899886016/answer/2102840850522826531?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": "隔夜也很宅"
+      },
+      {
+        "title": "如果只能推荐一本绘本,你会推荐哪本? - 知乎",
+        "url": "https://www.zhihu.com/question/21596354/answer/911247017?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "Aadsoc在线外教"
+      },
+      {
+        "title": "《戴帽子的猫》:还算有趣,但剧本一般 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2102501949463606710?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "菜鸟也能飞行嘀"
+      },
+      {
+        "title": "看英文动画片,对孩子英语启蒙有帮助吗? - 知乎",
+        "url": "https://www.zhihu.com/question/588624256/answer/2099589799246090988?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "年少不知事"
+      },
+      {
+        "title": "【英语启蒙】苏斯博士经典动画《万事通戴帽子的猫》The Cat in the Hat Knows(1-2季+特别2级),含视频+绘本PDF! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/621387749?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "Happy Study"
+      },
+      {
+        "title": "苏斯博士经典科普绘本改编!动画+电影给孩子最好的英语启蒙《戴帽子的猫》 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2038682413182756616?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "幼崽启蒙资料库"
+      },
+      {
+        "title": "《戴帽子的猫》热映中 开启脑洞满满的解忧奇幻冒险 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2102079184503949203?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "娱乐在线"
+      },
+      {
+        "title": "戴帽子的猫 - 番组百科|动漫科",
+        "url": "https://www.anibk.com/bk/13081",
+        "vote": 0,
+        "author": "Dr. Seuss"
+      },
+      {
+        "title": "戴帽子的猫The Cat in the Hat (2026)_1905电影网",
+        "url": "https://www.1905.com/mdb/film/2259356",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "苏斯博士英语启蒙经典动画《万事通戴帽子的猫 The Cat in the Hat Knows a Lot About That (1-3季) 》英语发音..._网易订阅",
+        "url": "https://www.163.com/dy/article/KTU98GHF0546DKCS.html",
+        "vote": 0,
+        "author": "亲子伴读"
+      }
+    ],
+    "category": "media",
+    "block_labels": {
+      "regions": {
+        "label": "在哪播过、哪代人看过",
+        "icon": "📺"
+      },
+      "varieties": {
+        "label": "系列作品与版本",
+        "icon": "🎬"
+      },
+      "insider": {
+        "label": "考据与冷知识",
+        "icon": "🔍"
+      },
+      "debates": {
+        "label": "观众在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "原名与各地译名",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 19.32,
+    "generated_at": "2026-11-15T04:13:58+00:00",
+    "need_clarify": false,
+    "chosen": "画风老旧、像几十年前的电视卡通"
+  }
+}
