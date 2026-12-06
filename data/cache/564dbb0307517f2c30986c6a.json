@@ -1,0 +1,290 @@
+{
+  "query": "跟你说一个实物吧我小学的时候吃的想不起来了就是那个食物当时在成都吃的然后之后像果冻似的然后我每次吃完火锅之后就特别愿意吃它它好像里面有葡萄干有啥来着甜甜的让冰冰凉凉的",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "冰粉",
+      "also_called": [
+        "手搓冰粉",
+        "红糖冰粉",
+        "糍粑冰粉",
+        "三鲜冰粉"
+      ],
+      "family": "冰粉类",
+      "confidence": 0.8623,
+      "model_confidence": 0.9,
+      "feature_hit": 0.8,
+      "hits": 5,
+      "top_vote": 20,
+      "top_url": "https://www.zhihu.com/question/662871579/answer/3582957820?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "那可就太多了。\n⭕️冰粉\n首先，少不了各类冰粉，或者也叫凉粉、水晶冻（糕）、木莲豆腐、凉菜糕……虽然名字不同，本质上，都是将某些植物所含的胶质充分溶在水里，“冻”（其实是液体凝固）成玲珑剔透的固体。也因此，它也被叫作“琼脂”，美且形象。\n薜荔，这种常见的攀援植物，就是做冰粉的材料之一。\n薜荔的果实有雌雄之分，只有雌果才可以拿来做冰粉。要把果实洗净、切开，把里面的种子装进纱布袋里，在放在装有凉开水的盆子里反复搓洗，直到果胶充分溶进水里。\n冰粉的做法其实还蛮简单，要靠手工“搓洗”出来。为了方便凝固，有些还会在水里加点石",
+      "author": "窈慕颜",
+      "reason": "成都街头果冻状甜品，常配葡萄干、山楂片、花生碎，吃完火锅后解辣清凉，是成都人夏季经典记忆。"
+    },
+    {
+      "name": "水果冻",
+      "also_called": [
+        "柳橙果冻",
+        "果汁冻"
+      ],
+      "family": "果冻",
+      "confidence": 0.4975,
+      "model_confidence": 0.25,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 22,
+      "top_url": "https://www.zhihu.com/question/498510646/answer/2305566800?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "我发现好多水果冷冻过后口感特别棒，总记得我家夏末的时候总是有很多的杨梅、葡萄，全是小舅舅提溜来家的。\n每次拿来十几斤的杨梅或者葡萄，一次吃不完，炎热的天气又容易坏，杨梅还可以泡酒，但葡萄却不能。也不知哪来的灵感，我就把杨梅和葡萄都放进冰箱冷冻层，或者直接放进小卖部的大冰柜里。\n新鲜仙居杨梅的滋味是很好，但依旧是有酸味的，吃多了舌头总觉得会变“厚”，牙还会酸。但冰冻过后的杨梅却不会，冰冰凉凉的还很甜。\n老妈总怕我吃太多的冰杨梅会肚子不舒服，每次只给我五颗，可是她一出门我总会悄咪咪自己开冰箱偷摸摸的多吃几颗，有时候吃完",
+      "author": "东朔",
+      "reason": "以果汁和凝固剂制成的果冻状甜品，部分做法加葡萄干，但并非成都火锅后的常见搭配。"
+    },
+    {
+      "name": "冰汤圆",
+      "also_called": [
+        "红糖冰汤圆"
+      ],
+      "family": "糯米甜品",
+      "confidence": 0.4705,
+      "model_confidence": 0.4,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 15,
+      "top_url": "https://www.zhihu.com/question/1923796382176768973/answer/1926679520330650642?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在我的答案中有冰粉、凉糕、凉虾、冰豆花、冰汤圆、绿豆沙、银耳汤、刨冰。\n为了避免重复，冰粉、凉糕、凉虾在这里我就不单独介绍，有兴趣的可以去看前文提到的作者米饼小猴猴的原文。\n冰豆花\n重庆豆腐脑是麻辣口，但冰豆花是甜口，一口下去，冰冰凉凉的感觉灌满全身。在夏天的重庆大大小小的火锅店，冰豆花都是必点的饮品，重庆人就喜欢在大夏天，露着光膀子吃火锅，越辣越想吃，辣得遭不住了就来上一口冰豆花，整他个冰火两重天。\n做法也很简单，我们在家里也经常做来吃，将豆浆粉或者豆奶粉与白凉粉混合，开水搅拌均匀，冷藏至凝固之后加入醪糟、红豆、",
+      "author": "開sir",
+      "reason": "碎冰加小汤圆、醪糟、红糖水的川渝冰品，适合配火锅解辣，但常见的配料以糯米为主而非葡萄干。"
+    },
+    {
+      "name": "凉糕",
+      "also_called": [
+        "红糖凉糕",
+        "葡萄井凉糕"
+      ],
+      "family": "米制凉品",
+      "confidence": 0.318,
+      "model_confidence": 0.55,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 4,
+      "top_url": "https://www.zhihu.com/question/663531813/answer/3586060310?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "有什么食物做出来不好吃，凉了反倒很好吃呢？\n我自己觉得，凉糕刚做出来不是很好吃，放凉以后特别好吃 。\n我和大家说说我自己是怎么做的吧。\n先把江米和红枣泡一两个小时，泡好后淘洗干净，再把枣去核切成两半，准备好红糖和葡萄干，取一个盆，把枣，江米，红糖，葡萄干一层一层铺好压紧实，上笼蒸一到两个小时，蒸好以后放凉，切成一块一块豆腐块，再撒点白糖就可以吃了，真的是软糯香甜好吃极了。",
+      "author": "爱的港湾",
+      "reason": "四川米浆制成的果冻状凉品，配红糖水食用，常在火锅后作为解辣甜品。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "冰粉",
+    "aliases": [
+      "凉粉",
+      "水晶冻",
+      "水晶糕",
+      "木莲豆腐",
+      "凉菜糕",
+      "琼脂",
+      "木瓜水",
+      "bingfen"
+    ],
+    "regions": [
+      {
+        "region": "通用/泛指",
+        "word": "也叫凉粉、水晶冻（糕）、木莲豆腐、凉菜糕",
+        "url": "https://www.zhihu.com/question/662871579/answer/3582957820?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "某地（原文称'这边'）",
+        "word": "木瓜水就是冰粉，可能跟冰粉有些不同但不多，跟木瓜无关",
+        "url": "https://www.zhihu.com/question/1893287455005852394/answer/2082946415551046416?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "浙江",
+        "word": "木莲冻",
+        "url": "https://zhuanlan.zhihu.com/p/531280523?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "冰粉（水晶品种名）",
+        "trait": "颜色很浅，微妙的半透明感，区别于白水晶",
+        "best_for": "水晶品种辨认",
+        "url": "https://www.zhihu.com/question/31145268/answer/50829220?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "星空蝶豆花冰粉",
+        "trait": "蝶豆花天然调色，搭配蜂蜜、柠檬片，颜值引流",
+        "best_for": "摆摊引流、打卡",
+        "url": "https://zhuanlan.zhihu.com/p/2065805399647842422?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "红糖冰粉",
+        "trait": "商用熬糖讲究火候配比，糖浆透亮顺滑、清甜回甘，久放不结块不发苦",
+        "best_for": "摆摊基础款、出餐快、损耗低",
+        "url": "https://zhuanlan.zhihu.com/p/2065805399647842422?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "做红糖冰粉易发苦、甜腻厚重，需把控熬糖火候和配比",
+        "author": "婷婷说美食",
+        "url": "https://zhuanlan.zhihu.com/p/2065805399647842422?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "真正的冰粉并非纯透明，略带黄色、富弹性、有小气泡，舀起可见形状；明胶做的则不同",
+        "author": "山抹微云",
+        "url": "https://zhuanlan.zhihu.com/p/711993579?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "即食冰粉通常含冰粉、液体红糖和冰粉伴侣（花生碎、芝麻、椰蓉、冻干草莓等）",
+        "author": "山抹微云",
+        "url": "https://zhuanlan.zhihu.com/p/711993579?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "搭配花生、葡萄干、山楂片、芋圆糍粑，再注入红糖水",
+        "author": "宽窄美食",
+        "url": "https://zhuanlan.zhihu.com/p/396504611?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3
+      }
+    ],
+    "debates": [
+      {
+        "title": "冰粉、凉粉、木莲豆腐等是否本质相同",
+        "stance_a": "名字不同但本质都是植物胶质溶水凝固成固体，也被叫作琼脂",
+        "stance_b": "木瓜水就是冰粉但可能有些不同，具体不明",
+        "url": "https://www.zhihu.com/question/662871579/answer/3582957820?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "ice jelly",
+        "note": "在线词典给出的译法，与'冰粉'对应",
+        "url": "https://dict.youdao.com/w/%E5%86%B0%E7%B2%89"
+      },
+      {
+        "lang": "en",
+        "term": "ice powder",
+        "note": "网络释义将 ice powder 译为冰粉，同时该词也指冰皮粉",
+        "url": "https://dict.youdao.com/w/ice_powder"
+      }
+    ],
+    "sources": [
+      {
+        "title": "中国的果冻与冰粉地理品鉴 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/181666842?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 45,
+        "author": "核糖公寓"
+      },
+      {
+        "title": "你听过哪些名字奇怪的美食? - 知乎",
+        "url": "https://www.zhihu.com/question/1893287455005852394/answer/2082946415551046416?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 29,
+        "author": "米饼小猴猴"
+      },
+      {
+        "title": "摊牌了,夏天的快乐全是它们给的! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/531280523?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 22,
+        "author": "嬉游君"
+      },
+      {
+        "title": "三伏天夏夜消暑的特色甜品,你吃过哪些? - 知乎",
+        "url": "https://www.zhihu.com/question/662871579/answer/3582957820?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 20,
+        "author": "窈慕颜"
+      },
+      {
+        "title": "吴师傅水晶批发杂记17:水晶销售”三板斧“ - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/42651626?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 20,
+        "author": "吴师傅"
+      },
+      {
+        "title": "购买了一条粉晶 不知道是什么品种 有点偏透明 大家来辨认一下? - 知乎",
+        "url": "https://www.zhihu.com/question/31145268/answer/50829220?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 10,
+        "author": "Tannin喵"
+      },
+      {
+        "title": "旅行途中你吃过最好吃的食物是什么? - 知乎",
+        "url": "https://www.zhihu.com/question/480041864/answer/2076619752?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": "骁骏-发现好物"
+      },
+      {
+        "title": "反击夏天的美食——冰粉 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/396504611?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "宽窄美食"
+      },
+      {
+        "title": "炎炎夏日,有哪些消暑「舌上美食」令你念念不忘? - 知乎",
+        "url": "https://www.zhihu.com/question/660587000/answer/3555255672?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "孤辞"
+      },
+      {
+        "title": "2026摆摊实测爆火!5款网红手搓冰粉,我在花都食为先学习心得 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2065805399647842422?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "婷婷说美食"
+      },
+      {
+        "title": "阿依郎即食冰粉里面包含了哪些东西? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/711993579?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "山抹微云"
+      },
+      {
+        "title": "WE",
+        "url": "https://we.sflep.com/resource/readingdetail.aspx?id=74600&type=3",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "【冰粉】英语怎么说_在线翻译_有道词典",
+        "url": "https://dict.youdao.com/w/%E5%86%B0%E7%B2%89",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "【ice_powder】什么意思_英语ice_powder的翻译_音标_读音_用法_例句_在线翻译_有道词典",
+        "url": "https://dict.youdao.com/w/ice_powder",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "food",
+    "block_labels": {
+      "regions": {
+        "label": "各地怎么叫",
+        "icon": "🗺️"
+      },
+      "varieties": {
+        "label": "有哪些品种",
+        "icon": "🌱"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 20.37,
+    "generated_at": "2026-11-15T06:37:21+00:00"
+  }
+}
