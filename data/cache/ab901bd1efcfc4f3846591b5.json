@@ -1,0 +1,190 @@
+{
+  "query": "关于黑客松的一些评价包括性质是如何的",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "黑客松",
+      "also_called": [
+        "黑客马拉松",
+        "Hackathon"
+      ],
+      "family": "编程赛事",
+      "confidence": 0.2279,
+      "model_confidence": 0.62,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 3,
+      "top_url": "https://zhuanlan.zhihu.com/p/2054167642165057497?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "具身智能学习资料汇总： github.com/Xbotics-Embo...\n 具身智能求职/实习信息汇总： github.com/Xbotics-Embo...\n你想要的这里都有~~\n最近发现一个很有意思的变化：具身智能比赛，突然爆发了。\n尤其赶上暑假，各类机器人挑战赛、黑客松、训练营、企业开放平台赛，一股脑全冒了出来。朋友圈里每天都有新的报名链接，微信群也在转：“这个比赛靠谱吗？”“只有几天时间，能做出东西吗？”“我是新手，去了会不会被虐？”\n聊了一圈下来，我最大的感受是：很多同学参加比赛，其实是带着焦虑和模糊",
+      "author": "Xbotics 社区",
+      "reason": "用户直接提到“黑客松”，想把对其性质和评价的模糊印象整理成候选概念。"
+    },
+    {
+      "name": "创客马拉松",
+      "also_called": [
+        "Makerathon",
+        "创客松"
+      ],
+      "family": "创客活动",
+      "confidence": 0.285,
+      "model_confidence": 0.1,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 69,
+      "top_url": "https://www.zhihu.com/question/61922034/answer/317618191?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "创客马拉松大概每两个月一次，从前一天中午开始组队制作机器人，到第二天中午开始现场展示和竞赛，每支队伍有24小时的时间来完成机器人的制作。\n创客马拉松的核心，在于指定固定的物理任务（例如抓起一颗球并投掷）或者制作一个围绕现特定主题的机器人样机；前者关注物理动作的性能，后者更偏重设计与创意。\n团队都是临时组成，市场、销售、行政、设计……虽然不是技术型岗位，但在马拉松的机器人制作中一样能深度参与。\n比赛分为创意赛和竞技赛，创意赛就是发布一个主题，大家围绕核心主题制作机器人，进行demo演示；竞技赛则有非常明确的规则，机器",
+      "author": "",
+      "reason": "同样是限时团队创作，但核心产出偏硬件或实体原型，与纯软件黑客松的品类不同。"
+    },
+    {
+      "name": "创业路演",
+      "also_called": [
+        "Pitch Day",
+        "项目路演"
+      ],
+      "family": "商业展示",
+      "confidence": 0.1662,
+      "model_confidence": 0.06,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 18,
+      "top_url": "https://www.zhihu.com/question/1939682101495587060/answer/1940857357082015007?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "但是我的同事没有气馁！他回去洗了一个澡，又想到一个绝妙的 idea。第二天，他把游戏的名字改为《醉中幻想》（我认为这个名字更好！），改成了一个卡牌游戏。他在白板讲了他的 idea，我们都很喜欢！\n中间的过程就不说了，我们都是不算年轻的社畜，也没有太熬夜，每天坚持 12 点准时回家睡觉。不过因为用了大量的 AI，所以最后两组的完成度我都很满意~ AI 只是工具，还是多亏了美术经验丰富的同事哇~\n路演的时候，学习了很多别的组的项目，有很多都非常有想象力！非常有趣！我印象最深的是导演电影这个在很多环节实接了 AI 的作品",
+      "author": "仓薯",
+      "reason": "常被误认为黑客松的收尾环节，实际是面向投资人展示项目的独立活动类型。"
+    },
+    {
+      "name": "编程马拉松",
+      "also_called": [
+        "代码冲刺",
+        "Coding Sprint"
+      ],
+      "family": "开发活动",
+      "confidence": 0.0666,
+      "model_confidence": 0.18,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 1,
+      "top_url": "https://zhuanlan.zhihu.com/p/1970420532160733225?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "参加了一场深圳现场的全球联动黑客松-AI切磋大会，黑客松的寓意源于：“黑客（hacker）”与“马拉松（marathon）”组合而成，这是蛮有意思的一种结合创意、技术与团队协作的创新活动。\n黑客松这类活动以主题为导向（比如，AI切磋），由不同的团队角色（产品、开发和运营）组成，或可临时组队，也可以单独一人多角色参与，再极短时间（一般从几小时到几十小时）之内，共同完成产品构思、设计和开发出一个可以DEMO的项目原型。当代黑客松会更加注重跨学科知识的融合和应用，尤其是围绕AI前沿技术的支持之下，落地解决现实问题是新趋势",
+      "author": "小海子",
+      "reason": "与黑客松场景相近，但更偏向限时集中写代码的协作活动，属于不同的活动品类。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "黑客松",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [
+      {
+        "title": "文科生如何第一次参与线下黑客松(附tips) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2079334549440422584?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 12,
+        "author": "米小米AI"
+      },
+      {
+        "title": "两周写出一个会自己动的智能合约,顺手冲一把 5,500 美元黑客松|Reactive Network - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2103872293923562936?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "ETHPanda"
+      },
+      {
+        "title": "会做产品的人过剩了,会卖的人还没登场 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2065908696350187677?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": "增长黑盒GrowthBox"
+      },
+      {
+        "title": "一场靠谱的具身智能比赛,到底长什么样? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2054167642165057497?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "Xbotics 社区"
+      },
+      {
+        "title": "Vibe Coding的风,还是吹到了小红书 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2026426863174653798?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "经济观察报"
+      },
+      {
+        "title": "这可能是高考之外,信息差最大的一条路 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2053176977713108488?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "丁丁"
+      },
+      {
+        "title": "零基础每天 20 分钟,如何系统学习黑客松,并做出一个能真实应用到生活的产品? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2047429512342853073?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "Momo"
+      },
+      {
+        "title": "黑客松,正成为教师专业成长的新型工作坊 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2075614289382077014?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "王征数智科教"
+      },
+      {
+        "title": "AI应用社群之兴起:黑客松-AI切磋大会 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/1970420532160733225?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "小海子"
+      },
+      {
+        "title": "PPT拿奖、大厂蹭量、投资人白嫖:AI黑客松快被搞臭了 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2100913103290554216?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "知危"
+      },
+      {
+        "title": "2026年江苏省AI+科学与工程创新实践黑客松(高校组)在宁举办-现代快报网",
+        "url": "http://www.xdkb.net/p1/js/jaa4t/577470.html",
+        "vote": 0,
+        "author": "现代快报全媒体"
+      },
+      {
+        "title": "从70后到10后,她们在深圳黑客松当C位",
+        "url": "https://huacheng.gz-cmc.com/pages/2026/04/22/2b7f4741002746bba37b259e68a28dc2.html",
+        "vote": 0,
+        "author": "广州日报新花城"
+      }
+    ],
+    "category": "general",
+    "block_labels": {
+      "regions": {
+        "label": "不同说法与称呼",
+        "icon": "🏷️"
+      },
+      "varieties": {
+        "label": "相近或易混的事物",
+        "icon": "🔀"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 15,
+    "cached": false,
+    "warnings": [
+      "卡片归纳 失败：https://developer.zhihu.com/v1/chat/completions HTTP 429: {\"error\":{\"message\":\"rate limit exceeded\",\"type\":\"rate_limit_error\",\"param\":null,\"code\":\"rate_limit_exceeded\"}}"
+    ],
+    "elapsed_sec": 25.43,
+    "generated_at": "2026-11-15T04:54:31+00:00"
+  }
+}
