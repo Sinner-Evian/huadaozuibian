@@ -1,0 +1,113 @@
+{
+  "query": "有一首歌我忘了，英文歌，调是那种一开始是一段静止，然后是一段平调然后是二声上扬调，是啥歌，挺经典的，最近在抖音上也经常能听收到，一开始无声，然后平调，然后上扬调然后四声调",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "SevenNationArmy",
+      "also_called": [],
+      "family": "摇滚",
+      "confidence": 0.334,
+      "model_confidence": 0.24,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 16,
+      "top_url": "https://www.zhihu.com/question/36474007/answer/67644340?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "有一首球迷歌，叫七国之军\nseven nation army\n前奏就是你说的这个。\n各大豪门进球后基本都是用这个作为庆祝音乐。\n有其他改编的歌，比如\nlo lo los geht's 2010\n这首是德语的，且融合了los geht's jetzt的一部分歌词。\n如果主场胜利了，最后结尾放的是南部之星。",
+      "author": "",
+      "reason": "开头的贝斯动机是持续同音的平调，之后出现明显的上行跳进，配上顿挫的下行收束，抖音上被大量用作转场或卡点背景。"
+    },
+    {
+      "name": "TheNextEpisode",
+      "also_called": [
+        "Dr. Dre 经典前奏"
+      ],
+      "family": "嘻哈说唱",
+      "confidence": 0.1761,
+      "model_confidence": 0.28,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 5,
+      "top_url": "https://www.zhihu.com/question/276480695/answer/471477302?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "snoop doggy dogg！狗爷粉嗨起来！\n狗爷的声音，可以不自觉的让人进入他所描绘的那种纸醉金迷，“do or die”，“lay back”的西海岸帮派大佬的生活里。\n论起声音的辨识度和上瘾性，没有一个说唱歌手的声音能比过狗爷，说成是天籁之音不为过。\n好多人说狗爷的声音是淫荡，我反而觉得他的声音是自负。自负到了一定程度，说话说着就rap起来了。\n推荐曲目:\n《gin and juice》，注意听那一句“lay back”，同时想象自己躺在豪车上身边是weed和beauties的那种感觉。\n《fxxx wi",
+      "author": "陈可汗",
+      "reason": "开头有长时间近乎静止的留白，随后是低沉平直的念白式音调，接上扬的铜管音型，结构最接近“无声→平调→上扬→下坠”的描述。"
+    },
+    {
+      "name": "SmokeontheWater",
+      "also_called": [],
+      "family": "摇滚",
+      "confidence": 0.1169,
+      "model_confidence": 0.2,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 3,
+      "top_url": "https://www.zhihu.com/question/496968484/answer/2287425465?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "那肯定是深紫乐队的《Smoke on the Water》啊，叙事摇滚开创者doge\n1971年12月4日，乐队在瑞士蒙特勒扎营，用他们从滚石乐队那租来的录音车录制新专辑。所处的位置在蒙特勒赌场的娱乐中心附近。录制期间的一天晚上，Frank Zappa和发明之母乐队在赌场的剧院里举行演唱会乐队演奏《King Kong》这首歌的合成器solo的时候，有人用信号枪发射了烟花，点燃了被藤条覆盖着的剧院顶部。大火把整个娱乐中心以及表演设备烧毁了。歌曲标题《Smoke on the Water》指的就是大火的烟雾覆盖在日内瓦",
+      "author": "测不准的枪炮炒玫瑰",
+      "reason": "经典riff由几个同音反复的平调音加一个上行音构成，开头常留出短暂静默，整段动机辨识度高，长期被短视频反复截取使用。"
+    },
+    {
+      "name": "Happy",
+      "also_called": [],
+      "family": "灵魂放克",
+      "confidence": 0.0681,
+      "model_confidence": 0.15,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 1,
+      "top_url": "https://www.zhihu.com/question/1889062217783161805/answer/1924005263129674286?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "6种方法处理未满足的期待，及19首歌曲推荐\n未被满足的期待就像隐形的包袱压在人的心上，消耗着我们内心的能量，逐渐造成内伤。\n及时处理那些未被满足的期待是快速获得自我力量感的重要途径。\n而，音乐则有着直达潜意识，帮助人内在整合和释放的作用。让人在不知不觉中获得一个更好的、豁然开朗的自己。\n1、放下那些尚未满足的期待\n推荐歌曲1：\n精彩歌词：\nOh no\n逃生门怎么上了锁\n有个人还困在里头\n被下了魔咒\n住进了一座迷宫叫想不通\nHello 真的没那么严重\n拜托其实到处有出口\n就像我无师自通\n发明了禅舞不二的舞功\n头顶上挖",
+      "author": "姑苏明月",
+      "reason": "副歌以连续的同音平调铺陈，句末有两次明显上行的音型，抖音上常被截取这一段做氛围或卡点配乐。"
+    }
+  ],
+  "clarify": {
+    "question": "这段旋律更像是一段说话式的低声念白后接一句上扬，还是一条乐器反复的下行音型中间夹一次上扬？",
+    "options": [
+      "说话式低声念白后接一句上扬",
+      "乐器反复的下行音型中间夹一次上扬"
+    ],
+    "source": "model"
+  },
+  "card": {
+    "name": "",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [],
+    "category": "music",
+    "block_labels": {
+      "regions": {
+        "label": "在哪些场合被唱起",
+        "icon": "🎪"
+      },
+      "varieties": {
+        "label": "不同版本与翻唱",
+        "icon": "🎚️"
+      },
+      "insider": {
+        "label": "关于这首歌的门道",
+        "icon": "🎧"
+      },
+      "debates": {
+        "label": "听众在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "外语版与译名",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 7,
+    "cached": false,
+    "warnings": [],
+    "need_clarify": true,
+    "elapsed_sec": 12.45,
+    "generated_at": "2026-11-15T04:49:13+00:00"
+  }
+}
