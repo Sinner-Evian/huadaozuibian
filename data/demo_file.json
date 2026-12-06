@@ -1,0 +1,268 @@
+{
+  "query": "写了宠物条款的租房合同模板",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "租赁合同",
+      "also_called": [
+        "房屋租赁合同",
+        "租房协议"
+      ],
+      "family": "合同",
+      "confidence": 0.662,
+      "model_confidence": 0.72,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 8,
+      "top_url": "https://zhuanlan.zhihu.com/p/549710006?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "合同签无忧，中国两大专业合同模板下载平台之一。10万+专业律师定制的合同模板无限下载，涵盖离婚协议书，租房合同，劳动合同，房屋租赁合同，房屋买卖合同，合伙协议，装修合同、买卖合同、代理合同、担保合同、股权协议、合伙协议、承包合同、服务合同、租赁合同、技术合同、经营合同、转让合同等368类合同模板无限下载。找合同，就上合同签无忧。\n不限下载次数，可以无限下载，可以随意下载多个合同模板进行比较，相互参考，可以写出最全面的条款。\n微信搜索《合同签无忧》就可进入，进入后直接搜索你想要的合同模板，马上能搜索出几百个合同模板，",
+      "author": "雪雪学姐",
+      "reason": "租房场景下最常出现、需签字盖章并逐条约定权利义务的成文文本，宠物条款通常是其附加条款。"
+    },
+    {
+      "name": "物业管理规约",
+      "also_called": [
+        "业主公约",
+        "小区管理规约"
+      ],
+      "family": "规约",
+      "confidence": 0.355,
+      "model_confidence": 0.3,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 8,
+      "top_url": "https://zhuanlan.zhihu.com/p/442086232?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "本示范文本中相关条款后都有空白行，供业主自行约定或补充约定。首届业主大会筹备组可以根据实际情况对文本条款的内容进行选择、修改、增补或删减。但应将修改、增补或删减的条文在物业管理区域公告，提请业主注意。\n第一章 总 则\n第一条 为保障 （物业名称）的依法与合理使用、维护、管理，维护全体业主、物业使用人的共同利益和合法权益，根据《物业管理条例》和相关法律、法规的规定，制定本规约。\n第二条 本规约对本物业管理区域内全体业主及物业使用人均具有约束力。\n第三条 业主大会通过依法选聘物业服务企业，委托物业服务企业按照《物业服务",
+      "author": "",
+      "reason": "小区层面约定包括养宠在内的住户行为规范，同样需签字确认并逐条列明义务。"
+    },
+    {
+      "name": "房屋租赁合同",
+      "also_called": [],
+      "family": "合同文本",
+      "confidence": 0.3488,
+      "model_confidence": 0.5,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 3,
+      "top_url": "https://zhuanlan.zhihu.com/p/655747042?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "租房一定要签订合同！租房一定要签订合同！租房一定要签订合同！\n出租一定要签订合同！出租一定要签订合同！出租一定要签订合同！\n租房一定要签订合同！租房一定要签订合同！租房一定要签订合同！\n出租一定要签订合同！出租一定要签订合同！出租一定要签订合同！\n租房一定要签订合同！租房一定要签订合同！租房一定要签订合同！\n出租一定要签订合同！出租一定要签订合同！出租一定要签订合同！\n点此下载保存： 租房合同范本免费下载\n重要的事情强调多次！\n在房屋租赁过程中，签订书面租赁合同是保护双方权益、明确双方责任和义务的重要手段。\n一、租",
+      "author": "屋顶上的猫",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    },
+    {
+      "name": "宠物饲养管理协议",
+      "also_called": [
+        "宠物附加协议",
+        "养宠承诺书"
+      ],
+      "family": "协议",
+      "confidence": 0.3038,
+      "model_confidence": 0.55,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 1,
+      "top_url": "https://zhuanlan.zhihu.com/p/691543342?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "假期将至，毛孩子家长最关心\n家里的猫猫/小狗怎么喂？\n想要找上门喂养服务，又担心\n\n有坑吗？\n“喂养人有没有养宠经验？”\n“喂养人一天喂几次？”\n“喂养人不回信息不管猫咋办？”\n重重疑虑下来，毛孩子家长左右为难\n\n另一边，喂养师们也有自己的担心\n“宠物本来不健康，养宠人不告知咋办？”\n“宠物食品/药品太多怎么用？”\n“养宠人家里门窗没关好，出了问题怎么办？”\n为此，腾讯电子签整合了市场上的用户需求，推出了《上门喂养宠物服务合同》模板！  模板里包含了服务内容、服务费用、宠物信息、双方权利义务等基础板块。\n\n用户可以",
+      "author": "腾讯电子签",
+      "reason": "专门约定养宠权利义务的成文文本，常作为租房合同的附属文件单独签署。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "租赁合同",
+    "aliases": [
+      "租房合同",
+      "房屋租赁合同",
+      "租赁合同 中英文对照版",
+      "英语租赁合同附中文",
+      "租赁合同中英文",
+      "定期租赁合同",
+      "不定期租赁合同"
+    ],
+    "regions": [],
+    "varieties": [
+      {
+        "name": "定期租赁合同",
+        "trait": "有确定租期的租赁合同，或虽未约定明确租期但事后可达成协议确定租期，以及可通过合同相关条款、使用租赁物的目的、交易习惯等确定租期",
+        "best_for": "",
+        "url": "https://zhuanlan.zhihu.com/p/581538528?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "不定期租赁合同",
+        "trait": "没有约定租期或者对租期约定不明确",
+        "best_for": "",
+        "url": "https://zhuanlan.zhihu.com/p/581538528?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "拒绝任何口头承诺，没有写进合同的承诺都是空头支票",
+        "author": "知租侠",
+        "url": "https://www.zhihu.com/question/2010425126542390089/answer/2045818326916632864?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "租金包含什么、不包含什么要逐条写清，水电费、燃气费、空调费、物业费、网费等哪些房东包、哪些自理",
+        "author": "叶沐锦",
+        "url": "https://zhuanlan.zhihu.com/p/2050107927298675198?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      },
+      {
+        "text": "签约前核对房东身份证、房产证信息，确保两证一致",
+        "author": "浙江北鼎小张",
+        "url": "https://zhuanlan.zhihu.com/p/2077501273251787597?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "合同需明确甲乙双方姓名、身份证，房屋具体地址、面积、几室几厅，以及租期、租金和押金、租赁起止日期、租金金额与支付方式",
+        "author": "知租侠",
+        "url": "https://zhuanlan.zhihu.com/p/2017911250911254373?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "水电气多少钱一吨/度/方、民用还是商用要写清，上个租户的水电费要结算清",
+        "author": "知租侠",
+        "url": "https://www.zhihu.com/question/2010425126542390089/answer/2045818326916632864?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      },
+      {
+        "text": "检查电器，合同明确东西坏了谁去修",
+        "author": "知租侠",
+        "url": "https://www.zhihu.com/question/2010425126542390089/answer/2045818326916632864?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1
+      }
+    ],
+    "debates": [],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "tenancy agreement",
+        "note": "中英文对照版将中文租赁合同翻译成英文，便于不同语言背景的租赁双方理解合同内容，降低误解和纠纷风险；涉及纠纷时以中文为准",
+        "url": "https://m.66law.cn/contractmodel/24749.aspx"
+      }
+    ],
+    "sources": [
+      {
+        "title": "民法典合同编解读-704 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/702695871?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 45,
+        "author": "Dr-Wang"
+      },
+      {
+        "title": "民法典合同编解读-703 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/702693601?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 42,
+        "author": "Dr-Wang"
+      },
+      {
+        "title": "教你怎么在线自助下载各种种类的合同模板 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/549710006?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 8,
+        "author": "雪雪学姐"
+      },
+      {
+        "title": "搬运:合同示范文本库(来自市场监管总局网站)附合同范本(模板)名称--首发于公众号 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/710736081?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "外语栏"
+      },
+      {
+        "title": "下载:法律人常用合同模板汇总,含承揽、租赁、买卖等8类217份! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/537454372?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "幂律智能"
+      },
+      {
+        "title": "租房合同避坑指南|不用跟房东扯皮,这些条款白纸黑字写清楚 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2050107927298675198?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "叶沐锦"
+      },
+      {
+        "title": "第一次租房,合同条款这样看!附电子版Word文档【全国通用简洁版】 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2017911250911254373?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "知租侠"
+      },
+      {
+        "title": "全国 地方合同示范文本/合同模板 名称列表(供参考,首发于公众号) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/716110339?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "外语栏"
+      },
+      {
+        "title": "学习民法典读书笔记系列之租赁合同(五) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/581538528?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "小张要勇敢"
+      },
+      {
+        "title": "租房时如何判断房东提供的合同是否正规? - 知乎",
+        "url": "https://www.zhihu.com/question/2010425126542390089/answer/2045818326916632864?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "知租侠"
+      },
+      {
+        "title": "租房别瞎签字!这份租赁合同避坑指南,新手必看 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2077501273251787597?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "浙江北鼎小张"
+      },
+      {
+        "title": "每日学一“典” | 第703条租赁合同 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/533048620?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "张洪翔律师"
+      },
+      {
+        "title": "租赁合同 中英文对照版,律师精选30篇_范本下载|华律网",
+        "url": "https://m.66law.cn/contractmodel/7306835.aspx",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "英语租赁合同附中文_范本下载|华律网",
+        "url": "https://m.66law.cn/contractmodel/24749.aspx",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "租赁合同中英文_(更新版)",
+        "url": "https://www.wenkub.com/doc-379022574.html",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "doc",
+    "block_labels": {
+      "regions": {
+        "label": "不同场景下的版本",
+        "icon": "📍"
+      },
+      "varieties": {
+        "label": "常见模板与格式",
+        "icon": "📄"
+      },
+      "insider": {
+        "label": "签之前要注意什么",
+        "icon": "⚠️"
+      },
+      "debates": {
+        "label": "容易起纠纷的条款",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "外文版与术语",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 17.41,
+    "generated_at": "2026-11-14T09:49:28+00:00"
+  }
+}
