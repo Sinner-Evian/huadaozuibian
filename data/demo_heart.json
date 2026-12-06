@@ -1,0 +1,328 @@
+{
+  "query": "我18岁，心脏有时候像被雷击了一样突然猛跳一下，这是怎么回事",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "室性早搏",
+      "also_called": [
+        "室早",
+        "期前收缩",
+        "心脏咯噔一下"
+      ],
+      "family": "心律失常",
+      "confidence": 0.4593,
+      "model_confidence": 0.5,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 89,
+      "top_url": "https://www.zhihu.com/question/285437548/answer/1758437497?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "2024-10-30回答一下\n好段时间没更新这个帖子了\n因为后台长期有人咨询我这方面给大家统一回答一下\n我的早博在23年中的时候 莫名其妙就没有了\n而且没有做什么手术或者药物干预\n去测心率也是正常情况 平时没有什么不良的反应现象 \n2021-3-11回答一下\n之前去医院的报告回来了 早搏7500次 医生说已经达到了做什么消融手术的标准了 但是这个手术费用要两三万 有点心疼 而且有一些后遗症 所以索性跟医生说吃药算了 目前开了两个星期的药 平时也注重休息了 先看看有什么效果吧\n2021-3-2分割线---------",
+      "author": "",
+      "reason": "年轻人常见，表现为心脏突然猛跳一下或咯噔感，多与压力、熬夜、咖啡因有关。"
+    },
+    {
+      "name": "心脏神经官能症",
+      "also_called": [
+        "自主神经功能紊乱"
+      ],
+      "family": "神经心理因素",
+      "confidence": 0.372,
+      "model_confidence": 0.12,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 179,
+      "top_url": "https://www.zhihu.com/question/46523742/answer/2646550069?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "第一步：挂心内科，排除心脏类疾病。最核心的是心脏彩超，心电图具备一定的参考性。\n第二步：挂消化内科，排除胃部、食管等疾病，一般需要做钡餐检查，甚至胃镜。\n第三步：挂心里科。上述检查都没问题，基本确定是神经紊乱等或者心理病。\n解释下第一步。心彩是可以检查出心脏的结构性病变的，比如左心扩大、瓣膜病等。以主动脉瓣反流为例，心脏泵血由于存在反流，输出动力将会比平时更大，患者身上就有明显的心脏博动感过强的感受，甚至有的人会在夜晚睡眠时在脖子处有血管蹦跳的感觉，这是非常典型的主动脉瓣反流的前期征兆。出现类似症状首要任务是排除心",
+      "author": "如约君",
+      "reason": "18岁人群压力大时交感神经过度兴奋，可出现心悸、心跳异常感但心脏无器质性病变。"
+    },
+    {
+      "name": "阵发性室上性心动过速",
+      "also_called": [
+        "室上速",
+        "PSVT"
+      ],
+      "family": "心律失常",
+      "confidence": 0.2643,
+      "model_confidence": 0.25,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 12,
+      "top_url": "https://zhuanlan.zhihu.com/p/522865172?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "然后你的心脏就会突然“咯噔”一下。这种情况就叫做心脏早搏。\n心脏早搏分两种类型：\n一是偶发性早搏，无非就是抽烟、喝酒、熬夜等坏习惯，让心脏突然失控，提醒你心脏熬不住，要调整作息、好好休息；\n二是频发性早搏，也就是每分钟会“咯噔”5次以上，这就在提示各种器质性心脏病或其他病理情况，如果不重视，要不了多久你就可能躺着入院了。\n情景二：上班时突然胸闷，喘不过气\n别慌，症状看着吓人，但大多是虚惊一场，就算去医院检查，心脏也看不出任何毛病。\n医生这时可能会用关爱打工人的语气告诉你：“这毛病叫心脏神经官能症。”\n“心脏神经官能",
+      "author": "名医在线网",
+      "reason": "心脏电路故障导致突发突止的快速心跳，常被描述为心跳猛跳或狂跳。"
+    },
+    {
+      "name": "早搏",
+      "also_called": [],
+      "family": "心律失常",
+      "confidence": 0.2564,
+      "model_confidence": 0.5,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 1,
+      "top_url": "https://www.zhihu.com/question/513101464/answer/2323780367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "如果发现心悸、胸闷等症状应及时到医院就诊，或者本身存在心脏疾病应定期到医院复查。\n医生根据是否有心悸、心脏“漏跳”等临床表现，结合12导联心电图\n、动态心电图监测、心电图运动平板的检查结果，根据期前收缩的对应波形来判断。一般而言，任何一种心电图监测，发现期前收缩的波形即可明确诊断。\n期前收缩去哪个科室就诊？\n一般情况下，如果出现了心悸等症状，可以到心内科进行就诊。但根据不同的病因，有时也需到其他科室就诊，治疗原发疾病。如：\n甲状腺功能亢进引起的期前收缩，需要到内分泌科进行就诊；\n感染\n引起的期前收缩，需要到感染科进",
+      "author": "",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "室性早搏",
+    "aliases": [
+      "室性期前收缩",
+      "室早",
+      "早搏",
+      "早博",
+      "premature ventricular contraction",
+      "premature ventricualr contraction",
+      "premature ventricular extrasystole",
+      "premature ventricular systole"
+    ],
+    "regions": [
+      {
+        "region": "通用描述",
+        "word": "心脏感觉不规律或“颤动”，尤其焦虑时；偶尔发作会觉得心脏“跳动了一下”",
+        "url": "https://zhuanlan.zhihu.com/p/477817016?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "通用描述",
+        "word": "脉搏跳动不齐，有停跳感；较常见为心悸、胸闷，心跳“停跳”感，可伴头晕、乏力",
+        "url": "https://zhuanlan.zhihu.com/p/710789133?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "广东（覃女士个案）",
+        "word": "突然感觉到心悸、头晕",
+        "url": "https://zhuanlan.zhihu.com/p/549575045?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "自主神经功能因素所致",
+        "trait": "室性期前收缩最常见原因之一；迷走或交感神经兴奋使心肌快、慢纤维兴奋性失去均衡；过量烟、酒、茶、咖啡摄入，精神过度紧张、过度疲劳、长期失眠等可诱发",
+        "best_for": "区分功能性/诱因相关早搏",
+        "url": "https://zhuanlan.zhihu.com/p/74239335?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "正常人可见的早搏",
+        "trait": "可见于正常人，精神紧张、过度疲劳、长期失眠、植物神经紊乱、过量烟酒茶摄入等可导致",
+        "best_for": "区分无器质性心脏病背景的早搏",
+        "url": "https://zhuanlan.zhihu.com/p/710789133?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "器质性心脏病相关的早搏",
+        "trait": "室性早搏更多见于器质性心脏病",
+        "best_for": "区分需进一步评估心脏病变的情况",
+        "url": "https://zhuanlan.zhihu.com/p/710789133?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "一位中医科主任反复5年心悸心慌伴室性早搏，服用过很多药物效果不明显，心慌发作频繁且持续时间变长",
+        "author": "岐黄精粹",
+        "url": "https://zhuanlan.zhihu.com/p/2070895195835589260?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 23
+      },
+      {
+        "text": "北京医院心血管内科副主任医师施海峰分享心内科问诊、病历书写、患者教育及诊后随访经验",
+        "author": "爱思唯尔科研医学服务",
+        "url": "https://zhuanlan.zhihu.com/p/149295767?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      },
+      {
+        "text": "自己早搏在23年中莫名其妙消失，未做手术或药物干预，测心率正常、平时无不良反应",
+        "author": "",
+        "url": "https://www.zhihu.com/question/285437548/answer/1758437497?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 89
+      },
+      {
+        "text": "早搏7500次，医生说已达到做消融手术的标准",
+        "author": "",
+        "url": "https://www.zhihu.com/question/285437548/answer/1758437497?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 89
+      }
+    ],
+    "debates": [
+      {
+        "title": "早搏要不要治疗/会不会自行消失",
+        "stance_a": "早搏而已，还要治？常见到引起很多医生忽视",
+        "stance_b": "早搏治疗路艰难，有患者辗转多家医院、提着检查袋和大包药物",
+        "url": "https://zhuanlan.zhihu.com/p/270636651?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "达到消融手术标准 vs 未干预自行消失",
+        "stance_a": "早搏7500次，医生说已达到做消融手术的标准",
+        "stance_b": "早搏后来莫名其妙没有了，没有做手术或药物干预，心率正常、无不良反应",
+        "url": "https://www.zhihu.com/question/285437548/answer/1758437497?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "早搏次数差异（个体对比）",
+        "stance_a": "报告早搏7500次",
+        "stance_b": "同龄人查出18000+早搏（24小时心电图）",
+        "url": "https://www.zhihu.com/question/285437548/answer/1758437497?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "挂哪个科",
+        "stance_a": "胸口压石、活动剧痛等典型表现应挂冠心病中心",
+        "stance_b": "心血管疾病种类繁多、病因各异，挂错科室会白跑一趟甚至延误病情，需按症状找准科室",
+        "url": "https://zhuanlan.zhihu.com/p/2054896119910512206?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "premature ventricular contraction",
+        "note": "室性早搏的英文名称",
+        "url": "https://baike.sogou.com/v469295.htm"
+      },
+      {
+        "lang": "en",
+        "term": "premature ventricualr contraction",
+        "note": "医学百科所列英文参考（拼写如此）",
+        "url": "https://doc.wiki8.cn/shixingqiqianshousuo_36368"
+      },
+      {
+        "lang": "en",
+        "term": "premature ventricular extrasystole",
+        "note": "医学百科所列英文参考",
+        "url": "https://doc.wiki8.cn/shixingqiqianshousuo_36368"
+      },
+      {
+        "lang": "en",
+        "term": "premature ventricular systole",
+        "note": "医学百科所列英文参考",
+        "url": "https://doc.wiki8.cn/shixingqiqianshousuo_36368"
+      },
+      {
+        "lang": "en",
+        "term": "PVB",
+        "note": "医学百科所列缩写",
+        "url": "https://doc.wiki8.cn/shixingqiqianshousuo_36368"
+      },
+      {
+        "lang": "en",
+        "term": "PVC",
+        "note": "医学百科所列缩写",
+        "url": "https://doc.wiki8.cn/shixingqiqianshousuo_36368"
+      }
+    ],
+    "sources": [
+      {
+        "title": "室性早搏的危害 - 室性早搏:症状、原因、治疗 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/477817016?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 101,
+        "author": "健康福"
+      },
+      {
+        "title": "得了室性早搏的人后来都怎么了!? - 知乎",
+        "url": "https://www.zhihu.com/question/285437548/answer/1758437497?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 89,
+        "author": ""
+      },
+      {
+        "title": "室性早搏是不是个病? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/270636651?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 87,
+        "author": "孔博谈心"
+      },
+      {
+        "title": "什么是室性早搏?医生告诉你:发现室性早搏怎么办? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/549575045?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 79,
+        "author": "罗思文医生"
+      },
+      {
+        "title": "(循环生理学系列)生理学04-1:循环生理-心脏:心肌细胞的电活动理论其二 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/585487688?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 71,
+        "author": "圣洁的铃音"
+      },
+      {
+        "title": "带您了解什么是室性早搏? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/74239335?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 46,
+        "author": "心血管冯博士"
+      },
+      {
+        "title": "您的心脏可能在求救——室性早搏的早期迹象 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/710789133?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 29,
+        "author": "九华华源"
+      },
+      {
+        "title": "重用茯苓+枳实,治好患者反复5年的心悸、室性早搏后,我意识到:医生要是因为名利,脏了身上的白大褂,一辈子都洗不干净! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2070895195835589260?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 23,
+        "author": "岐黄精粹"
+      },
+      {
+        "title": "如何应对突发心梗? - 知乎",
+        "url": "https://www.zhihu.com/question/666734855/answer/3621192041?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 10,
+        "author": ""
+      },
+      {
+        "title": "医学专业英语词汇表-心内科 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2046677487275487795?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 7,
+        "author": "卍九色鹿卍"
+      },
+      {
+        "title": "干货满满的《青年医师生存手册》来了——心血管内科I——施海峰医生(2) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/149295767?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "爱思唯尔科研医学服务"
+      },
+      {
+        "title": "阜外医院预约指南:心坏了,到底该找谁? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2054896119910512206?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": ""
+      },
+      {
+        "title": "室性早搏 - 搜狗百科",
+        "url": "https://baike.sogou.com/v469295.htm",
+        "vote": 0,
+        "author": "希望平安"
+      },
+      {
+        "title": "室性期前收缩_室性期前收缩的病因病机、症状、病理、诊断、治疗_医学百科",
+        "url": "https://doc.wiki8.cn/shixingqiqianshousuo_36368",
+        "vote": 0,
+        "author": "banlang 审核:sun"
+      }
+    ],
+    "category": "symptom",
+    "block_labels": {
+      "regions": {
+        "label": "别人怎么描述这种感觉",
+        "icon": "🗣️"
+      },
+      "varieties": {
+        "label": "可能相关的几种情况",
+        "icon": "🔍"
+      },
+      "insider": {
+        "label": "医生和有经验的人怎么说",
+        "icon": "🩺"
+      },
+      "debates": {
+        "label": "说法分歧与要不要就医",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "英文怎么描述",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 23.15,
+    "generated_at": "2026-11-15T05:00:15+00:00"
+  }
+}
