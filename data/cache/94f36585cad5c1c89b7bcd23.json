@@ -1,0 +1,329 @@
+{
+  "query": "街边铁桶里烤的，黄瓤，掰开流糖稀",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "地瓜",
+      "also_called": [
+        "烤地瓜",
+        "烤红芋",
+        "煨番薯",
+        "烤蜜薯",
+        "烟薯25",
+        "糖心地瓜",
+        "蜜薯"
+      ],
+      "family": "薯类",
+      "confidence": 0.5825,
+      "model_confidence": 0.95,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 9,
+      "top_url": "https://www.zhihu.com/question/14869792145/answer/2090018379537171587?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "这题我不敢说全国都这么吃，我只讲我自己试过、也在店里吃到过的那几种。\n先说结论：地瓜好不好吃，第一刀切的不是做法，是品种。 粉质薯走蒸、泥、饼，吃的是干香发面；糖心薯走烤、拔丝、焗，吃的是软糯流蜜。品种选错，做法再对也是白费——这就是为什么同一份菜谱，有人做出来惊艳，有人做出来寡淡。\n在点评上写了 200 多条食评之后，我养成一个习惯：进店先问食材属于哪一类，再问怎么做。地瓜是最典型的例子，它不像青菜那样”怎么做都不会难吃”，它的做法是被品种锁死的。\n为什么品种决定做法\n地瓜的可食用部分里，淀粉和糖的比例差别很大，",
+      "author": "罗叔",
+      "reason": "街边铁桶现烤、黄瓤、掰开流糖稀是烤红薯的典型特征，淀粉转糖后渗出焦糖色糖稀。"
+    },
+    {
+      "name": "糖炒栗子",
+      "also_called": [
+        "炒板栗",
+        "糖炒板栗"
+      ],
+      "family": "坚果",
+      "confidence": 0.2994,
+      "model_confidence": 0.3,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 7,
+      "top_url": "https://www.zhihu.com/question/2094414520773095746/answer/2100550525217514399?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "蒸。栗子切口后上蒸屉，水开后蒸 25 分钟。蒸的好处是不进水，甜味不被稀释，适合锥栗这种本身就脆的。蒸完别马上开盖，焖 5 分钟，避免壳骤冷收缩把肉夹住。\n糖炒。锅烧热下 1000 克粗砂，中火炒到砂粒烫手，下栗子 500 克，不停翻 20 分钟。砂的好处是传热匀，我家里那口铁锅配砂炒就不粘，砂粒把栗子一颗颗隔开，每颗都被热砂裹住，比贴着铁锅受热均匀得多，壳不会一面焦一面生。糖水在最后 3 分钟淋 20 毫升，翻匀就出锅。\n切口的手法讲一遍。栗子平的那一面朝下放在案板上，刀从鼓的那面下，刀刃与壳成 30 度，压进去",
+      "author": "罗叔",
+      "reason": "深秋街头常见，同样在铁锅或铁桶中炒制，但外壳坚硬、掰开不流糖稀，与描述不完全吻合。"
+    },
+    {
+      "name": "土豆",
+      "also_called": [
+        "烤洋芋",
+        "烤马铃薯"
+      ],
+      "family": "薯类",
+      "confidence": 0.2469,
+      "model_confidence": 0.15,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 7,
+      "top_url": "https://www.zhihu.com/question/2044597169118760992/answer/2094845163629703931?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "原理：土豆丝切开后，断面淀粉暴露出来，淀粉分子在室温下会慢慢重新排列、互相缠住，这个过程叫回生。回生的结果是土豆丝从脆变韧，也就是「放久了就软塌了」。原理说白了——酸能减慢这个重排过程，所以拌了醋的丝能多挺 10 分钟。\n糖 2 克不是甜味，是平衡。醋的酸在舌尖上发尖，加一点糖把尖拉圆，这是味觉的配伍原理，不是掩盖。\n辛香路径：油温不到就不出味\n这条路径最容易被做废——油温不够，花椒和辣椒的香气物质根本出不来。\n・土豆 400 克，切 2 厘米滚刀块，蒸 12 分钟。\n・热油加到 170℃，花椒粉 3 克、辣椒面 ",
+      "author": "罗叔",
+      "reason": "同样可在铁桶或炭火中烤，但瓤多为白或淡黄、质地干面，不易流糖稀。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "地瓜",
+    "aliases": [
+      "红薯",
+      "甘薯",
+      "红苕",
+      "番薯",
+      "烤地瓜",
+      "烤红薯",
+      "山芋"
+    ],
+    "regions": [
+      {
+        "region": "北方（山东、东北、河北等地）",
+        "word": "地瓜；胶东半岛衍生出地瓜干、地瓜枣等传统零食，东北有“地瓜烧酒”说法",
+        "url": "https://www.zhihu.com/question/7378523627/answer/102130905048?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "南方（广东、福建、台湾、江浙沪）",
+        "word": "番薯；明代万历年间由菲律宾传入，潮汕做反沙番薯，上海用番薯煮糖水，台湾夜市有拔丝地瓜",
+        "url": "https://www.zhihu.com/question/7378523627/answer/102130905048?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "重庆",
+        "word": "红苕",
+        "url": "https://zhuanlan.zhihu.com/p/2048524735697495984?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "闽南语地区",
+        "word": "番薯；“番”字体现域外来源，“番薯”中“番”读白读的han",
+        "url": "https://www.zhihu.com/question/12945189508/answer/107162172737?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "烟薯25（烟薯25号）",
+        "trait": "烟台市农科院杂交选育，果肉橙红，稀瓤软糯、细腻无丝，烤透后能烤出蜜油，焦糖香气浓",
+        "best_for": "烤制，流蜜烤薯首选",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104276173215814062?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "黑金蜜薯",
+        "trait": "主要产地辽宁，不像烟薯25那么稀瓤，口感黏糯，烤时流油不多，但很甜",
+        "best_for": "烤制",
+        "url": "https://zhuanlan.zhihu.com/p/419532088?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "板栗红薯（板栗薯）",
+        "trait": "主要产地陕西，薯型细长，白心或黄心，口感粉面，烤着吃偏干、不出糖",
+        "best_for": "更适合蒸",
+        "url": "https://zhuanlan.zhihu.com/p/419532088?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "红心红薯",
+        "trait": "最甜最软",
+        "best_for": "未提及",
+        "url": "https://www.zhihu.com/question/1970408073815388656/answer/2089622228589601403?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "冰淇淋红薯",
+        "trait": "烤熟后表皮出微油，内里由米黄渐变深紫，甜度3.5分、香味4分、粉度4分，有丝但不影响口感，烤着吃皮稍厚有韧性",
+        "best_for": "烤制",
+        "url": "https://zhuanlan.zhihu.com/p/591829299?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "好不好吃第一刀切的不是做法，是品种：粉质薯走蒸、泥、饼，糖心薯走烤、拔丝、焗，品种选错做法再对也白费",
+        "author": "罗叔",
+        "url": "https://www.zhihu.com/question/14869792145/answer/2090018379537171587?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 9
+      },
+      {
+        "text": "超市遇到写“烟薯”“烤薯”字样的可以闭眼买；烤之前洗干净、擦干、别削皮，皮是烤红薯的灵魂",
+        "author": "慕琴",
+        "url": "https://www.zhihu.com/question/10896580492/answer/2096692169042028418?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      },
+      {
+        "text": "黑斑、霉变的红薯要整块丢掉，切掉坏的部分继续吃并不安全",
+        "author": "膳食加健康",
+        "url": "https://zhuanlan.zhihu.com/p/2096281474827923718?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4
+      },
+      {
+        "text": "发芽红薯不同于发芽土豆，去掉芽还能吃，只是营养和口感下降；霉变的才必须丢",
+        "author": "膳食加健康",
+        "url": "https://zhuanlan.zhihu.com/p/2096281474827923718?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4
+      },
+      {
+        "text": "警惕表皮异常鲜亮、手感黏滑的红薯，可能被柠檬酸浸泡保鲜，遇到慎买",
+        "author": "膳食加健康",
+        "url": "https://zhuanlan.zhihu.com/p/2096281474827923718?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4
+      },
+      {
+        "text": "烤红薯的天然甜香来自烘烤中淀粉酶把淀粉转化为糖分，高温下发生美拉德反应和焦糖化反应；闻着香不等于加了香精，好不好吃取决于品种和火候",
+        "author": "知乎城市-内蒙古",
+        "url": "https://zhuanlan.zhihu.com/p/2101973542220870970?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2
+      }
+    ],
+    "debates": [
+      {
+        "title": "地瓜好不好吃，关键在品种还是做法",
+        "stance_a": "关键在品种：品种选错，做法再对也是白费",
+        "stance_b": "做法也重要：同一份菜谱，有人做出来惊艳，有人做出来寡淡",
+        "url": "https://www.zhihu.com/question/14869792145/answer/2090018379537171587?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "街边烤红薯是不是用香精浸泡过",
+        "stance_a": "疑惑街边烤红薯闻着香、吃着不甜，怀疑用香精浸泡",
+        "stance_b": "闻着香不等于加了香精，吃着不甜也不能反推香精过量，取决于品种和火候",
+        "url": "https://zhuanlan.zhihu.com/p/2101973542220870970?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "烤红薯用什么器具烤",
+        "stance_a": "大铁桶炉子里烤出来的那种最好，烤箱烤的总归差一点意思",
+        "stance_b": "家里没铁桶炉子，用烤箱或空气炸锅都能做出八成味道",
+        "url": "https://www.zhihu.com/question/10896580492/answer/2096692169042028418?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "sweet potato",
+        "note": "红薯与土豆都从美洲传入欧洲，共用potato一词，后为与更流行的土豆区分，加sweet修饰命名红薯",
+        "url": "https://zhuanlan.zhihu.com/p/2098711890012783352?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "lang": "en",
+        "term": "sweet potato",
+        "note": "甘薯即一种热带藤本植物，地下块茎肥厚，英sweet potato，俗称番薯、地瓜、红苕",
+        "url": "https://www.scu2you.com/cidian/tff9pmvf.html"
+      },
+      {
+        "lang": "en",
+        "term": "Sweet Potato",
+        "note": "地瓜对应英文Sweet Potato",
+        "url": "https://www.baike.com/wikiid/2215132924180320321"
+      }
+    ],
+    "sources": [
+      {
+        "title": "市面上常见的12种红薯测评 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/419532088?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 343,
+        "author": "寻味山河"
+      },
+      {
+        "title": "这还是我认识的红薯吗?测评完11种红薯后,街边的烤红薯不香了!红薯哪一种更好吃?红薯推荐 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/591829299?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 42,
+        "author": "居家研究院"
+      },
+      {
+        "title": "红薯在你们那的方言怎么说呢? - 知乎",
+        "url": "https://www.zhihu.com/question/12945189508/answer/107162172737?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 12,
+        "author": "颍川德光"
+      },
+      {
+        "title": "地瓜可以做出哪些好吃的美食呢? - 知乎",
+        "url": "https://www.zhihu.com/question/14869792145/answer/2090018379537171587?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 9,
+        "author": "罗叔"
+      },
+      {
+        "title": "红薯有多少个品种?怎样做才好吃? - 知乎",
+        "url": "https://www.zhihu.com/question/1970408073815388656/answer/2089622228589601403?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5,
+        "author": "淡茶水清"
+      },
+      {
+        "title": "红薯、紫薯、白薯的营养差别有多大? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2096281474827923718?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": "膳食加健康"
+      },
+      {
+        "title": "什么品种的地瓜最适合烤? - 知乎",
+        "url": "https://www.zhihu.com/question/1978258448874481117/answer/2104276173215814062?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "咕噜咕噜"
+      },
+      {
+        "title": "你们的方言管红薯叫什么? - 知乎",
+        "url": "https://www.zhihu.com/question/7378523627/answer/102130905048?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "小军"
+      },
+      {
+        "title": "从红薯的方言叫法开始到了解红薯的由来 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2048524735697495984?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "月光尽头的岛"
+      },
+      {
+        "title": "你最喜欢的一种红薯吃法是怎么做的? - 知乎",
+        "url": "https://www.zhihu.com/question/10896580492/answer/2096692169042028418?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "慕琴"
+      },
+      {
+        "title": "“喜欢吃烤红薯的人天塌了”冲上热搜,博主称街边烤红薯疑用香精浸泡过,闻着香、吃着却不甜,医生:香味系美拉德反应 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2101973542220870970?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "知乎城市-内蒙古"
+      },
+      {
+        "title": "红薯为什么会有多种不同颜色的品种? - 知乎",
+        "url": "https://www.zhihu.com/question/2103852637825376981/answer/2103963339739116313?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "老青蛙"
+      },
+      {
+        "title": "由烤红薯想到的语言学知识 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2098711890012783352?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "雨果看世界"
+      },
+      {
+        "title": "甘薯的拼音、怎么读-甘薯的解释-汉语词典-查典网",
+        "url": "https://www.scu2you.com/cidian/tff9pmvf.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "oats-快懂百科",
+        "url": "https://www.baike.com/wikiid/2215132924180320321",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "food",
+    "block_labels": {
+      "regions": {
+        "label": "各地怎么叫",
+        "icon": "🗺️"
+      },
+      "varieties": {
+        "label": "有哪些品种",
+        "icon": "🌱"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 11,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 21.83,
+    "generated_at": "2026-11-14T12:42:48+00:00"
+  }
+}
