@@ -1,0 +1,248 @@
+{
+  "query": "有一首歌我忘了，英文歌，调是那种一开始是一段静止，然后是一段平调然后是二声上扬调，是啥歌，挺经典的，最近在抖音上也经常能听收到，一开始无声，然后平调，然后上扬调然后四声调\n好像是karry marry的歌，直接告诉你，是BYEBYE",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "ByeByeBye",
+      "also_called": [],
+      "family": "英文歌曲",
+      "confidence": 0.425,
+      "model_confidence": 0.5,
+      "feature_hit": 0.0,
+      "hits": 5,
+      "top_vote": 34,
+      "top_url": "https://www.zhihu.com/question/656823894/answer/1961553610736371536?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "各国语言都有一个共同的特点，那就是对于某件不好的事，越是直接描述该事物的语言反而越口语化、情绪越弱，而越是委婉的语言反而越正式、情绪越强。这是因为人们越是因为这件不好的事而感到悲伤，就越是不愿意直白地表述这件事。\n比如说一个八路军战士可以兴高采烈地说“昨天又打【死】了仨鬼子，枪【毙】了俩叛徒！\n”，但是面对战友的死亡却会说“三班的小四川昨天也【牺牲】了……”，面对亲友的死亡也会说“听说李村那个经常帮咱们缝衣服的奶奶【老】了。\n”“啊？\n她什么时候【走】的？\n”，用强调死亡意义而非死亡本身的【牺牲】来委婉表达【死】，",
+      "author": "",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "ByeByeBye",
+    "aliases": [
+      "拜拜",
+      "ByeBye",
+      "bye-bye",
+      "bye bye",
+      "Byebye",
+      "Bye"
+    ],
+    "regions": [
+      {
+        "region": "regions",
+        "word": "Bye缩略于goodbye，本义表示离别时的祝福，意思是：上帝与你同在（缩略于God be with you）",
+        "url": "https://www.zhihu.com/question/656823894/answer/3513311238?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "regions",
+        "word": "中文接受这个词语（拜拜）毫无障碍，因为古人就是这样拜拜的：古汉语「问人于他邦，再拜而送之」，迎来送往都要拜，是一种礼节",
+        "url": "https://www.zhihu.com/question/310585825/answer/586089744?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "Goodbye",
+        "trait": "很正式、不够生活化，也有点呆板；在书写和电影里用得比较多，日常生活中说goodbye的人较少",
+        "best_for": "正式场合、书写",
+        "url": "https://zhuanlan.zhihu.com/p/75984512?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "Bye",
+        "trait": "与Bye-bye存在差别；发音简单",
+        "best_for": "口语告别",
+        "url": "https://zhuanlan.zhihu.com/p/75984512?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "Bye-bye",
+        "trait": "英语母语者基本只有小孩子会这样说，成年人用很奇怪、显得幼稚；书写形式与byebye略有不同但意思相同",
+        "best_for": "儿语、非正式口语",
+        "url": "https://zhuanlan.zhihu.com/p/69790321?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "告别时打招呼是非常重要的礼节：离开聚会时应向组织者打招呼，离开办公室时应向老板打招呼，离开公务活动时也应打招呼",
+        "author": "仪式趣生活",
+        "url": "https://zhuanlan.zhihu.com/p/491970367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0
+      },
+      {
+        "text": "告别通常是来宾离去之际，出于礼貌陪着对方一同行走一段路程，或特意前往来宾启程返回之处与之告别，并看着对方离去",
+        "author": "仪式趣生活",
+        "url": "https://zhuanlan.zhihu.com/p/491970367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0
+      },
+      {
+        "text": "有人习惯说byebye是因为发音简单，但长辈可能不爱听、更爱说「再见」；它就是个礼貌用语，不用想太多",
+        "author": "小隐书虫",
+        "url": "https://www.zhihu.com/question/614852021/answer/3153192362?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0
+      }
+    ],
+    "debates": [
+      {
+        "title": "再见与拜拜的区别",
+        "stance_a": "语种不同：再见是汉语、中国传统道别话语，拜拜是英语byebye的译音、外来语；场合不同：再见用于严肃庄重的正规场合、生意伙伴间的礼貌用语，拜拜更口语化、用于关系较好的朋友间较随意的场合；含义不同",
+        "stance_b": "",
+        "url": "https://www.zhihu.com/question/442381919/answer/1723174855?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "中国人的告别话语从「再见」变成「拜拜」的动因",
+        "stance_a": "对于不好的事，越直接描述的语言越口语化、情绪越弱，越委婉的语言越正式、情绪越强；人们越因这件不好的事悲伤，就越不愿直白表述",
+        "stance_b": "",
+        "url": "https://www.zhihu.com/question/656823894/answer/1961553610736371536?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "非基督教背景的人使用含宗教意味的bye-bye是否妥当",
+        "stance_a": "bye-bye缩略于goodbye，本义是「上帝与你同在」，非基督教的中国人在不知其义的情况下跟着说，是否妥当存疑；这类词与沙发、老虎窗、咖啡、long time no see一样属于互相舶来",
+        "stance_b": "",
+        "url": "https://www.zhihu.com/question/656823894/answer/3513311238?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "「拜年」与「跟年说拜拜」的区分",
+        "stance_a": "拜年（bài）和拜拜（bái）都有「拜」字，但声调不同、含义完全不同；从「拜」字的古代写法和本意解读可明白拜年中拜的意思",
+        "stance_b": "",
+        "url": "https://www.zhihu.com/question/511353411/answer/2322517142?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "bye",
+        "note": "发音英式与美式均为[baɪ]，既可用作感叹词表示「再见」，也可用作名词指代「轮空」或「次要的东西」；bye缩略于goodbye，本义为上帝与你同在",
+        "url": "http://www.chinasuyue.com/6D1edf5Da749.html"
+      },
+      {
+        "lang": "en",
+        "term": "bye-bye / byebye",
+        "note": "两种书写形式略有不同但传达的意思相同；bye-bye是go的缩略；属于英语常用完全重复叠词，意为「再见」",
+        "url": "http://www.chinasuyue.com/2C008c1953F4.html"
+      }
+    ],
+    "sources": [
+      {
+        "title": "从什么时候开始,中国人的告别话语从“再见”逐渐变成了“拜拜(ByeBye)”? - 知乎",
+        "url": "https://www.zhihu.com/question/656823894/answer/1961553610736371536?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 34,
+        "author": ""
+      },
+      {
+        "title": "从什么时候开始,中国人的告别话语从“再见”逐渐变成了“拜拜(ByeBye)”? - 知乎",
+        "url": "https://www.zhihu.com/question/656823894/answer/3513311238?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 18,
+        "author": "诗有秀财"
+      },
+      {
+        "title": "怎么简洁让孩子区别「拜年」与「跟年说拜拜」的意思? - 知乎",
+        "url": "https://www.zhihu.com/question/511353411/answer/2322517142?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 17,
+        "author": ""
+      },
+      {
+        "title": "你会几种英文道别?goodbye? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/75984512?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 13,
+        "author": "米拉外教"
+      },
+      {
+        "title": "近期瞎翻译系列(十二) - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/2096375123645298630?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 10,
+        "author": "勝爲士"
+      },
+      {
+        "title": "汉语里面有很多的叠词,英语里面有没有类似的叠词? - 知乎",
+        "url": "https://www.zhihu.com/question/56603932/answer/2073101809258911613?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 7,
+        "author": "英语猫"
+      },
+      {
+        "title": "“BYEBYE(拜拜)”是如何从陌生的英语环境归化为汉语日常用语的? - 知乎",
+        "url": "https://www.zhihu.com/question/310585825/answer/586089744?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "CCG"
+      },
+      {
+        "title": "再见和拜拜有啥区别? - 知乎",
+        "url": "https://www.zhihu.com/question/442381919/answer/1723174855?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 5,
+        "author": ""
+      },
+      {
+        "title": "“再见”别总说“bye bye”!显得你呆板又幼稚 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/69790321?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "爱秀英语"
+      },
+      {
+        "title": "除了“hi\", \"bye\" 还有什么见面用语和注意事项? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/75181488?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "YepSam山姆"
+      },
+      {
+        "title": "沟通礼仪中的告别礼仪 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/491970367?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "仪式趣生活"
+      },
+      {
+        "title": "再见是“约定”还是“告别”? - 知乎",
+        "url": "https://www.zhihu.com/question/614852021/answer/3153192362?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "小隐书虫"
+      },
+      {
+        "title": "bye and bye bye的用法小结 _bye的用法_四川红网",
+        "url": "http://m.sichuanhong.com/content/202511/3820811.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "2024年流行词汇,告别时刻的英文表达‘拜拜’详解-净水哥",
+        "url": "http://www.chinasuyue.com/6D1edf5Da749.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "英语口语中bye-bye与byebye的区别与用法解析-净水哥",
+        "url": "http://www.chinasuyue.com/2C008c1953F4.html",
+        "vote": 0,
+        "author": ""
+      }
+    ],
+    "category": "general",
+    "block_labels": {
+      "regions": {
+        "label": "不同说法与称呼",
+        "icon": "🏷️"
+      },
+      "varieties": {
+        "label": "相近或易混的事物",
+        "icon": "🔀"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 9,
+    "cached": false,
+    "warnings": [
+      "候选解析失败：无法从直答回复中解析出 JSON"
+    ],
+    "elapsed_sec": 21.75,
+    "generated_at": "2026-11-15T04:51:20+00:00"
+  }
+}
