@@ -1,0 +1,116 @@
+{
+  "query": "上海一家餐厅，我上小学时去的，松鼠桂鱼和酒酿汤圆都很好吃也很有名，店名想不起来了",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "老上海餐厅",
+      "also_called": [
+        "七重天老上海餐厅"
+      ],
+      "family": "本帮菜餐馆",
+      "confidence": 0.4175,
+      "model_confidence": 0.25,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 13217,
+      "top_url": "https://www.zhihu.com/question/46703898/answer/108689779?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "而除了Misgurnus anguillicaudatus——真泥鳅这种泥鳅外，我们还经常见到Pramisgurnus dabruanus——大鳞副泥鳅，以及这几年在国内市场出现的一种“台湾浮鳅”（就喜欢在水体的上层游动而不是趴在水底的泥巴里），从口感上说，这几种泥鳅差别不大，如果非要区别的话，那就是：台湾泥鳅个头大许多，真泥鳅的尾巴和身子相接处的上方有一个明显的黑色斑点，大鳞副泥鳅的鳞片比真泥鳅大一些。\n真泥鳅尾巴上有一个明显的黑点\n泥鳅之所以被称为泥鳅，是因为它作为一种杂食动物，有时会钻进水底浅泥里觅食，人们根",
+      "author": "流浪自然",
+      "reason": "上海本帮老字号餐厅，推荐菜同时含松鼠桂鱼和酒酿汤圆/酒酿圆子，两道菜均点名。"
+    },
+    {
+      "name": "酒酿圆子",
+      "also_called": [],
+      "family": "甜品",
+      "confidence": 0.3357,
+      "model_confidence": 0.5,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 38,
+      "top_url": "https://www.zhihu.com/question/638742146/answer/1930834125796938599?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "10、粢饭团。有粢饭糕，还有粢饭团，就好像小笼馒头和生煎的区别是一个蒸熟的一个油煎的，粢饭糕是油煎的，但粢饭团本身则与油煎毫无关系，首先它是用糯米饭做的，即先做一锅糯米饭，然后再抓出一团糯米饭开始包裹一根油条。粢饭油条，其伴侣当时主要是豆浆。不少上班族每天早晨上班前，会去早点摊买一个粢饭油条和一杯豆浆，然后匆匆去公交车站。好吧，我承认，我也不喜欢，嗯……小时候好像是吃过一回，大失所望，搞不懂为什么那么多人喜欢把它当早点？还不如吃一碗泡饭伴酱菜呢。\n…………\n好像就这些了，别的强硬想出来，也未必是上海人常吃的。\n而上",
+      "author": "天淞子",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    },
+    {
+      "name": "松鹤楼",
+      "also_called": [
+        "苏州松鹤楼",
+        "松鹤楼上海分店"
+      ],
+      "family": "苏帮菜老字号餐馆",
+      "confidence": 0.2833,
+      "model_confidence": 0.35,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 42,
+      "top_url": "https://zhuanlan.zhihu.com/p/1994705301493023375?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "莲子、名茶、红枣入鸭膛，外烤内煮，酸碱平衡，凉了也不腥；\n“芥末鸭掌”更是绝，鸭掌筋道弹牙，黄芥末辛辣直窜脑门，配上黄瓜片清爽解腻，老北京人直咂摸嘴：“这味儿，够冲够地道！”\n王宝和酒家（上海）\n坐落在上海，是乾隆九年（1744年）诞生的“酒祖宗、蟹大王”，掐指一算，这老字号都282岁啦！\n清朝那会儿，绍兴王桂臣开了“宝裕酒店”，\n他儿子王仁山更闯劲足，直接把作坊搬到上海咸瓜街，边卖黄酒边搭送茴香豆、醉蟹下酒。\n后来兄弟分家拆成“王宝和”“王裕和”，南京路、福州路两头跑，愣是闯出“蟹宴”名堂，\n当年胡问遂题“不醉无",
+      "author": "风烟食录",
+      "reason": "苏帮菜老字号，松鼠鳜鱼是镇店首席名肴，且有上海分店，符合'上海+松鼠桂鱼出名'。"
+    },
+    {
+      "name": "松鼠桂鱼",
+      "also_called": [],
+      "family": "菜肴",
+      "confidence": 0.2565,
+      "model_confidence": 0.5,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 79,
+      "top_url": "https://zhuanlan.zhihu.com/p/81454708?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "西湖醋鱼也称为叔嫂传珍，是浙江杭州一道传统地方风味名菜。据传在宋朝，叔嫂二人为兄、为夫报仇屡遭阻拦而体会到生活酸甜之味，创出的这道菜。\n这道菜的做法看似简单，但烹饪时对火候的要求很严格，仅能用三四分钟烧得恰到好处。烧好的鱼细腻滑嫩，酸甜而不腻，味道鲜美，带有蟹味，真让人食指大动。\n龙井虾仁因选用清明节前后的龙井茶配以虾仁制作而得名，是一道具有浓厚地方风味的杭帮菜。\n龙井虾仁在1956年就已名列杭州名菜；1972年美国总统尼克松访华时，周恩来总理在杭州设宴招待，菜单上就有此菜。\n“龙井虾仁”中虾仁玉白，色如翡翠如玉，",
+      "author": "星厨餐帮",
+      "reason": "来自知乎社区对该描述的真实讨论"
+    }
+  ],
+  "clarify": {
+    "question": "回忆里的那顿饭，更像是在雕梁画栋的老字号大堂里吃的，还是街边家常小馆的圆桌旁吃的？",
+    "options": [
+      "气派的老字号大堂",
+      "街边家常小馆"
+    ],
+    "source": "model"
+  },
+  "card": {
+    "name": "",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [],
+    "category": "general",
+    "block_labels": {
+      "regions": {
+        "label": "不同说法与称呼",
+        "icon": "🏷️"
+      },
+      "varieties": {
+        "label": "相近或易混的事物",
+        "icon": "🔀"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 7,
+    "cached": false,
+    "warnings": [],
+    "need_clarify": true,
+    "elapsed_sec": 11.49,
+    "generated_at": "2026-11-15T05:02:36+00:00"
+  }
+}
