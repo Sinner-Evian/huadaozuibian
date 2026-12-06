@@ -1,0 +1,229 @@
+{
+  "query": "w\n想起来一家上海餐厅，具体是哪记不住了，就是当时他上小学然后去那家松鼠桂鱼和酒酿汤圆都很好吃也很有名那家，想不起来了",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "老正兴菜馆",
+      "also_called": [
+        "老正兴",
+        "同治老正兴馆"
+      ],
+      "family": "本帮菜餐厅",
+      "confidence": 0.637,
+      "model_confidence": 0.42,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 171,
+      "top_url": "https://www.zhihu.com/question/2010624463411093842/answer/2011019317261640634?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在上海以松鼠桂鱼为例\n小饭店基本没有低于130的\n大饭店类似老正兴，绿杨邨也就180左右\n所以基本上很难出现题主说的翻三倍的情况\n但就味道来说，差了一级\n小饭店最多给个B－，大饭店的下限是B+",
+      "author": "菠萝菠萝蜜",
+      "reason": "创建于1862年的中华老字号本帮菜馆，福州路店有松鼠桂鱼、酒酿圆子，符合老字号与童年家庭聚餐记忆。"
+    },
+    {
+      "name": "虹桥人家",
+      "also_called": [],
+      "family": "本帮菜餐厅",
+      "confidence": 0.511,
+      "model_confidence": 0.06,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 171,
+      "top_url": "https://www.zhihu.com/question/2010624463411093842/answer/2011019317261640634?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在上海以松鼠桂鱼为例\n小饭店基本没有低于130的\n大饭店类似老正兴，绿杨邨也就180左右\n所以基本上很难出现题主说的翻三倍的情况\n但就味道来说，差了一级\n小饭店最多给个B－，大饭店的下限是B+",
+      "author": "菠萝菠萝蜜",
+      "reason": "用户在上文中曾提到，可作为被记住的上海本帮餐馆候选。"
+    },
+    {
+      "name": "成事园酒家",
+      "also_called": [],
+      "family": "本帮菜餐厅",
+      "confidence": 0.4555,
+      "model_confidence": 0.13,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 171,
+      "top_url": "https://www.zhihu.com/question/2010624463411093842/answer/2011019317261640634?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在上海以松鼠桂鱼为例\n小饭店基本没有低于130的\n大饭店类似老正兴，绿杨邨也就180左右\n所以基本上很难出现题主说的翻三倍的情况\n但就味道来说，差了一级\n小饭店最多给个B－，大饭店的下限是B+",
+      "author": "菠萝菠萝蜜",
+      "reason": "用户在上文中曾指向此名，可作为待验证的老牌本帮餐馆候选。"
+    },
+    {
+      "name": "上海老饭店",
+      "also_called": [
+        "荣顺馆",
+        "老荣顺馆"
+      ],
+      "family": "本帮菜餐厅",
+      "confidence": 0.3757,
+      "model_confidence": 0.35,
+      "feature_hit": 0.6,
+      "hits": 5,
+      "top_vote": 9,
+      "top_url": "https://www.zhihu.com/question/1937317832972014159/answer/2021270126163403632?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "太原有一家正宗的上海百年老字号，就叫太原上海饭店，而且在太原本地属于高档饭店\n太原上海饭店前身为1926年安徽绩溪邵氏家族在上海开的一家徽菜 馆,原名\"鸿运楼\"。\n1955年\"鸿运楼\"酒家成为上海市商业系统首批公私合营的企业。1956年，为支援内地建设，鸿运楼全套厨具及38名员工迁至太原钟楼街，更名为“上海饭店”，成为太原最高级的餐馆之一。‌‌‌\n来到太原后，上海饭店以传统上海本帮菜和淮扬菜为基础，同时为适应太原本地口味进行了创新，‌主打“浓油赤酱”、风味清鲜、甜咸适中的海派风味‌。\n‌‌‌经典招牌菜‌包括‌红烧肉",
+      "author": "来自L77奥特战士",
+      "reason": "1875年创建的本帮菜发源地老字号，豫园店招牌菜明确包含松鼠桂鱼，是上海怀旧聚餐的典型选择。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "老正兴菜馆",
+    "aliases": [
+      "老正兴"
+    ],
+    "regions": [
+      {
+        "region": "上海",
+        "word": "上海的老字号叫老正兴",
+        "url": "https://www.kuaibo88.com/a/126948e.html"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "上海老饭店",
+        "trait": "本帮菜两大扛把子之一，与老正兴争本帮菜正统",
+        "best_for": "本帮菜",
+        "url": "https://www.zhihu.com/question/327003496/answer/746136904?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "德兴馆",
+        "trait": "本帮菜馆，首任厨师长李林根为三林人",
+        "best_for": "本帮菜",
+        "url": "https://www.zhihu.com/question/454442597/answer/1923154688213259969?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "insider": [
+      {
+        "text": "老正兴与上海老饭店为本帮菜两大扛把子，长期争论本帮菜正统，各擅胜场",
+        "author": "杨文理",
+        "url": "https://www.zhihu.com/question/327003496/answer/746136904?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 180
+      },
+      {
+        "text": "老正兴清代起源于上海，约创建于同治年间；三十年代南京夫子庙一带有三家打“老正兴”字号的餐馆，现存“老正兴”为其中之一",
+        "author": "",
+        "url": "https://www.kuaibo88.com/a/126948e.html",
+        "vote": 0
+      }
+    ],
+    "debates": [
+      {
+        "title": "本帮菜正统之争",
+        "stance_a": "上海老饭店",
+        "stance_b": "老正兴",
+        "url": "https://www.zhihu.com/question/327003496/answer/746136904?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "title": "大饭店菜品味道是否配得上价格",
+        "stance_a": "大饭店下限是B+，味道比小饭店高一级",
+        "stance_b": "大饭店下限没那么高，松鹤楼松鼠桂鱼又贵又不好吃且疑似预制菜",
+        "url": "https://www.zhihu.com/question/2010624463411093842/answer/2011019317261640634?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [],
+    "sources": [
+      {
+        "title": "上海菜为啥又叫本帮菜? - 知乎",
+        "url": "https://www.zhihu.com/question/454442597/answer/1923154688213259969?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 991,
+        "author": "大大水手"
+      },
+      {
+        "title": "最具特色的南京美食攻略合集,正宗本地人倾力整理推荐! - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/635582994?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 442,
+        "author": "孔晨星"
+      },
+      {
+        "title": "上海有哪些地道的本帮菜馆? - 知乎",
+        "url": "https://www.zhihu.com/question/327003496/answer/746136904?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 180,
+        "author": "杨文理"
+      },
+      {
+        "title": "同样一道炒菜,马路边小饭馆卖30元,大饭店卖100元,有什么区别? - 知乎",
+        "url": "https://www.zhihu.com/question/2010624463411093842/answer/2011019317261640634?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 171,
+        "author": "菠萝菠萝蜜"
+      },
+      {
+        "title": "10个屹立不倒的“老字号”饭店,东来顺,莲香楼上榜,真是金字招牌 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/715208120?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 12,
+        "author": "市井觅食记"
+      },
+      {
+        "title": "上海本帮菜都有哪些? - 知乎",
+        "url": "https://www.zhihu.com/question/315932751/answer/56323249777?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 8,
+        "author": "天风海雨踏莎行"
+      },
+      {
+        "title": "去来德兴馆 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/1992988645762823731?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 8,
+        "author": "有有"
+      },
+      {
+        "title": "【记忆】上海老字号中餐馆往事,哪个是你最怀念的味道? - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/371966879?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "漫推君"
+      },
+      {
+        "title": "上海十大人气餐馆 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/615465978?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "游子吟"
+      },
+      {
+        "title": "上海老正兴菜馆菜单,上海的老字号什么正兴? - 快播百科",
+        "url": "https://www.kuaibo88.com/a/126948e.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "常见的公共场合警示语英文翻译 - 范文118",
+        "url": "https://www.fanwen118.com/info_38/fw_5165375.html",
+        "vote": 0,
+        "author": ""
+      },
+      {
+        "title": "🎉✨Exploring Huangpu District, Shanghai: A Gourmet's First-Time Guide✨🎉 - 鹿线图",
+        "url": "https://www.aiyoutravel.com/article/detail/1886706425066106880",
+        "vote": 0,
+        "author": "小鹿"
+      }
+    ],
+    "category": "general",
+    "block_labels": {
+      "regions": {
+        "label": "不同说法与称呼",
+        "icon": "🏷️"
+      },
+      "varieties": {
+        "label": "相近或易混的事物",
+        "icon": "🔀"
+      },
+      "insider": {
+        "label": "内行才知道的事",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 18.26,
+    "generated_at": "2026-11-15T05:56:37+00:00"
+  }
+}
