@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>话到嘴边 · 说不清名字，也该得到一个像样的答案</title>
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 32 32&quot;&gt;&lt;rect width=&quot;32&quot; height=&quot;32&quot; rx=&quot;8&quot; fill=&quot;%230066FF&quot;/&gt;&lt;path d=&quot;M9 10h14a2 2 0 012 2v8a2 2 0 01-2 2h-8l-5 4v-4H9a2 2 0 01-2-2v-8a2 2 0 012-2z&quot; fill=&quot;%23fff&quot;/&gt;&lt;/svg&gt;">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<!-- 顶部进度条：渐进渲染的进度播报 -->
+<div id="progress-bar" class="progress-bar" hidden>
+  <div class="progress-fill" id="progress-fill"></div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <div class="brand">
+      <span class="brand-mark">话到嘴边</span>
+      <span class="brand-sub">Tip of the Tongue</span>
+    </div>
+    <div class="head-right">
+      <a class="nav-about" href="/about">作品说明</a>
+      <span id="auth-dot" class="dot" title="凭证状态"></span>
+      <select id="lang" class="lang-select" aria-label="回答语种">
+        <option value="zh">中文</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 多问题：前面几个问题的结果依次堆在这里 -->
+  <div id="stack"></div>
+
+  <!-- ───────── S1 输入 ───────── -->
+  <section id="screen-input" class="screen">
+    <h1 class="hero-title">说不清名字，也该得到一个像样的答案。</h1>
+    <p class="hero-sub">用大白话描述你想不起名字的东西，每条结论都挂着知乎原文。</p>
+
+    <div class="input-card">
+      <textarea id="query" rows="4" spellcheck="false"
+        placeholder="冬天东北街头卖的，橘色，皮坑坑洼洼，烤着吃，有的干有的稀"></textarea>
+      <div class="input-foot">
+        <div class="examples" id="examples"></div>
+        <button id="btn-ask" class="btn-primary">找找看</button>
+      </div>
+    </div>
+    <p class="hint">提示：说得越具体越准，颜色、形状、场景、年代、口感都有用。</p>
+    <p id="multi-warn" class="multi-warn"></p>
+  </section>
+
+  <!-- ───────── 进度播报 ───────── -->
+  <section id="stage-box" class="stage-box" hidden>
+    <span class="spinner" aria-hidden="true"></span>
+    <span id="stage-text">正在生成候选</span>
+  </section>
+
+  <!-- ───────── S2 候选 ───────── -->
+  <section id="screen-cands" class="screen" hidden>
+    <h2 class="sec-title">可能是这些</h2>
+    <p class="sec-sub">按「模型判断 + 知乎热度 + 特征吻合」三项综合排序</p>
+    <div id="cand-list" class="cand-list"></div>
+    <div class="swap-row">
+      <button id="btn-swap" class="btn-swap">↻ 换一换<small>都不是？换一批看看</small></button>
+    </div>
+  </section>
+
+  <!-- ───────── S3 追问 ───────── -->
+  <section id="screen-clarify" class="screen clarify-box" hidden>
+    <div class="clarify-tag">还差一步</div>
+    <h2 id="clarify-q" class="clarify-q"></h2>
+    <div id="clarify-opts" class="clarify-opts"></div>
+    <button id="btn-none" class="btn-none">都不是，我自己挑 ↑</button>
+  </section>
+
+  <!-- ───────── S4 知识卡 ───────── -->
+  <section id="screen-card" class="screen" hidden>
+    <div class="card-head">
+      <div>
+        <h2 id="card-name" class="card-name"></h2>
+        <div id="card-aliases" class="card-aliases"></div>
+      </div>
+      <button id="btn-restart" class="btn-ghost">再找一个</button>
+    </div>
+    <div id="blocks" class="blocks"></div>
+    <section class="sources-box">
+      <h3 class="block-title"><span class="ico">🔗</span>全部出处</h3>
+      <ol id="source-list" class="source-list"></ol>
+    </section>
+    <div id="card-meta" class="card-meta"></div>
+    <div id="next-actions" class="next-actions" hidden>
+      <div class="next-title">接下来可以做什么</div>
+      <div id="next-actions-list" class="next-actions-list"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    知乎黑客松 S3 · 湾区共创季 ｜ 赛道一 AI × 知识与探索 ·
+    事实均来自知乎开放平台检索结果，AI 只做归纳与排序
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
