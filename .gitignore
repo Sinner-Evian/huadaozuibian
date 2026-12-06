@@ -1,0 +1,28 @@
+# 密钥与凭据 —— 绝不进仓库
+.env
+.env.*
+*.secret
+secrets.json
+
+# 运行时缓存
+data/cache/
+data/_*.json
+data/_*.err
+data/_*.log
+static/_*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 验收产物（截图体积大，按需保留）
+.playwright-mcp/
+qa/*.png
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
