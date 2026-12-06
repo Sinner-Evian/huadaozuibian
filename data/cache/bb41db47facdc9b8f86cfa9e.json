@@ -1,0 +1,122 @@
+{
+  "query": "小学的时候经常喜欢一款钢笔同学也经也也在用然后那个钢笔挺贵的然后当时同学送我的是蓝色的挺有质感的不像国产的那个英雄特别破然后他那个寂寞的方式应该是吸墨水儿不像国产那就是墨墨囊之类的那个钢笔品牌叫啥来着",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "派克",
+      "also_called": [
+        "Parker"
+      ],
+      "family": "欧美钢笔",
+      "confidence": 0.452,
+      "model_confidence": 0.12,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 49,
+      "top_url": "https://www.zhihu.com/question/54909953/answer/2131554740?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "而且在要求繁琐，定价溢出的JK中间，这条平价格裙可以说是宝藏。学生党买这条格裙都不会感觉到有压力。\n裙子的颜色是中规中矩的紫色，线条和外形都锋利而挺拔，穿上去效果特别好。\n紫色相对于蓝色的格裙来说，少了一些校供的感觉，更加日常。可以搭配许多衣服来穿。\n裙子褶皱十分平整，穿起来也不会炸褶，边缘十分锋利，拍照的时候很有型。\n最最重要的是这个紫色真的太显腿白了，穿上之后黄皮女孩一秒变成冷白皮。\n冬天的时候里面配上光腿神器也不会显得很鼓，搭配漂亮的毛衣小外套更加有型。\n而且这家店的盒子包装太少女心了。外表是穆夏风，华丽不失",
+      "author": "",
+      "reason": "知名高档钢笔品牌，有蓝色款和墨胆/吸墨设计，但小学阶段同学赠送并日常使用的可能性相对较低"
+    },
+    {
+      "name": "凌美",
+      "also_called": [
+        "LAMY",
+        "凌美钢笔"
+      ],
+      "family": "德国钢笔",
+      "confidence": 0.4149,
+      "model_confidence": 0.32,
+      "feature_hit": 0.4,
+      "hits": 5,
+      "top_vote": 28,
+      "top_url": "https://zhuanlan.zhihu.com/p/517243295?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "狩猎者钢笔 迎新红色礼盒\n这款红色的迎新礼盒搭配的的是红色的钢笔，非常适合送给女性使用，笔尖的材质是精钢的，耐磨、抗腐蚀、韧性好，最大优点就是经久耐用，笔身材质是ABS的，手感十分轻盈，搭配三角形立体设计，在写字的时候握感舒适、不会感到累、重。\n狩猎者钢笔 金属小礼盒 \n这款钢笔采用的金属小礼盒，金属礼盒设计的越简约，越能显示出高端，所以并没有向上一款一样附送墨水，笔身材质同样是ABS，精钢镀铬的笔尖，带有宽大的笔夹设计，方便随身携带，三角形的立体握笔设计还能纠正握笔姿势。\n狩猎者Safari钢笔  邂逅礼盒\n这款",
+      "author": "淼淼",
+      "reason": "德国品牌、价格偏高、有蓝色款、用墨胆/吸墨器，符合“贵、非英雄、非墨囊即吸墨”的描述，是同学间较少见的高档选择"
+    },
+    {
+      "name": "百乐",
+      "also_called": [
+        "Pilot",
+        "百乐钢笔"
+      ],
+      "family": "日本钢笔",
+      "confidence": 0.3917,
+      "model_confidence": 0.22,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 46,
+      "top_url": "https://zhuanlan.zhihu.com/p/672106465?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "6.3、丸善日本桥限定款：\n链接如下。“第4回 Elabo 蓝色&Slivern 虎”原型为Elabo第四代。\n6.4、冈本屋限定款-老铺纯文具店创业110周年纪念【铃音~ Rinne ~】：\n设计原型：Elabo第三代\n发售时间：2021年12月20日（12月11日21:00 网上限定先行预约销售；12月18、19日Tono & Lims主办的活动A space walk inTOKYO先行贩售；12月20日在店面、网上商店开始一般销售）\n笔尖分类：SEF、SF、SM、SB\n售价：38500日元（含税）\n官方介绍",
+      "author": "",
+      "reason": "日本品牌，用墨胆/吸墨器，中高端价位，学生群体有使用，但蓝色质感款不如前两者指向性强"
+    },
+    {
+      "name": "施耐德",
+      "also_called": [
+        "Schneider",
+        "施耐德钢笔"
+      ],
+      "family": "德国钢笔",
+      "confidence": 0.2851,
+      "model_confidence": 0.28,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 21,
+      "top_url": "https://www.zhihu.com/question/613326140/answer/2069156208771178986?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "现在不少品牌入局剃须刀赛道，虽说知名度高，但缺乏技术调校，我们要规避营销噱头偏重的品牌，不是销量好，名气响就是好品牌，面对智能化，功能化的产品要保持理性，那些靠功能叠加的产品会削弱核心性能，易出现卡须，剃不洁净的情况。\n综合所述，我们结合剃须体验，官方参数，品牌表现等维度，将2026年主流十大品牌分为三大阵营：\n注：市面上没有唯一权威的 “十大品牌” 榜单，不同机构参考电商销量、专业测评、媒体排行，得到的排行会有较大区别。下面整合国际经典品牌市场地位，以及国内实测表现较好的品牌信息，仅供参考。\n一、国际公认主流品质",
+      "author": "海的那边",
+      "reason": "德国进口品牌，主打可替换墨胆设计，价位高于英雄，文具店和同学间常见，蓝色款普遍"
+    }
+  ],
+  "clarify": {
+    "question": "那支笔的笔身摸起来是光滑的金属感，还是偏磨砂塑料的手感？",
+    "options": [
+      "光滑冰凉的金属感",
+      "磨砂或光面的塑料手感"
+    ],
+    "source": "model"
+  },
+  "card": {
+    "name": "",
+    "aliases": [],
+    "regions": [],
+    "varieties": [],
+    "insider": [],
+    "debates": [],
+    "crosslang": [],
+    "sources": [],
+    "category": "object",
+    "block_labels": {
+      "regions": {
+        "label": "各地怎么叫",
+        "icon": "🗺️"
+      },
+      "varieties": {
+        "label": "有哪些种类",
+        "icon": "🔧"
+      },
+      "insider": {
+        "label": "用起来的门道",
+        "icon": "💡"
+      },
+      "debates": {
+        "label": "大家在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "换种语言怎么说",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 7,
+    "cached": false,
+    "warnings": [],
+    "need_clarify": true,
+    "elapsed_sec": 10.95,
+    "generated_at": "2026-11-15T06:30:46+00:00"
+  }
+}
