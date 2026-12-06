@@ -1,0 +1,311 @@
+{
+  "query": "有一首歌我忘了，英文歌，调是那种一开始是一段静止，然后是一段平调然后是二声上扬调，是啥歌，挺经典的",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "ScarboroughFair",
+      "also_called": [
+        "斯卡布罗集市",
+        "毕业生之歌"
+      ],
+      "family": "民谣",
+      "confidence": 0.442,
+      "model_confidence": 0.32,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 354,
+      "top_url": "https://www.zhihu.com/question/266861086/answer/316254108?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "Scarborough Fair，很多年前，年少，听到它，就生发出了这种感慨，心里叫着，天哪，天哪，天哪！\n这首歌，年代久远，有很多版本，莎拉布莱曼有唱，留言还有朋友说有中文版，也去找了出来。我个人最爱这一版。关于它的背景介绍，我下边有再补充，有兴趣的朋友可以看下。几个版本以飨各位。\n旋律直触人心，歌词意境不俗。\n分享Simon & Garfunkel的单曲《Scarborough Fair / Canticle》:  music.163.com/song/1934... (来自@网易云音乐)\n~~~~~~~~~~",
+      "author": "荆棘",
+      "reason": "经典英文民谣，采用中世纪调式，起句先留白停顿、主调近乎平直，随后旋律明显上扬，许多版本前段接近无伴奏的清唱，符合“一开口没多久就上扬”且“挺经典”的描述。"
+    },
+    {
+      "name": "SilentNight",
+      "also_called": [
+        "平安夜"
+      ],
+      "family": "圣诞颂歌",
+      "confidence": 0.193,
+      "model_confidence": 0.24,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 41,
+      "top_url": "https://zhuanlan.zhihu.com/p/99186801?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "今天是平安夜，pianofanie为大家准备了两首改编版的《平安夜》钢琴曲。\n双音版：\n简化版：\n双音版乐谱：\n简化版乐谱：\n在弹奏这首曲子的时候，速度不宜过快，整首曲子要安静平稳。\n平安夜（Silent Night）即圣诞前夕，是摆设圣诞树的日子，通宵达旦地庆祝圣诞夜是一个幸福、祥和的夜晚，据说圣诞之夜，圣诞老人会悄悄地给孩子们准备礼物放在长筒袜里。\n全曲歌词如下：\n平安夜，圣善夜！\n万暗中，光华射，\n照着圣母也照着圣婴，\n多少慈祥也多少天真，\n静享天赐安眠，静享天赐安眠。\n平安夜，圣善夜！\n牧羊人，在旷野，\n忽",
+      "author": "pianofanie",
+      "reason": "段落间常有短暂停顿，句中“Holy”“Sleep in heavenly peace”等长音位由平转扬，起伏克制，是全球传唱度最高的经典英文歌之一。"
+    },
+    {
+      "name": "AuldLangSyne",
+      "also_called": [
+        "友谊地久天长"
+      ],
+      "family": "民谣",
+      "confidence": 0.1643,
+      "model_confidence": 0.13,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 55,
+      "top_url": "https://zhuanlan.zhihu.com/p/22673678?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "这是一首我们熟悉的不能再熟悉的曲子，音乐响起，几乎所有人都能随着旋律唱起来。\n也许是因为我们对它太熟悉了，以至于很少有人想要回溯一下这曲子的来源。身边的人问了一圈，十个人里至少有八个很淡然的回答我：\n“友谊地久天长？这不是一首苏联（俄罗斯）歌曲吗？”\n还真不是。\n虽然印象中我们没少用过这首曲子表达我们对中国人民的老朋友——特别是苏联老大哥的友谊，但这首歌的版权，却是属于苏格兰人的。\n苏格兰这地儿，在国人的脑海中存在感确实不高。风笛、方格裙、威士忌和蓝脸大叔，这似乎就是我们对于苏格兰全部的印象了。\n今天，我们在这个单",
+      "author": "解磊",
+      "reason": "乐句首字有停顿，乐句主体平缓推进，句末以级进上扬收尾，与“一段静止＋一段平调＋上扬”的走势接近，且传唱广泛。"
+    },
+    {
+      "name": "TheSoundofSilence",
+      "also_called": [
+        "寂静之声"
+      ],
+      "family": "民谣",
+      "confidence": 0.162,
+      "model_confidence": 0.21,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 12,
+      "top_url": "https://zhuanlan.zhihu.com/p/554128225?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "好久没有翻译英文歌词了，突然又反复地听到了这首，尝试自己翻译一下。\nThe sound of silence\n沉默的喧嚣\nSimon & Garfunkel\nHello darkness my old friend.\n你好 老友 幽冥君\nI’ve come to talk with U again.\n我又来找你谈谈心\nBecause a vision softly creeping.\n只缘一个愿景悄悄爬过\nLeft its seeds while I was sleeping.\n趁我熟睡种下梦\nAnd the vi",
+      "author": "生非异",
+      "reason": "人声起句前有明显静场，主歌音高平稳近于吟诵，进入副歌时音阶明显上抬，属于常被说“很经典”的英文老歌。"
+    }
+  ],
+  "clarify": null,
+  "card": {
+    "name": "ScarboroughFair",
+    "aliases": [
+      "Scarborough Fair",
+      "斯卡布罗集市",
+      "斯卡波罗集市",
+      "斯卡堡集市"
+    ],
+    "regions": [
+      {
+        "region": "电影《毕业生》",
+        "word": "作为该片插曲/主题曲之一出现",
+        "url": "https://www.zhihu.com/question/1898865686895388048/answer/1901913845045395668?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "电影歌曲分享场景",
+        "word": "被列为20世纪60年代美国大学生最喜欢的歌",
+        "url": "https://www.zhihu.com/question/1898865686895388048/answer/1901913845045395668?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "电视剧《猎场》",
+        "word": "剧中熊青春听的那首英文歌",
+        "url": "https://www.zhihu.com/question/545599540/answer/2595560033?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "音乐分享/推荐场景",
+        "word": "被作为值得分享的音乐作品推荐，称听到时为之深深震撼",
+        "url": "https://www.zhihu.com/question/346852660/answer/1191841052?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "Simon & Garfunkel 版",
+        "trait": "男声、有副歌，为电影《毕业生》而作",
+        "best_for": "电影《毕业生》相关场景",
+        "url": "https://www.zhihu.com/question/290746861/answer/2928728462?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "Sarah Brightman 版",
+        "trait": "女歌手演唱，空灵嗓音",
+        "best_for": "女声版本欣赏",
+        "url": "https://zhuanlan.zhihu.com/p/150727692?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "Gregorian 版",
+        "trait": "翻唱版本，令人感慨“还能这样唱”",
+        "best_for": "体验不同唱法",
+        "url": "https://www.zhihu.com/question/276620328/answer/388189099?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "华灯初上&Andy Blues 翻唱版",
+        "trait": "翻唱莎拉布莱曼经典，英文版",
+        "best_for": "怀旧民谣收听",
+        "url": "https://www.ahgghg.com/147004.html"
+      },
+      {
+        "name": "非鱼非我翻唱版",
+        "trait": "翻唱版本",
+        "best_for": "翻唱欣赏",
+        "url": "https://www.meipian.cn/53zjmyv8"
+      }
+    ],
+    "insider": [
+      {
+        "text": "歌曲原型来自 The Elfin Knight（查尔德民歌集第二号），最早见诸记载在英格兰1673年，Scarborough Fair 歌名版本见于十九世纪",
+        "author": "风清",
+        "url": "https://www.zhihu.com/question/21543200/answer/67478075?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 133
+      },
+      {
+        "text": "原是一首17世纪的苏格兰民间谜歌（riddle song），作者不详，传唱中曲调改变很多",
+        "author": "Momo",
+        "url": "https://www.zhihu.com/question/41012780/answer/1232121961?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 115
+      },
+      {
+        "text": "英国民歌手马汀·卡西（Martin Carthy）在原歌基础上加入再创造，尤其是优美的吉它伴奏",
+        "author": "Momo",
+        "url": "https://www.zhihu.com/question/41012780/answer/1232121961?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 115
+      },
+      {
+        "text": "西蒙与加芬克尔为电影《毕业生》所创作的版本主要使用了“原版”中“Parsley, Sage, Rosemary and Thyme”这一小部分",
+        "author": "风鸟",
+        "url": "https://zhuanlan.zhihu.com/p/50218422?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 73
+      },
+      {
+        "text": "该版本当年曾超过披头士白色专辑，登上1968年畅销歌曲排行榜榜首",
+        "author": "风鸟",
+        "url": "https://zhuanlan.zhihu.com/p/50218422?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 73
+      },
+      {
+        "text": "歌词故事讲矮骑士与姑娘调侃，答应娶她但要求她做到一系列不可能做到的事",
+        "author": "风清",
+        "url": "https://www.zhihu.com/question/21543200/answer/67478075?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 133
+      }
+    ],
+    "debates": [
+      {
+        "title": "译法之争",
+        "stance_a": "诗经体翻译被部分人视为才女之作",
+        "stance_b": "有评论认为诗经体翻译太扯",
+        "url": "https://www.zhihu.com/question/290746861/answer/2928728462?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "crosslang": [
+      {
+        "lang": "en",
+        "term": "Scarborough Fair",
+        "note": "英文名，亦译作斯卡布罗集市、斯卡波罗集市、斯卡堡集市",
+        "url": "https://www.zhihu.com/question/545599540/answer/2595560033?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "sources": [
+      {
+        "title": "如何评价《斯卡布罗集市》(Scarborough Fair)? - 知乎",
+        "url": "https://www.zhihu.com/question/290746861/answer/1925570710098649576?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 718,
+        "author": "哈皮希尔"
+      },
+      {
+        "title": "你听到哪首歌时,心中曾感叹:「这世界怎么会有这么好听的歌」? - 知乎",
+        "url": "https://www.zhihu.com/question/266861086/answer/316254108?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 354,
+        "author": "荆棘"
+      },
+      {
+        "title": "Scarborough Fair (斯卡布罗集市)这首歌曲在描述一个什么样的故事? - 知乎",
+        "url": "https://www.zhihu.com/question/21543200/answer/67478075?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 133,
+        "author": "风清"
+      },
+      {
+        "title": "有哪些简单又好听的口琴曲? - 知乎",
+        "url": "https://www.zhihu.com/question/41012780/answer/1232121961?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 115,
+        "author": "Momo"
+      },
+      {
+        "title": "如何评价《斯卡布罗集市》(Scarborough Fair)? - 知乎",
+        "url": "https://www.zhihu.com/question/290746861/answer/2928728462?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 92,
+        "author": "彭求实"
+      },
+      {
+        "title": "Scarborough Fair(斯卡布罗集市)的歌词翻译三种 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/50218422?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 73,
+        "author": "风鸟"
+      },
+      {
+        "title": "有没有什么歌曲让你感慨「还有这种唱法!」? - 知乎",
+        "url": "https://www.zhihu.com/question/276620328/answer/388189099?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 13,
+        "author": "小霸王"
+      },
+      {
+        "title": "有什么好听的音乐值得分享? - 知乎",
+        "url": "https://www.zhihu.com/question/346852660/answer/1191841052?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 9,
+        "author": "Y星星"
+      },
+      {
+        "title": "斯卡布罗集市/Scarborough Fair - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/150727692?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": "雪崩了 雪花有责"
+      },
+      {
+        "title": "大家有喜欢的电影歌曲分享一下? - 知乎",
+        "url": "https://www.zhihu.com/question/1898865686895388048/answer/1901913845045395668?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": "快乐人生"
+      },
+      {
+        "title": "有哪些直击心灵的外语歌曲? - 知乎",
+        "url": "https://www.zhihu.com/question/545599540/answer/2595560033?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 4,
+        "author": "江东"
+      },
+      {
+        "title": "谁能給我推荐一些外国老歌? - 知乎",
+        "url": "https://www.zhihu.com/question/6216212046/answer/50056195162?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 2,
+        "author": "Danke Ihnen"
+      },
+      {
+        "title": "斯卡布罗集市(英文版) (cover: 莎拉布莱曼)-华灯初上&Andy Blues – 鸿菇网络",
+        "url": "https://www.ahgghg.com/147004.html",
+        "vote": 0,
+        "author": "鸿菇网络"
+      },
+      {
+        "title": "翻唱《斯卡布罗集市》",
+        "url": "https://www.meipian.cn/53zjmyv8",
+        "vote": 0,
+        "author": "快乐采编"
+      },
+      {
+        "title": "英文歌曲集市原唱? 英文歌曲阿波罗的集市词曲?_伊秀娱乐网|yxlady.com",
+        "url": "https://ent.yxlady.com/202408/1709517.shtml",
+        "vote": 0,
+        "author": "伊秀娱乐网"
+      }
+    ],
+    "category": "music",
+    "block_labels": {
+      "regions": {
+        "label": "在哪些场合被唱起",
+        "icon": "🎪"
+      },
+      "varieties": {
+        "label": "不同版本与翻唱",
+        "icon": "🎚️"
+      },
+      "insider": {
+        "label": "关于这首歌的门道",
+        "icon": "🎧"
+      },
+      "debates": {
+        "label": "听众在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "外语版与译名",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 22.19,
+    "generated_at": "2026-11-15T04:48:29+00:00"
+  }
+}
