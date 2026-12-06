@@ -1,0 +1,262 @@
+{
+  "query": "毕业典礼放的，节奏慢，男生唱的，歌词里有青春两个字",
+  "lang": "zh",
+  "candidates": [
+    {
+      "name": "栀子花开",
+      "also_called": [
+        "《栀子花开》"
+      ],
+      "family": "校园民谣",
+      "confidence": 0.442,
+      "model_confidence": 0.32,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 56,
+      "top_url": "https://zhuanlan.zhihu.com/p/148079910?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "六月，很多的离别，却也是很多梦想的启程，而大学纯真的感情，在毕业之后就很难再说找到了。所以，不管什么时候，我们都应该珍惜。\n为了纪念我们曾经的年轻时光，为了回忆我们曾经大学的美好……我们挑选了十首能够勾引起我们对大学回忆的歌曲，希望大家喜欢。\n歌曲名：《毕业季》\n演唱者：贺敬轩\n这首歌是中国内地当红女歌手贺敬轩演唱，由林华勇作词，胜屿作曲，衣睿编曲，收录于专辑《贺敬轩告I》中，歌曲以轻快的节奏，诉说了毕业季的怀念与不舍，2016年6月18日发行。\n“永远停在这个毕业季，别让岁月带走我们青春的记忆。每一次考试，你为我",
+      "author": "喵呜",
+      "reason": "校园民谣、吉他编曲舒缓，常年是毕业典礼必唱曲，以青春与告别为主题（男声为何炅）。"
+    },
+    {
+      "name": "青春大概",
+      "also_called": [
+        "《青春大概》"
+      ],
+      "family": "校园民谣",
+      "confidence": 0.355,
+      "model_confidence": 0.62,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 13,
+      "top_url": "https://zhuanlan.zhihu.com/p/27843571?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在校友拍摄的现场视频中，梁博依旧表现得十分沉稳。他独自走上学校礼堂的讲台，红色幕布背景上写着毕业典礼几个大字，校领导刚刚在这里为毕业生们颁发学位证书。此刻，空旷的舞台上只有梁博一人，全场安静无声。\n当他按下琴键，唱出第一句歌词，台下的毕业生们瞬间响起掌声和尖叫。\n随后，很少发微博的梁博也晒出了自己的毕业照，并写道：“这个地方，这个舞台，这群人，这份情感，这些经历，美好隽永，我千金不换。”\n而这条微博的评论区，也成了大型校友迷妹粉丝认亲现场。网友们纷纷上传了自己在毕业典礼上拍到的梁博，并写下了作为观众的现场感受。谦虚",
+      "author": "",
+      "reason": "北京大学毕业典礼常演曲目，男生（徐鸣涧）创作并演唱，民谣节奏偏慢，歌词反复出现“青春大概”含“青春”，是毕业典礼上最典型的男生慢歌。"
+    },
+    {
+      "name": "毕业快乐",
+      "also_called": [
+        "《毕业快乐》"
+      ],
+      "family": "校园民谣",
+      "confidence": 0.278,
+      "model_confidence": 0.4,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 13,
+      "top_url": "https://zhuanlan.zhihu.com/p/27843571?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "在校友拍摄的现场视频中，梁博依旧表现得十分沉稳。他独自走上学校礼堂的讲台，红色幕布背景上写着毕业典礼几个大字，校领导刚刚在这里为毕业生们颁发学位证书。此刻，空旷的舞台上只有梁博一人，全场安静无声。\n当他按下琴键，唱出第一句歌词，台下的毕业生们瞬间响起掌声和尖叫。\n随后，很少发微博的梁博也晒出了自己的毕业照，并写道：“这个地方，这个舞台，这群人，这份情感，这些经历，美好隽永，我千金不换。”\n而这条微博的评论区，也成了大型校友迷妹粉丝认亲现场。网友们纷纷上传了自己在毕业典礼上拍到的梁博，并写下了作为观众的现场感受。谦虚",
+      "author": "造音MakeNoise",
+      "reason": "校园民谣风格、钢琴吉他抒情配置节奏偏慢，歌词以“青春”为核心意象，在高校毕业典礼中被使用。"
+    },
+    {
+      "name": "那些年",
+      "also_called": [
+        "《那些年》",
+        "那些年，我们一起追的女孩主题曲"
+      ],
+      "family": "校园流行",
+      "confidence": 0.2773,
+      "model_confidence": 0.5,
+      "feature_hit": 0.2,
+      "hits": 5,
+      "top_vote": 5,
+      "top_url": "https://www.zhihu.com/question/5860938073/answer/80893522586?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "sample": "谁都曾年少轻狂，谁都有一段难以割舍的青春年华。很喜欢一句话，青春就像只有自己能够听懂的耳鸣。\n那些年，我们一起走过的青春岁月，总有一些旋律如影随形，成为心底最温暖的慰藉。\n有多少人将胡夏的《那些年》 作为了青春的代名词。旋律一起，瞬间就能把人拉回那段青涩又美好的校园时光。\n“又回到最初的起点，记忆中你青涩的脸……”质朴的歌词勾勒出毕业季时对校园生活的不舍和对未来的迷茫。\n胡夏用干净清澈的嗓音，将青春里的暗恋、遗憾、成长等复杂情感演绎得淋漓尽致，每一个音符都能触动心底最柔软的角落，让人忍不住跟着哼唱，沉浸在那些一去不",
+      "author": "",
+      "reason": "胡夏男声演唱，旋律清新舒缓偏慢，毕业季标配BGM，歌词围绕青春回忆，常被解作“青春”主题。"
+    }
+  ],
+  "clarify": {
+    "question": "你记得的演唱者是独唱还是组合/乐队一起唱的？",
+    "options": [
+      "一个人单独唱完整首",
+      "几个人或乐队一起合唱"
+    ],
+    "source": "model"
+  },
+  "card": {
+    "name": "《青春大概》",
+    "aliases": [
+      "青春大概"
+    ],
+    "regions": [
+      {
+        "region": "毕业季",
+        "word": "毕业季时最打动人的音乐之一，北大04法学徐鸣涧原创",
+        "url": "https://www.zhihu.com/question/20188952/answer/17148076?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "元旦",
+        "word": "被推荐为适合元旦唱的、比较青春的歌曲",
+        "url": "https://www.zhihu.com/question/264244600/answer/280515314?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "毕业生晚会",
+        "word": "被求推荐为毕业生晚会最后唱的歌曲",
+        "url": "https://www.zhihu.com/question/30044259/answer/109371782?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "初中起床铃",
+        "word": "初中时作为中午睡醒的起床铃播放，常伴随数学考试",
+        "url": "https://www.zhihu.com/question/647874653/answer/3485835649?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "region": "北大圣诞音乐会",
+        "word": "17年在北大圣诞音乐会上以阿卡贝拉清唱形式演出",
+        "url": "https://www.zhihu.com/question/276620328/answer/612945178?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      }
+    ],
+    "varieties": [
+      {
+        "name": "阿卡贝拉清唱版",
+        "trait": "17年北大圣诞音乐会上的阿卡贝拉清唱演绎",
+        "best_for": "音乐会现场聆听",
+        "url": "https://www.zhihu.com/question/276620328/answer/612945178?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "王上演唱版",
+        "trait": "王上演唱的单曲版本，发布于网易云音乐",
+        "best_for": "在线收听",
+        "url": "https://www.zhihu.com/question/264244600/answer/280515314?utm_medium=openapi_platform&utm_source=b38f6831b176"
+      },
+      {
+        "name": "上上演唱版",
+        "trait": "由上上演唱，2019年8月30日发行，收录于《我在未来等你 电视剧原声专辑》，时长03:46",
+        "best_for": "影视原声收听",
+        "url": "https://baike.sogou.com/v174550543.htm"
+      },
+      {
+        "name": "萧清明版",
+        "trait": "萧清明演唱的MP3版本，标注作曲徐鸣涧、作词彭錞",
+        "best_for": "在线播放与下载",
+        "url": "https://www.gequbao.com/music/15242732"
+      }
+    ],
+    "insider": [
+      {
+        "text": "由北大法学院04级学生徐鸣涧、彭錞毕业时原创，是北大的毕业歌，收录于专辑《北京大学校园原创歌曲2008》，风格为民谣",
+        "author": "十三",
+        "url": "https://www.zhihu.com/question/264244600/answer/280515314?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 15
+      },
+      {
+        "text": "作词彭錞，作曲徐鸣涧",
+        "author": "drwu",
+        "url": "https://www.zhihu.com/question/30044259/answer/109371782?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6
+      },
+      {
+        "text": "歌名带有朦胧性，没有明确定义青春，只是不经意间说出“青春大概是……”，不同于《不说再见》《老男孩》等浓厚的青春气息",
+        "author": "新青年",
+        "url": "https://www.zhihu.com/question/350237947/answer/956058228?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3
+      }
+    ],
+    "debates": [],
+    "crosslang": [],
+    "sources": [
+      {
+        "title": "毕业季时最打动你的音乐有哪些? - 知乎",
+        "url": "https://www.zhihu.com/question/20188952/answer/17148076?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 38,
+        "author": "小二琪"
+      },
+      {
+        "title": "有没有什么歌曲让你感慨「还有这种唱法!」? - 知乎",
+        "url": "https://www.zhihu.com/question/276620328/answer/612945178?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 22,
+        "author": "Bilitis"
+      },
+      {
+        "title": "有什么适合元旦唱的歌曲,比较青春的? - 知乎",
+        "url": "https://www.zhihu.com/question/264244600/answer/280515314?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 15,
+        "author": "十三"
+      },
+      {
+        "title": "求一首歌啦?要毕业生晚会最后唱的哦! - 知乎",
+        "url": "https://www.zhihu.com/question/30044259/answer/109371782?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 6,
+        "author": "drwu"
+      },
+      {
+        "title": "看心情听故事 - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/22582710?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "是你啊"
+      },
+      {
+        "title": "有哪些百听不厌的中文歌? - 知乎",
+        "url": "https://www.zhihu.com/question/350237947/answer/956058228?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 3,
+        "author": "新青年"
+      },
+      {
+        "title": "歌词 [2023-1-12] - 知乎",
+        "url": "https://zhuanlan.zhihu.com/p/598488415?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 1,
+        "author": "飞翔的闪电"
+      },
+      {
+        "title": "你好陌生人,可以推荐一首你最喜欢的歌给我吗? - 知乎",
+        "url": "https://www.zhihu.com/question/647874653/answer/3485835649?utm_medium=openapi_platform&utm_source=b38f6831b176",
+        "vote": 0,
+        "author": "momo"
+      },
+      {
+        "title": "青春大概 - 搜狗百科",
+        "url": "https://baike.sogou.com/v174550543.htm",
+        "vote": 0,
+        "author": "1。"
+      },
+      {
+        "title": "青春大概-萧清明-MP3在线免费播放与下载 - 歌曲宝MP3音乐下载",
+        "url": "https://www.gequbao.com/music/15242732",
+        "vote": 0,
+        "author": "萧清明"
+      },
+      {
+        "title": "关于青春的歌曲 跟青春有关的歌 - 丽质百科",
+        "url": "https://www.lzoxo.com/m/wsby-122951.html",
+        "vote": 0,
+        "author": "海霞"
+      }
+    ],
+    "category": "music",
+    "block_labels": {
+      "regions": {
+        "label": "在哪些场合被唱起",
+        "icon": "🎪"
+      },
+      "varieties": {
+        "label": "不同版本与翻唱",
+        "icon": "🎚️"
+      },
+      "insider": {
+        "label": "关于这首歌的门道",
+        "icon": "🎧"
+      },
+      "debates": {
+        "label": "听众在争什么",
+        "icon": "⚖️"
+      },
+      "crosslang": {
+        "label": "外语版与译名",
+        "icon": "🌏"
+      }
+    }
+  },
+  "meta": {
+    "api_calls": 12,
+    "cached": false,
+    "warnings": [],
+    "elapsed_sec": 19.64,
+    "generated_at": "2026-11-15T04:11:37+00:00",
+    "need_clarify": false,
+    "chosen": "几个人或乐队一起合唱",
+    "step1_elapsed_sec": 11.82,
+    "step1_api_calls": 7
+  }
+}
