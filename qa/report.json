@@ -1,0 +1,28 @@
+{
+  "screen1_errs": [],
+  "fast": {
+    "cand_visible_sec": 10.6,
+    "total_sec": 20.7,
+    "card_name": "地瓜",
+    "aliases": "又叫：红薯 · 番薯 · 白薯 · 苕 · 烤地瓜 · 烤红薯 · 烤白薯 · 拔丝地瓜",
+    "blocks": 5,
+    "rows": 22,
+    "sources": 17,
+    "meta": "实时检索 · 接口调用 13 次 · 耗时 20.32s",
+    "errs": []
+  },
+  "slow": {
+    "clarify_sec": 120.2,
+    "clarify_question": "",
+    "options": [],
+    "picked": "",
+    "card_sec": 0.0,
+    "total_sec": 120.2,
+    "card_name": "",
+    "aliases": "",
+    "blocks": 0,
+    "sources": 0,
+    "meta": "",
+    "errs": []
+  }
+}
